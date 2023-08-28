@@ -20,5 +20,7 @@
 
 ## Setting up PyCharm EDU
 
+[[PyCharm Setup and Installation]]
+
 
 
