@@ -4,3 +4,18 @@
 
 [The real reason why everyone should learn to code](https://blog.teamtreehouse.com/havent-started-programming-yet)
 
+## **Readings**
+
+[[Algorithms]] 
+
+[[Algorithm for a Maze]]
+
+[[Maze solution #1 - The Random Approach]]
+
+[[Maze solution #2 - Follow the right wall]]
+
+[[Maze solution #3 - Tremaux's Algorithm]]
+
+
+
+
