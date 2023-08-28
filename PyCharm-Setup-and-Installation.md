@@ -1,5 +1,7 @@
 The next few pages will link to the downloads for Python(python.org) and PyCharm(jetbrains). These are two separate programs, you need both!
 
+_PyCharm is where we will be coding, python(the interpreter) reads and executes the code_ 
+
 Python is the programming language.  Python is an interpreted language and any code in Python needs to run on top of the Python interpreter.  
 
 PyCharm is an IDE (Integrated Development Environment).  It is installed separately from Python.  You do not need PyCharm to run or write Python code.  Programmers have a choice of various development environments, but PyCharm is one of (if not) the most popular environment to develop in Python.  PyCharm is free for educational use. 
