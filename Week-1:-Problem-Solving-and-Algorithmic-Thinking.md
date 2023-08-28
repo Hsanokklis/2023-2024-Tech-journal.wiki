@@ -16,6 +16,9 @@
 
 [[Maze solution #3 - Tremaux's Algorithm]]
 
+[[Chapter on Problem Solving]]
+
+## Setting up PyCharm EDU
 
 
 
