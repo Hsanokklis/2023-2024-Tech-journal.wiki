@@ -1,3 +1,5 @@
+[[notes 8/28/2023]]
+
 ## **Introductory Readings**
 
 [[Why learn programming? ... and why python?]] 
