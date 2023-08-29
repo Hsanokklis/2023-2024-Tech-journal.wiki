@@ -1,27 +1,30 @@
-<html>
-<body>
-<!--StartFragment-->
+[[Module 1: Course Overview and Lab Prep]] 
 
+[[Module 2: DNS and the ADDS role]] 
 
+[[Module 3: Linux]]
 
-Module | Module | Notes
-01 | Course Overview and Lab Prep | Module 01- Overview
-02 | DNS and the ADDS Role | Module 02 - Overview
-03 | Linux | Module 03 - Overview
-04 | DHCP | Module 04 - Overview
-05 | ADDS | Module 05 - Overview
-06 | Assessment | Assessment
-  | Fall Break |  
-07 | Server Core and File Services | Module 07 - Overview
-08 | Apache | Module 08 - Overview
-09 | Bash | Module 09 - Overview
-10 | Powershell | Module 10 - Overview
-11 | Linux Assessment | Linux Assessment
-12 | Automation | Module 12 - Overview
-13 | Advanced File Transfer | Module 13 - Overview
-14 | Troubleshooting + Review | Module 14 - Overview
-15 | Final Assessment
+[[Module 4: DHCP]]
 
-<br class="Apple-interchange-newline"><!--EndFragment-->
-</body>
-</html>
+[[Module 5: ADDS]] 
+
+[[Module 6: Assessment]] 
+
+[[Module 7: Server Core and File Services]]
+
+[[Module 8: Apache]]
+
+[[Module 9: Bash]]
+
+[[Module 10: PowerShell]]
+
+[[Module 11: Linux Assessment]]
+
+[[Module 12: Automation]] 
+
+[[Module 13: Advanced File Transfer]] 
+
+[[Module 14: Troubleshooting and Review]] 
+
+[[Module 15: Final Assessment]]
+
