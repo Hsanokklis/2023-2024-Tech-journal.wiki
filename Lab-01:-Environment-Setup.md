@@ -62,6 +62,30 @@ _WAN is set as em0 and LAN is set as em1_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b06aa4f0-af6b-4a4b-8d10-d2654c7e77c1)
 
+* **Set interface IP address** 
+
+_The Wan interface represents the outside of my network_ 
+
+_Select 2 to configure Ip addresses_  
+
+![urmo!!!!](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7aa0ea5a-7ff6-4d15-910b-2254f313e85b)
+
+_Here are the steps for setting up the WAN IP address_ 
+
+* Do not use DHCP for the WAN IPv4 address 
+* Enter the new WAN IPv4 address: 10.0.17.115/24 (include the CIDR notation)
+* Enter your upstream gateway address: 10.0.17.2 (do not include the CIDR notation it says its not a valid IPv4 address)
+* We are not using IPv6 or DHCP 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/dcc224e8-7dd9-4dc3-a0d0-4c8e297bae4c)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d66c56e4-dba7-4434-8622-beb8652098cd)
+
+* **Successfully setting the WAN IPv4 address:**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/dcc48642-01fd-453d-b02f-530706cd3872)
+
+
 
 
 
