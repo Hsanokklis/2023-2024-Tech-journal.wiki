@@ -6,3 +6,11 @@
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ebce1e7f-a17b-44fe-9691-c1854935fab9)
 
 _This is a visualization of the lab_
+
+
+_Pfsense is a firewall that we will be using in class and it will provide routing services between a Local Area Network and Wide Area Network in your VSphere environment._
+
+
+* **Figure out how to modify the settings of your fw01 VM, and make sure that the first network adapter is assigned to WAN and the second assigned to the LAN-yourname**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/994a795d-236f-4001-ac8f-2bdc7a67377d)
