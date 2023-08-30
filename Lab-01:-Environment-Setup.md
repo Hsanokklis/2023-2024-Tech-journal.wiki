@@ -116,6 +116,23 @@ _because the firewall is the gateway to get to the other networks_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/93e0da3d-eb32-4811-9020-0d4a507bc2a1)
 
+* Open up your windows box 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/574155f3-73fe-4c29-bcdd-11ece3f698fe)
+
+* go to file explorer in the box 
+* Right click on "this pc"
+* Click properties
+* Click on "change settings" under "computer, name, domain and workgroup settings" 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b290571b-4c7f-4cff-8eb4-34e77867a77f)
+
+* rename the workstation 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c751754f-f47d-41f4-93b3-8bfa3c8c3079)
+
+
+
 
 
 
