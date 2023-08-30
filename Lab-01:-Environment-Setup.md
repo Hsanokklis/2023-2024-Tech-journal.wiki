@@ -108,6 +108,8 @@ _because the firewall is the gateway to get to the other networks_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8eba5f5b-feb6-4639-9bc1-d3d68ed96e5b)
 
+***
+
 **Windows 10 - wks01** 
 
 * adjust wks01's network config to be LAN-hannelore.sanokklis on network adapter 1. 
@@ -198,9 +200,26 @@ _You can see here now listed under "Member Of" it says administrator_
 
 * Configure the IPv4 addresses 
 
-_The default gateway is the IP address of the firewall, and the IP address is the one that I am configuring _ 
+_The default gateway is the IP address of the firewall, and the IP address is the one that I am configuring_ 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d92d1849-61d2-43b7-8ca3-7b3f706628c3)
+
+***
+
+**fw01 gui configuration**
+
+_The windows 10 system is not connected to the internet. We need to adjust the firewall (fw01) to allow this to happen._
+
+* Navigate to fw01's LAN IP address
+
+TROUBLESHOOTING: The fpsense link was not working for me. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6ed0015b-f266-47ca-9c1a-972871fce6b5)
+
+_I went to the command line and type in ipconig to see if the IP address and default gateway was actually configured, and they were not there.
+
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/329c37e7-d550-48a3-b2fa-222455534af8)
 
 
 
