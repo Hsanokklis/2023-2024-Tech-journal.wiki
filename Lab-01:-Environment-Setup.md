@@ -39,5 +39,17 @@ _This is the powered on VM in the web browser_
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e27ac63f-70c3-4a91-b719-07d3bed86fc6)
 
 
+* **Assign Interfaces** 
+
+_ WAN should be associated with the first interface and the LAN should be associated with the second interface. To double check & match network interface addresses, first find out the MAC addresses of the FW01’s network interfaces_
+
+_Here are the adapters with their mac addresses:_ 
+
+* WAN: 00:50:56:a1:b4:c1
+* LAN: 00:50:56:a1:33:ce
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/53d86171-45d9-4140-8214-aa9ed9290cc8)
+
+
 
 
