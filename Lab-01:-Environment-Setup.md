@@ -127,6 +127,10 @@ _because the firewall is the gateway to get to the other networks_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b290571b-4c7f-4cff-8eb4-34e77867a77f)
 
+***
+
+### SIDE QUEST
+
 * rename the workstation 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c751754f-f47d-41f4-93b3-8bfa3c8c3079)
@@ -156,11 +160,28 @@ _Once you rename it, it will restart the pc. But don't click on the new account 
 
 * Add user to the local administrator Group
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/230819d9-8a6a-4466-b142-23785748de89)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cf9438c9-dae7-479c-8533-07ecf463667f)
 
 _You can see here now listed under "Member Of" it says administrator_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b9539761-751b-4def-94a4-2826da3f5566)
+
+* check under group to make sure the account was added as an admin 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/afba7231-2274-4c20-bf7c-b8172aef24c1)
+
+* Log out and log in again and you should have admin privileges
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ee266bbb-b7f5-4fe6-8a1d-44adb47c2404)
+
+*** 
+
+* To test that you are _actually_ admin go to command line and run it as admin
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/86991052-79d2-41a9-b05f-3cf6c22be66f)
+
+
+
 
 
 
