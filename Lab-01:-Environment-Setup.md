@@ -181,6 +181,13 @@ _You can see here now listed under "Member Of" it says administrator_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/86991052-79d2-41a9-b05f-3cf6c22be66f)
 
+* Go to control panel 
+* Go to network and internet 
+* Go to network and sharing center 
+* Go to connections: ethernet
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/bd738859-855e-4d54-9200-33a73b4426d0)
+
 
 
 
