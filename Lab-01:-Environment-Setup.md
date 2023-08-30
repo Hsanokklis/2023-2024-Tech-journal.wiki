@@ -188,6 +188,21 @@ _You can see here now listed under "Member Of" it says administrator_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/bd738859-855e-4d54-9200-33a73b4426d0)
 
+* Go to properties
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/bc6f2ef6-dbdd-49c1-bc5b-992178d8daa3)
+
+* Go to IPv4 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/93bdf00c-dcb9-4e2f-b223-6965411feb81)
+
+* Configure the IPv4 addresses 
+
+_The default gateway is the IP address of the firewall, and the IP address is the one that I am configuring _ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d92d1849-61d2-43b7-8ca3-7b3f706628c3)
+
+
 
 
 
