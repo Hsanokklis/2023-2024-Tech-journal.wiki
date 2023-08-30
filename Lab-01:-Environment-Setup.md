@@ -76,6 +76,7 @@ _Here are the steps for setting up the WAN IP address_
 * Enter the new WAN IPv4 address: 10.0.17.115/24 (include the CIDR notation)
 * Enter your upstream gateway address: 10.0.17.2 (do not include the CIDR notation it says its not a valid IPv4 address)
 * We are not using IPv6 or DHCP 
+* We are using HTTPS for the GUI so respond no 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/dcc224e8-7dd9-4dc3-a0d0-4c8e297bae4c)
 
