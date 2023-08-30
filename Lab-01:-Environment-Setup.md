@@ -218,11 +218,65 @@ TROUBLESHOOTING: The fpsense link was not working for me.
 
 _I went to the command line and type in ipconfig to see if the IP address and default gateway was actually configured, and they were not there. Then I just went back into the properties for IPv4 properties and saw that what I had configured before did not save for some reason so I just put them in again and redid ipconfig and it worked that time and problem solved!_ 
 
-
-
-
+* **Here are the configured IPv4 addresses!**
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/329c37e7-d550-48a3-b2fa-222455534af8)
+
+* Navigate to pfsense link in google and login 
+
+_user: admin and  pw: pfsense_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0c7d75c1-0e39-4ea7-9697-8519f3389f98)
+
+* Logged into pfsense 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/047422a9-2f87-4a31-94d8-9e3593fa7273)
+
+* Change the default password for pfsense 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/77952399-07a7-4000-9fe3-8907a53c45b2)
+
+* Password changed
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/95b8c86a-a505-45c4-be0c-882b65a6ae7d)
+
+* Go to settings ---> General setup 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fdc2edee-65a2-4492-b324-1f8f39016690)
+
+* Configure system settings 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fb1bfa31-864d-4cf6-a1d4-4ad9def13573)
+
+* Configure DNS settings (GOOGLE!)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/bc735b55-953a-4e92-bbf6-b05f38480d89)
+
+* **GO TO THE BOTTOM AND SAVE**
+
+***
+
+Time for deliverables! 
+
+### Deliverable 1: 
+
+* Show a screenshot of a successful ping from fw01 to champlain.edu 
+* select 8 to get a shell 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6f737d86-4178-4082-9da0-45d420d8a5d2)
+
+TROUBLESHOOTING: The ping isn't working
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/149f764b-cf62-4649-a523-f6ce299890ce)
+
+_I am not actually sure what I did, but I wen 
+
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/53f087cb-5456-4a2f-9687-fbadda868f68)
+
+
+
+
 
 
 
