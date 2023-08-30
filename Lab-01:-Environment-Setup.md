@@ -216,7 +216,10 @@ TROUBLESHOOTING: The fpsense link was not working for me.
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6ed0015b-f266-47ca-9c1a-972871fce6b5)
 
-_I went to the command line and type in ipconig to see if the IP address and default gateway was actually configured, and they were not there.
+_I went to the command line and type in ipconfig to see if the IP address and default gateway was actually configured, and they were not there. Then I just went back into the properties for IPv4 properties and saw that what I had configured before did not save for some reason so I just put them in again and redid ipconfig and it worked that time and problem solved!_ 
+
+
+
 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/329c37e7-d550-48a3-b2fa-222455534af8)
