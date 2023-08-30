@@ -32,3 +32,12 @@ _Here are my configured adapters:_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/29a30326-de55-4a9e-96a5-2bff72132a18)
 
+* **Power on your fw01 VM and Open a VM Console** 
+
+_This is the powered on VM in the web browser_
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e27ac63f-70c3-4a91-b719-07d3bed86fc6)
+
+
+
+
