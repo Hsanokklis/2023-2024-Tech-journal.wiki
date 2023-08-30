@@ -156,6 +156,9 @@ _Once you rename it, it will restart the pc. But don't click on the new account 
 
 * Add user to the local administrator Group
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/230819d9-8a6a-4466-b142-23785748de89)
+
+
 
 
 
