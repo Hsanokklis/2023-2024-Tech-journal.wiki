@@ -177,8 +177,11 @@ _You can see here now listed under "Member Of" it says administrator_
 *** 
 
 * To test that you are _actually_ admin go to command line and run it as admin
+* Then type "whoami" and "hostname"
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/86991052-79d2-41a9-b05f-3cf6c22be66f)
+
+
 
 
 
