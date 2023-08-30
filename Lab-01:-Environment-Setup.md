@@ -86,7 +86,7 @@ _Here are the steps for setting up the WAN IP address_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/dcc48642-01fd-453d-b02f-530706cd3872)
 
-* **Configure the LAN IPv4 address** 
+**Configure the LAN IPv4 address** 
 
 * Not doing DHCP 
 * LAN Ip address is 10.0.5.2 (but the /24 CIDR notation)
@@ -103,6 +103,21 @@ _because the firewall is the gateway to get to the other networks_
 * Do not revert to HTTP
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b6085713-1eca-4506-a4c8-17dbecb1f86a)
+
+* Sucessful configuration of both WAN and LAN IP interfaces 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8eba5f5b-feb6-4639-9bc1-d3d68ed96e5b)
+
+**Windows 10 - wks01** 
+
+* adjust wks01's network config to be LAN-hannelore.sanokklis on network adapter 1. 
+
+* I went to VM hardware and changed the adapter under edit
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/93e0da3d-eb32-4811-9020-0d4a507bc2a1)
+
+
+
 
 
 
