@@ -50,6 +50,23 @@ _Here are the adapters with their mac addresses:_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/53d86171-45d9-4140-8214-aa9ed9290cc8)
 
+_To reassign network interfaces, select 1:_
+
+![wanlan](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/797fcde7-d7e3-42ad-afa0-ea52382e1d87)
+
+_Here are the interfaces with their MAC addresses. The VLANs do not need to be set up._ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/05241ab7-88b7-4fe8-826e-aef2dfd33953)
+
+_WAN is set as em0 and LAN is set as em1_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b06aa4f0-af6b-4a4b-8d10-d2654c7e77c1)
+
+
+
+
+
+
 
 
 
