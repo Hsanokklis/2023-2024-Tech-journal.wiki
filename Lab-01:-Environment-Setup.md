@@ -14,3 +14,15 @@ _Pfsense is a firewall that we will be using in class and it will provide routin
 * **Figure out how to modify the settings of your fw01 VM, and make sure that the first network adapter is assigned to WAN and the second assigned to the LAN-yourname**
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/994a795d-236f-4001-ac8f-2bdc7a67377d)
+
+_I went to the VM  hardware which is nested under summary._
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/815b5570-e41a-476f-9ff9-328cb8186662)
+
+_To make sure I had my WAN and LAN connected, I went into "edit" in VM hardware. The WAN adapter was already configured and ready to be connected when the VM was turned on._ 
+
+![Network Adpater screenshot ](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/28ffee50-0ddc-407b-95d4-5cb7d1b0e872)
+
+_I had to go into "add device" to create another network adapter for my LAN, and once I did that, I was able to choose the correct LAN named "LAN-hannelore.sanokklis"_ 
+
+
