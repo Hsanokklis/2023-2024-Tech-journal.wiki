@@ -131,6 +131,32 @@ _because the firewall is the gateway to get to the other networks_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c751754f-f47d-41f4-93b3-8bfa3c8c3079)
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8fe0d521-16e4-4fb5-ab72-1aeaf3fb78e8)
+
+**Set up a new local admin account** 
+
+* rename the PC (go to settings and go to view PC name)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1844b341-95e4-4cf9-917c-6264c01e2ae8)
+
+_Once you rename it, it will restart the pc. But don't click on the new account you just made since you have not made yourself admin yet in the Champuser account, so sign into the champuser account and follow the steps below to make the account admin._ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/435812df-ca22-4163-8d77-acdfbfac9eb9)
+
+
+* Open account system settings (type in lusrmgr.msc) 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/642b7551-5485-44e5-9a55-1fc0de9e0f5a)
+
+* add a new user 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/003eee56-72fd-4e9a-a66a-b3cd7c04528d)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fc330c77-24c1-4102-8ea9-a6d4bc100659)
+
+* Add user to the local administrator Group
+
+
 
 
 
