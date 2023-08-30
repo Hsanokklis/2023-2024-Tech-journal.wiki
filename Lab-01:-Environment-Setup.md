@@ -86,6 +86,25 @@ _Here are the steps for setting up the WAN IP address_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/dcc48642-01fd-453d-b02f-530706cd3872)
 
+* **Configure the LAN IPv4 address** 
+
+* Not doing DHCP 
+* LAN Ip address is 10.0.5.2 (but the /24 CIDR notation)
+
+_its the same for every student because the LAN is specific for each student, which means that we are all on separate networks so the IP addresses will not cancel out, whereas for the WAN address we all have to have separate ones since we are all on the same network_
+
+* There is no upstream gateway for the LAN 
+
+_because the firewall is the gateway to get to the other networks_
+
+* NO DHCP 
+* No IPv6 configuration 
+* Do not enable LAN DHCP server 
+* Do not revert to HTTP
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b6085713-1eca-4506-a4c8-17dbecb1f86a)
+
+
 
 
 
