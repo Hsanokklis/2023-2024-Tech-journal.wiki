@@ -43,6 +43,10 @@ I recommend installing the professional version of PyCharm and not the EDU versi
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b98eb39b-20f1-45b5-bb2c-ef4d830eaec1)
 
+**PC name for lab 201**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8d9701dd-de26-431c-9fce-5d9fc50c4702)
+
 
 
 
