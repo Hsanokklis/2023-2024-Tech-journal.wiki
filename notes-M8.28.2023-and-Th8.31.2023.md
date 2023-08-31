@@ -82,4 +82,8 @@ _Assumptions help simplify the instructions you are executing_
 
 # NO GREY AREA 
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d5baa2ea-7ac5-4234-a988-66f25e7a4432)
+
+
+
 
