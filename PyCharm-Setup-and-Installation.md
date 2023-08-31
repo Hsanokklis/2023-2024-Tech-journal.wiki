@@ -19,7 +19,7 @@ I recommend installing the professional version of PyCharm and not the EDU versi
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fc55fa5d-ad71-46ba-b72a-ac6e5e6429ad)
 
-** active the picharm lisence** 
+**active the pyCharm lisence** 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4dfe2da4-2221-43e9-b61a-05f0f1abfe75)
 
