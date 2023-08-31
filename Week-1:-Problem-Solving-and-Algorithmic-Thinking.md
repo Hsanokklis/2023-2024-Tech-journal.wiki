@@ -1,6 +1,6 @@
 [[notes 8.28.2023]]
 
-[[notes T 8.31.2023
+[[notes T 8.31.2023]]
 
 ## **Introductory Readings**
 
