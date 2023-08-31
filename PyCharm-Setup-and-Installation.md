@@ -35,6 +35,16 @@ I recommend installing the professional version of PyCharm and not the EDU versi
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d3577692-06eb-480c-b260-1d0292c033a2)
 
+**Go into new project**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a1e5c388-ff46-4d94-828f-456d9b2b5bd2)
+
+**set project location to H drive** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b98eb39b-20f1-45b5-bb2c-ef4d830eaec1)
+
+
+
 
 
 
