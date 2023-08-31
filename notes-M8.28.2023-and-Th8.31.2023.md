@@ -61,3 +61,5 @@ _Get it to work, and then make it efficient!_
 *  Create your project folder within the H-Drive
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f8edb69b-84f0-4d60-83a5-cc837f4ab7a6)
+
+
