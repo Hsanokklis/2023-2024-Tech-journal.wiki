@@ -80,5 +80,6 @@ _Assumptions help simplify the instructions you are executing_
 * make it work first and then make it efficient 
 * Goal, given, and assumptions work to meet user needs 
 
+# NO GREY AREA 
 
 
