@@ -13,3 +13,28 @@ Download and install version 3.9.X of Python.  The default settings will likely 
 
 ## **When you install PyCharm:**
 I recommend installing the professional version of PyCharm and not the EDU version (though either will technically work).  When creating projects in PyCharm, select to use Python 3.X and not Python 2.7 (use the version of Python that you installed earlier).
+
+*** 
+**Create a project folder in the H drive** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fc55fa5d-ad71-46ba-b72a-ac6e5e6429ad)
+
+** active the picharm lisence** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4dfe2da4-2221-43e9-b61a-05f0f1abfe75)
+
+**Lisence server and allow**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ced4cf35-7cc6-4971-9090-fc520ffc2d6f)
+
+**input server address --> http://barnacle.champlain.edu:8080**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3c359b8a-c186-437d-9e4c-0cc61431e4e0)
+
+**Activate (it should say License to Champlain College)**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d3577692-06eb-480c-b260-1d0292c033a2)
+
+
+
+
