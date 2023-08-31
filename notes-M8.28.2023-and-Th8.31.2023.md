@@ -1,3 +1,5 @@
+### Monday, August 28th 2023 
+
 [[Complied Programming Languages]] 
 
 [[Interpreted Programming Languages]]
@@ -44,6 +46,8 @@ _Get it to work, and then make it efficient!_
 
 ***
 
+### Thursday, August 31st 2023
+
 **Python**
 
 * a [[scripting language]] 
@@ -61,5 +65,20 @@ _Get it to work, and then make it efficient!_
 *  Create your project folder within the H-Drive
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f8edb69b-84f0-4d60-83a5-cc837f4ab7a6)
+
+**Algorithm**
+
+A finite ORDERED list of executable instructions that work to achieve a single goal 
+
+* have your stated goal 
+* understand your givens 
+* understand your assumptions 
+
+_Assumptions help simplify the instructions you are executing_
+
+* as a programmer you are trying to get your program to work 
+* make it work first and then make it efficient 
+* Goal, given, and assumptions work to meet user needs 
+
 
 
