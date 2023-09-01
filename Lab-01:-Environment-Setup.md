@@ -341,12 +341,11 @@ _The first hop is to my default gateway (which is the firewall), then it went to
 
 Consider this lab.  What technical terms or steps were you unfamiliar with?  Provide at least 3 examples. 
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/61603b15-7770-49a9-8946-d05646d373d9)
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3aacff1b-7c6d-45f1-87be-225f555c7d6d)
 
-
-
-
-
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/030cae1b-f87c-4623-ba3a-c7fb739c1250)
 
 
 ***
