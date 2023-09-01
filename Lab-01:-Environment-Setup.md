@@ -41,7 +41,7 @@ _This is the powered on VM in the web browser_
 
 * **Assign Interfaces** 
 
-_ WAN should be associated with the first interface and the LAN should be associated with the second interface. To double check & match network interface addresses, first find out the MAC addresses of the FW01’s network interfaces_
+_WAN should be associated with the first interface and the LAN should be associated with the second interface. To double check & match network interface addresses, first find out the MAC addresses of the FW01’s network interfaces_
 
 _Here are the adapters with their mac addresses:_ 
 
