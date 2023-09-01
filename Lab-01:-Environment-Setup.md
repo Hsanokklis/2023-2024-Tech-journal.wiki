@@ -269,12 +269,13 @@ TROUBLESHOOTING: The ping isn't working
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/149f764b-cf62-4649-a523-f6ce299890ce)
 
-_I am not actually sure what I did, but I wen 
+_I am not actually sure what I did, but I when I exited out of the command line and then went back into it, it actually worked._ 
 
+**Successful ping** 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/53f087cb-5456-4a2f-9687-fbadda868f68)
 
-
+***
 
 
 
