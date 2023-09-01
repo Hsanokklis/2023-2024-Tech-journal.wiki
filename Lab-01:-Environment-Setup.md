@@ -273,7 +273,81 @@ _I am not actually sure what I did, but I when I exited out of the command line 
 
 **Successful ping** 
 
+_There was only one packet sent and received in the successful ping because we used the command -c 1, which means fw01 only sent one packet to champlain.edu._
+
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/53f087cb-5456-4a2f-9687-fbadda868f68)
+
+
+_Press exit to leave the command shell_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1246a03d-23f3-4b0f-b469-b05080be4b0b)
+
+### Deliverable 2: 
+
+**on wks01, figure out how to invoke powershell and provide a screenshot showing the output of the following commands:**
+
+* whoami
+* hostname
+* ping -n 1 google.com 
+* ipconfig
+
+** Go to powershell by typing it in the search bar** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1fe927f2-2740-477c-a1dd-b3cbff0bf636)
+
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cc63cb2e-b77c-4167-bde7-1d53b61a025b)
+
+
+**type in whoami** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/248d6a67-d271-4e1b-b00f-dc41c6693b0a)
+
+**type in hostname** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3104cc89-36d2-4b02-bc71-d8291cef3a2e)
+
+**type in ping -n 1 google.com**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cf66b709-1e6c-44d8-825b-89ce9c663224)
+
+**type in ipconfig**
+
+_The default gateway is set to the IP of the firewall that we configured._
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/24041581-4a67-4346-9d6b-b5d61c4d0bc0)
+
+
+### Deliverable 3: 
+
+**Show a successful navigation from wks01 to champlain.edu using chrome.*
+
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fc70db05-75c8-45ca-af68-af36fef44650)
+
+
+### Deliverable 4: 
+
+**On wks01, research how to use the tracert command against champlain.edu with a maximum of three hops.  This command should illustrate how packets are being routed from your private LAN to your WAN Provide a screenshot showing your tracert command and hops 1-3.**
+
+_TROUBLESHOOTING: I when trying to execute the tracert command with only 3 hops I put the commands in the wrong order so it wasn't working. I did tracert champlain.edu -h 3, but the correct order is tracert -h 3 champlain.edu._
+
+
+_The first hop is to my default gateway (which is the firewall), then it went to Joe's default gateway, and then out into the ether._ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/20f5354d-f6da-49f9-b291-8f542a5cc5af)
+
+### Deliverable 5: 
+
+Consider this lab.  What technical terms or steps were you unfamiliar with?  Provide at least 3 examples. 
+
+
+
+
+
+
+
+
 
 ***
 
