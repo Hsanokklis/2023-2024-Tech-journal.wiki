@@ -291,7 +291,7 @@ _Press exit to leave the command shell_
 * ping -n 1 google.com 
 * ipconfig
 
-** Go to powershell by typing it in the search bar** 
+**Go to powershell by typing it in the search bar** 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1fe927f2-2740-477c-a1dd-b3cbff0bf636)
 
@@ -320,7 +320,7 @@ _The default gateway is set to the IP of the firewall that we configured._
 
 ### Deliverable 3: 
 
-**Show a successful navigation from wks01 to champlain.edu using chrome.*
+**Show a successful navigation from wks01 to champlain.edu using chrome.**
 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fc70db05-75c8-45ca-af68-af36fef44650)
