@@ -22,7 +22,7 @@
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0f872d67-4e47-413a-85fb-0c697eb9f487)
 
-** Block comments """ or '''** 
+**Block comments """ or '''** 
 
 * Comments that are on multiple lines in the terminal 
 
