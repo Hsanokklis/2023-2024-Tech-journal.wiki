@@ -23,6 +23,11 @@ _Math example_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/166ee2d1-1fe2-45e7-87f2-078ac6e3e5a5)
 
+* you cannot do math with a variable defined with a string, you will get an error message. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4e79ebf2-05d6-434b-8cd4-5f57a7c14c7b)
+
+
 **Variable Reassignment** 
 
 * The varible that is assigned later will overide the one before
