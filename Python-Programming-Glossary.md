@@ -6,9 +6,17 @@
 
 [[Computing Agent]]
 
+**Variables and variable naming**
+
+* Be descriptive with your variable naming 
+* No spaces
+* never start with a number (but you can still have a number in the variable name such as num1) 
+* Do not use special characters (except for underscore _) 
+
+
 **Data Types** 
 
-* String ---> Text
+* String ---> Text ("Hello World"), ("5")
  
 * Integer ---> Numbers
 
