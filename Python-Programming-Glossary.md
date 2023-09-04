@@ -13,6 +13,17 @@
 * never start with a number (but you can still have a number in the variable name such as num1) 
 * Do not use special characters (except for underscore _) 
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/207bd43e-2dbf-4379-af03-d652deb0f1e2)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/85340255-f870-403f-970a-7736a73309ae)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/eadeb5e3-1273-409a-b7ac-245263f63e06)
+
+_Math example_
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/166ee2d1-1fe2-45e7-87f2-078ac6e3e5a5)
+
+
 
 **Data Types** 
 
