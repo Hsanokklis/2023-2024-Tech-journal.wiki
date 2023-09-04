@@ -23,6 +23,13 @@ _Math example_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/166ee2d1-1fe2-45e7-87f2-078ac6e3e5a5)
 
+**Variable Reassignment** 
+
+* reassigning the value of result 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b91a27b8-5efd-4fca-8c09-f30664d25b82)
+
+
 
 
 **Data Types** 
