@@ -1,0 +1,14 @@
+**Setting up a project in PyCharm and making sure we have interpreter:**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cdbd6baf-7060-4a5b-a581-04519773bb1a)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c58e5133-bd33-4385-9819-7d19dbd4a600)
+
+
+**Check that your interpreter is in the program**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b8152f35-a712-4890-8977-8e7950bb8119)
+
+**The python310.exe is the interpreter**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3d4296ef-6e71-4723-81d8-e9c67e824a40)
