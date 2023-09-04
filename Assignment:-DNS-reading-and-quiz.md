@@ -18,7 +18,7 @@ Video: [DNS Explained](https://www.youtube.com/watch?v=72snZctFFtA&t=1s&ab_chann
 
 * Resolving name server (RNS). The OS will ask RNS for an IP address, and it might have it stored in cache memory
 
-**What address should the resolving name server definitively know? 
+**What address should the resolving name server definitively know?**
 
 * the root
 
@@ -26,11 +26,11 @@ Video: [DNS Explained](https://www.youtube.com/watch?v=72snZctFFtA&t=1s&ab_chann
 
 * COM
 
-** Let's say the Top Level Domain Name Server referred to in our example does not know where to find the address for www.champlain.edu. What address should be provided?**
+**Let's say the Top Level Domain Name Server referred to in our example does not know where to find the address for www.champlain.edu. What address should be provided?**
 
 * Authoritative Name Server
 
-** The _____ is in charge of recording the address of a domains _____** 
+**The _____ is in charge of recording the address of a domains _____** 
 
 * Domains registrar 
 * IP address
@@ -43,15 +43,21 @@ Video: [DNS Explained](https://www.youtube.com/watch?v=72snZctFFtA&t=1s&ab_chann
 
 **((LDAP*NTP)+SMB-SSH)*(TELNET*HTTPS)/(KERBEROS*DHCPv4_CLIENT*HTTP) = ?**
 
-((389*123)+139-22)*(23*443)/(88*68*80) = ?
+((389*123)+445-22)*(23*443)/(88*68*80) = ?
 
 (47,847)+139-22)*(10,189)/(478,720)
 
-(47,847)+117) * (0.021838) 
+(47,847)+117) * (10,189)/(478,720)
 
-(47,964) * (10,189) / (478,720
+(47,964) * (10,189) / (478,720)
 
-= 39,276.41 
+(488,705,196) / (478,720)
+
+= 1,020.86 
+
+**What TCP and/or UDP port does DNS use?** 
+
+* 53/UDP and 53/TCP 
 
 
 
