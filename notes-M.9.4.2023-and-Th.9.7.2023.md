@@ -12,3 +12,6 @@
 **The python310.exe is the interpreter**
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3d4296ef-6e71-4723-81d8-e9c67e824a40)
+
+
+# SAVE YOUR WORK IN A PYTHON FILE 
