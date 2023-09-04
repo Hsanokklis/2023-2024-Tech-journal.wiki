@@ -43,17 +43,9 @@ Video: [DNS Explained](https://www.youtube.com/watch?v=72snZctFFtA&t=1s&ab_chann
 
 **((LDAP*NTP)+SMB-SSH)*(TELNET*HTTPS)/(KERBEROS*DHCPv4_CLIENT*HTTP) = ?**
 
-((389*123)+445-22)*(23*443)/(88*68*80) = ?
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e1d77f3a-ec35-415d-af6c-311233ef2863)
 
-(47,847)+139-22)*(10,189)/(478,720)
-
-(47,847)+117) * (10,189)/(478,720)
-
-(47,964) * (10,189) / (478,720)
-
-(488,705,196) / (478,720)
-
-= 1,020.86 
+= 1,027.37
 
 **What TCP and/or UDP port does DNS use?** 
 
