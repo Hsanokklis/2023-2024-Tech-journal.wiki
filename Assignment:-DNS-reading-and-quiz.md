@@ -51,6 +51,8 @@ Video: [DNS Explained](https://www.youtube.com/watch?v=72snZctFFtA&t=1s&ab_chann
 
 * 53/UDP and 53/TCP 
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1ef2355a-2dfd-4c2f-b4fc-9ee334d16869)
+
 
 
 
