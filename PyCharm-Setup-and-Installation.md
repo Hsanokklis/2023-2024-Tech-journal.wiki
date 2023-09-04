@@ -47,9 +47,9 @@ I recommend installing the professional version of PyCharm and not the EDU versi
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8d9701dd-de26-431c-9fce-5d9fc50c4702)
 
-* Go to file and settings to check 
-
 **Setting up a project in PyCharm and making sure we have interpreter:**
+
+* Go to file and settings to check 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cdbd6baf-7060-4a5b-a581-04519773bb1a)
 
