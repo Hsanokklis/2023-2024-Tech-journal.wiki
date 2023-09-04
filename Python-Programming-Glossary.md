@@ -25,6 +25,7 @@ _Math example_
 
 **Variable Reassignment** 
 
+* The varible that is assigned later will overide the one before
 * reassigning the value of result 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b91a27b8-5efd-4fca-8c09-f30664d25b82)
