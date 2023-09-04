@@ -6,6 +6,16 @@
 
 [[Computing Agent]]
 
+**Data Types** 
+
+* String ---> Text
+ 
+* Integer ---> Numbers
+
+* Float ---> Numbers with decimals 
+
+* Boolean ---> True or False 
+
 ## **Commands**
 
 **print**
