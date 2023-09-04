@@ -2,10 +2,6 @@
 
 ## Readings and Lectures
 
-***
-
 
 
 ## Assignments
-
-***
