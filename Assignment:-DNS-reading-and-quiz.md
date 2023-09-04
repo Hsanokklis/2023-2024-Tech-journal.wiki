@@ -9,7 +9,7 @@ Video: [DNS Explained](https://www.youtube.com/watch?v=72snZctFFtA&t=1s&ab_chann
 1. Domain name
 1. IP address
 
-**What is the invisible dot at the end of every fully qualified domain name referred to as? ** 
+**What is the invisible dot at the end of every fully qualified domain name referred to as?** 
 
 * The root 
 
