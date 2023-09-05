@@ -80,6 +80,68 @@ _Another way to change Ethernet adapter options for IPv4 properties is via the n
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1ead1398-6dd1-4be7-b57f-95702f610835)
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b6c8013a-c252-4317-a9e6-f4cec6f606c3)
+
+_Server Manager after connecting to the internet_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/30155ced-c659-4a7c-b30f-8d4bf0fafdea)
+
+### **Rename the PC** 
+
+_I name it ad01-Hannelore_
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a8168c75-0bae-4fc2-9c16-0e00fcf7942e)
+
+## Check Networking
+
+**Using a command or powershell prompt, double check that your hostname has been set and that you have external connectivity as shown below** 
+
+* Check that host name has been changed with command "whoami" 
+* Check network connectivity by pinging "google.com"
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/46765d1d-0dd7-4e88-9f55-240959722b80)
+
+## Installing the ADDS Role
+
+**Open Server Manager.  From the Manage menu, Select Add Roles and Features**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/769be8d9-aad0-40d6-a516-d713b69ad8da)
+
+* In the Add Roles and Features Wizard and under "Server Roles" click "Active Directory Domain Services"
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cd345f11-c86a-41a5-9487-5479be98e3d8)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/120ae336-c916-4661-9ace-c9ca2126ee5b)
+
+_Info about Active Directory_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f36d72b9-bdbf-4b2d-9413-b684a375db94)
+
+* Choose the restart destination server option, and select yes on the confirmation dialog
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/531ef9c6-01cd-4497-bc90-727b5e613617) 
+
+* Click install and wait for installation 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/99ed75a4-b6be-4e4b-a406-f01c125eacc7)
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
 
 
 
