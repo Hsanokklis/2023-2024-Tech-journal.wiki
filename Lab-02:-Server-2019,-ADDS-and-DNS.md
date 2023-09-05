@@ -5,6 +5,9 @@
 Important Specs: 
 MAC address of AD01: 00:50:56:a1:ad:5f
 Admin Pw AD01: 4Hannelore
+ad01 hostname: ad01-hannelore
+DSRM pw: 262Lenne!greg
+
 
 
 
@@ -124,6 +127,31 @@ _Info about Active Directory_
 * Click install and wait for installation 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/99ed75a4-b6be-4e4b-a406-f01c125eacc7)
+
+## Promotion 
+
+**After installation, we need to configure our server(ad01) to be the primary domain controller for our domain (hannelore.local).  Select the link to Promote this server to a domain controller.  Make absolutely sure you have set the hostname before moving forward with promoting this system.**
+
+* Successful Configuration and option to promote the server to domain controller
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3914e88b-632b-43b1-8407-6223066b98f0)
+
+**We are going to create a new forest.  Name this forest yourname.local, where yourname is your first name.**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7aec8873-4b99-4e24-aa06-f4871fcfff8f)
+
+* Enter a DSRM password 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0700de2e-f181-43be-bb52-8367f5f0a9c3)
+
+## DNS Error
+
+
+
+
+
+
+
 
 
 
