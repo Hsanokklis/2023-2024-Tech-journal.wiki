@@ -52,13 +52,13 @@ Promote the server to the domain server
 * when we are domain we have a domain!!! 
 * Domain controller that is hosting AD (it is not local to the account its local to the Domain) 
 
-** AD01
+**AD01**
 
 * Local Admin (default) 
 * - Loc
 * - Domain Admin 
 
-**Wk01
+**Wk01**
 * Local Admin (default) 
 * - Loc 
 
