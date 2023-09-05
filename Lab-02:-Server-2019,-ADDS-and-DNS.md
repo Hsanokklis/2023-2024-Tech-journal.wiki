@@ -67,8 +67,11 @@ _Another way to change Ethernet adapter options for IPv4 properties is via the n
 * Configure IPv4  
 
 > IP Address:  10.0.5.5
+
 > Netmask: 255.255.255.0
+
 > Gateway 10.0.5.2 (Make sure fw01 is running).
+
 > DNS 10.0.5.2
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cc23a862-0f84-44a9-a272-721aa07401c2)
