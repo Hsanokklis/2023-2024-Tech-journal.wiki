@@ -76,6 +76,12 @@ _Another way to change Ethernet adapter options for IPv4 properties is via the n
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cc23a862-0f84-44a9-a272-721aa07401c2)
 
+**Turn on Networking Discovery option** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1ead1398-6dd1-4be7-b57f-95702f610835)
+
+
+
 
 
 
