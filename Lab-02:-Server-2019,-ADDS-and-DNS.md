@@ -19,7 +19,7 @@ MAC address of AD01: 00:50:56:a1:ad:5f
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fc32284c-dfe9-448e-88c3-5ec1044edd31)
  
-** Server 2019 has already been installed for you.  Start the VM and configure it as shown in the following steps!** 
+**Server 2019 has already been installed for you.  Start the VM and configure it as shown in the following steps!** 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ae3bad1d-0190-42ad-b215-a38d022e8235)
 
