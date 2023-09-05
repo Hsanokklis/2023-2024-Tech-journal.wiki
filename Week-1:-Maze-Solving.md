@@ -13,7 +13,7 @@ Make sure you have done the readings for the week.  The solution to Maze #10 is 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e7c02d2e-73ae-4ffe-966c-673316222b62)
 
-*Maze 2**
+**Maze 2**
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f3ebb00a-8f85-484e-bd0d-96ec7e5e8892)
 
@@ -21,7 +21,7 @@ Make sure you have done the readings for the week.  The solution to Maze #10 is 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/83684232-61a1-44a3-ad97-a2f0c60f22cc)
 
-*Maze 4**
+**Maze 4**
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/26c6115c-7b63-49f9-813d-ec4139743d98)
 
@@ -42,6 +42,9 @@ Make sure you have done the readings for the week.  The solution to Maze #10 is 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/09d1af4d-297e-414c-b7bc-80a78a17958a)
 
 **Maze 9**
+
+
+
 
 
 
