@@ -25,5 +25,8 @@
 
 [[PyCharm Setup and Installation]]
 
+## Assignments
+
+[[Week 1: Maze Solving]]
 
 
