@@ -31,4 +31,5 @@
 * A, WWW, and Mx all are going FORWARD 
 * PTR is a pointer record ---> IP to name (its going BACKWARDS) 
 
-In the lab you will see 2 zones, with a forward lookup zone and then the PTR in the reverse look up zone 
+_In the lab you will see 2 zones, with a forward lookup zone and then the PTR in the reverse look up zone_
+
