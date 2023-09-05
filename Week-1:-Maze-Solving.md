@@ -41,4 +41,7 @@ Make sure you have done the readings for the week.  The solution to Maze #10 is 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/09d1af4d-297e-414c-b7bc-80a78a17958a)
 
+**Maze 9**
+
+
 
