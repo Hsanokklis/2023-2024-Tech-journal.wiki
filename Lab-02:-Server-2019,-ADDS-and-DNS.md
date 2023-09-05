@@ -146,6 +146,31 @@ _Info about Active Directory_
 
 ## DNS Error
 
+_Because we gave our environment a .local top level domain(TLD), an error is indicated during installation.  Valid top level domains are domains like .com, .gov, .edu, .net.  Because this is an internal domain, we will leave it as is.  The naming of local domains is the subject of many debates among systems administrators._
+
+_This is the DNS error that comes up_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fd273834-929a-4495-9d29-9e71b6863f02)
+
+* The NetBIOS name is HANNELORE
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c9c6740a-b15a-4eaa-91e5-e7dd1c2abe35)
+
+* make sure prerequisite check pass successfully and then install
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8f84fabc-3e47-453c-bbef-2164a642e699)
+
+* Successful Restart for Admin account
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/21e2daa7-5d95-4d25-85e0-05602da11010)
+
+
+
+
+
+
+
+
 
 
 
