@@ -164,6 +164,86 @@ _This is the DNS error that comes up_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/21e2daa7-5d95-4d25-85e0-05602da11010)
 
+## DNS
+
+_After installation and a lengthy reboot, you will find that your ad01 server's network configuration has changed somewhat.  Your DNS server now points to 127.0.0.1 (which is the local loopback adapter for ad01, i.e. it’s pointing back to itself), and DNS queries not handled locally are forwarded to fw01 which will in turn forward to its DNS Server._
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c0a4827b-4d19-4483-878c-ef90447fb976)
+
+## Adding a DNS Record
+
+_The following commands run from ad01 show that we cannot access fw01 by name and only by IP address.  We are going to create a DNS record on our server such that anyone using ad01 as a DNS server (including itself) can resolve the domain name fw01.yourname.local to 10.0.5.2._
+
+* type in the hostname command 
+* ping the firewall 10.0.5.2 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4252bc7c-b58e-4849-980e-8d4e444b87a8)
+
+## DNS Manager 
+
+**Find and open DNS Manager from the Server Manager/DNS/AD01 context menu**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9144d83b-06fe-452c-ad67-c0052a03d1ca)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6b85dcee-3c12-4e07-b4cd-36cfbe28655d)
+
+* Find and expand the forward lookup zone for your new domain (hannelore.local)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f9c9a8a8-69c2-4969-92af-c0db9779b079)
+
+* Select New host A
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/55e70c0a-d262-46ed-999b-f1be3aaaae11)
+
+* Add an entry for fw01
+* check "create associated pointer (PTR) record" 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f18818c3-e673-4e7e-a19d-951898661897)
+
+_When your host is added, the capability to resolve a host by its hostname is enabled.  The reverse is not true.  We cannot get a hostname by IP address until we create a reverse lookup zone_
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b3a6c3e1-2d22-4858-9407-f4e81e41e086)
+
+## Reverse DNS
+ 
+_Add a reverse primary lookup for all IP addresses in the 10.0.5.0/24 Network by selecting the New Zone options from the right-click context menu as shown below.  Use the defaults, and add a Network ID for 10.0.5._
+
+* Make a New zone in Reverse lookup zones
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/516df69a-8433-49cc-af8b-9411fcae117d)
+
+* Network ID 10.0.5.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0f59f31e-b23f-484f-9d5c-3546a764c9ef)
+
+* Completed the creation of a zone for Reverse Lookup Zones 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d5ebfc8c-3a84-40d0-9e26-3c797821e0ad)
+
+* Create an A record for the 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9061f327-c175-4358-a47b-08fcc203b66c)
+
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0a0caf0e-d4b8-42f4-8330-846b20efa38e)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
