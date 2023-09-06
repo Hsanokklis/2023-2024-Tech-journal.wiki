@@ -220,8 +220,24 @@ _Add a reverse primary lookup for all IP addresses in the 10.0.5.0/24 Network by
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d5ebfc8c-3a84-40d0-9e26-3c797821e0ad)
 
+* Go to the Forward Lookup Zone for ad01-hannelore
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0b10cb1c-3e1d-46c2-a735-6f0f9c353c67)
+
+* Go into the hannelore.local folder
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e4945655-6aa1-4e2d-9d93-31b3d7d8ff78)
+
+* Go to properties for the firewall 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d4e08ad0-8163-4ad4-9b15-33a677f373f7)
+
+* Make sure "Updated associated Pointer (PTR) record is checked 
+
+_This means that the forward A record will have an associated Reverse a record created along with it since now we have a reverse lookup zone made._ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/07c20c54-753d-45f0-8b09-0640f6c2ad6b)
+
 
 
 * Create an A record for the firewall (fw01)
