@@ -7,6 +7,7 @@ MAC address of AD01: 00:50:56:a1:ad:5f
 Admin Pw AD01: 4Hannelore
 ad01 hostname: ad01-hannelore
 DSRM pw: 262Lenne!greg
+Domain Admin pw: 262Lenne!greg
 
 
 
@@ -243,6 +244,48 @@ _This means that the forward A record will have an associated Reverse a record c
 **The Reverse Lookup zones for fw01 and ad01 should now be visible Reverse Lookup Zones**
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f3caaf39-c543-4f96-b9ee-35af55940397)
+
+## Create Named Domain Users on ad01
+
+_It is very easy to become confused between local accounts on either WKS1 and AD01 and domain accounts that are available on every system in the domain.  We are going to create a named domain administrator account as well as a named non-privileged user account._ 
+
+* Go to AD DS 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8546e6aa-329c-418e-809c-b9153d58c378)
+
+* Right click and go to Active Directory Users and Computers
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a2be48ff-2ff5-4148-a013-88c225feca71)
+
+* go to the domains user folder
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/63e3d077-952a-4ec0-9e8b-c9baa051f011)
+
+* Create a new user
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2b53e4bd-98af-4fe4-820d-1d7441b233dc)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e265f768-19ef-4c39-a2d0-a8f3a7ff94bd)
+
+_This user (first.lastname-adm) will be a Domain Administrator and will have a distinct suffix (ADM) to show this._
+
+* Click next, and make a password. UNCHECK "user must change password at next logon"
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3bc3251d-30ab-4bb2-97d1-c47e908ce783)
+
+* Confirm credentials are correct 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d1d6d181-83ed-438e-abc9-a3729f49bfa2)
+
+
+
+
+
+
+
+
+
+
 
 
 
