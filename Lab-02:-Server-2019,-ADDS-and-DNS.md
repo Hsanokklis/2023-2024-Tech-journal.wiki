@@ -220,12 +220,13 @@ _Add a reverse primary lookup for all IP addresses in the 10.0.5.0/24 Network by
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d5ebfc8c-3a84-40d0-9e26-3c797821e0ad)
 
-* Create an A record for the 
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9061f327-c175-4358-a47b-08fcc203b66c)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d4e08ad0-8163-4ad4-9b15-33a677f373f7)
 
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0a0caf0e-d4b8-42f4-8330-846b20efa38e)
+* Create an A record for the firewall (fw01)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ecf32c61-19a1-4958-942e-3273c8351e3f)
 
 
 
