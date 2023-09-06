@@ -232,17 +232,21 @@ _Add a reverse primary lookup for all IP addresses in the 10.0.5.0/24 Network by
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d4e08ad0-8163-4ad4-9b15-33a677f373f7)
 
-* Make sure "Updated associated Pointer (PTR) record is checked 
+* Make sure "Updated associated Pointer (PTR) record is checked
+
+_You need to go in, unclick it, then click it again, and then press apply. then press okay. (a process for some reason?)_  
 
 _This means that the forward A record will have an associated Reverse a record created along with it since now we have a reverse lookup zone made._ 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/07c20c54-753d-45f0-8b09-0640f6c2ad6b)
 
+**The Reverse Lookup zones for fw01 and ad01 should now be visible Reverse Lookup Zones**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f3caaf39-c543-4f96-b9ee-35af55940397)
 
 
-* Create an A record for the firewall (fw01)
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ecf32c61-19a1-4958-942e-3273c8351e3f)
+
 
 
 
