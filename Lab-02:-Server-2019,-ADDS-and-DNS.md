@@ -357,6 +357,12 @@ _You cannot ping by the unqualified "fw01" hostname because we are not a domain 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/53b6fbd5-6053-4eb7-890e-62daf4f1b84d)
 
+**If everything went well then you should be prompted for your domain admin credentials** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/10eb8bd4-3ace-4be4-a1e1-f00ef35d32f5)
+
+
+
 
 
 
