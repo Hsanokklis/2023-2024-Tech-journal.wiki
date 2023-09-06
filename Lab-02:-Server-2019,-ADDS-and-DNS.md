@@ -361,6 +361,49 @@ _You cannot ping by the unqualified "fw01" hostname because we are not a domain 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/10eb8bd4-3ace-4be4-a1e1-f00ef35d32f5)
 
+### HUZZAH! You are in the Hannelore Domain  
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3066b673-e70f-4970-bb50-d55c7ecba4b9)
+
+## Deliverables! 
+
+### Deliverable 1: Show that WK01 has successfully been added to the AD on the AD01 server. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/26de91cd-6db0-4dc0-ad44-48fda772ad16)
+
+### Deliverable 2: On AD01, select the two new users you have added and provide a screenshot.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fa3d881c-4879-4f7f-be68-0dfa049cae9a)
+
+### Deliverable 3: From powershell or a command prompt on WKS01, provide the results of the following commands in one screenshot:
+
+* nslookup 10.0.5.2 (this will perform a reverse dns query)
+
+* nslookup fw01-yourname (this will query by host name)
+
+* nslookup yourname.local (this will find the domain's DNS server)
+
+* whoami (this will show that you are logged in as DOMAIN/User
+
+* Hostname (this will show the name of your workstation)
+
+_Firstly make sure you log onto your Wk01 using your non-admin domain credentials which are hannelore.sanokklis@hannelore.local_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f16865d7-a8cb-40d2-972d-7ce41948b1a2)
+
+* Here are all the commands
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/86a9b08e-d226-4449-88ac-36539bcc4937)
+ 
+
+
+
+
+
+
+
+
+
 
 
 
