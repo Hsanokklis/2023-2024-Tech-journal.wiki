@@ -8,6 +8,7 @@ Admin Pw AD01: 4Hannelore
 ad01 hostname: ad01-hannelore
 DSRM pw: 262Lenne!greg
 Domain Admin pw: 262Lenne!greg
+Domain User pw: 262Lenne!greg
 
 
 
@@ -276,6 +277,98 @@ _This user (first.lastname-adm) will be a Domain Administrator and will have a d
 * Confirm credentials are correct 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d1d6d181-83ed-438e-abc9-a3729f49bfa2)
+
+* Go into Users, right click on the new Domain Admin and press add to group 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0eb376a4-6dce-4d85-aeed-ca8a879a7102)
+
+* Add to the Domain Admins group
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/94624f8b-8d86-4398-927a-851e9c761e6f)
+
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/726c2d1f-5286-4837-959c-5070808a2719)
+
+**Create another account that is non-privileged** 
+
+_Repeat the same steps but without adding it to the domain admin group_ 
+
+_notice that the name does not have -adm at the end of it_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2d131658-bfdd-48fa-bcbb-8efe6cfd4967)
+
+* Confirm credentials are correct
+ 
+_I couldn't use my full name again so I used Han San for my full name_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4ec9fe74-ce22-4f19-9327-bd8a538c36c7)
+
+**You should now see your Domain admin account and Normal User account** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/378d4ce9-15cf-4bf7-b36a-1a934d08bf8c)
+
+## Preparing wks01 to join yourname.local
+
+* Set wks01's DNS to 10.0.5.5 (ad01's address)
+
+_ since our DNS has those 2 new A and PTR records created earlier_ 
+
+* Go to Control Panel, Ethernet0, IPv4 config and set DNS 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6e6fa494-d775-470a-b4b1-1a3ea8ed941c)
+
+**Now we can attempt to ping a hostname. You should now be able to do a reverse lookup to fw01's RTR record using nslookup.** 
+
+_You cannot ping by the unqualified "fw01" hostname because we are not a domain joined system yet nor do we have a DNS suffix configured for yourname.local on wks01._
+
+* Command hostname 
+
+* Command whoami 
+
+* command ping fw01-hannelore
+
+* command nslookup 10.0.5.2 (firewall)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c106d873-0f5d-41b9-8e66-bfe76408a3c8)
+
+* command nslookup fw01-hannelore.hannelore.local 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1e1e465f-aafa-4d82-91e9-d63a896ca481)
+
+* command ping fw01-hannelore.hannelore.local
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c0c04623-b1ab-481c-bb67-5d0ae7b870c6)
+
+* ping the domain - ping hannelore.local 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c0f60c6a-f176-47f7-a8d4-a4fa058aa8c5)
+
+## Joining WKS01 to your new domain
+
+**Make sure the PC is renamed, mine is wks01-HanneloreSanokklis** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3f8d06f4-01a6-4e7e-923d-8ffda2a6d56c)
+
+* Go to control panel --> System and Security ---> System --> System Properties ---> Change
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4cf22aae-1436-459a-87b8-a53faae4aa52)
+
+* make the computer a member of the hannelore Domain 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/53b6fbd5-6053-4eb7-890e-62daf4f1b84d)
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
