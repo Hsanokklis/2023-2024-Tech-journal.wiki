@@ -2,6 +2,21 @@
 
 ## Readings and Lectures
 
+[[Python Introduction]]
+
+[[Python Basics]] 
+
+[[The Integer, Floating-Point, and String Data Types]]
+
+[[Integers and Floats Video]]
+
+[[Your First Program]]
+
+[Understanding Variable Types](https://www.youtube.com/watch?v=KrToaEvDzdk&ab_channel=365DataScience)
+
+[[Organizing your project files]]
+
+
 
 
 ## Assignments
