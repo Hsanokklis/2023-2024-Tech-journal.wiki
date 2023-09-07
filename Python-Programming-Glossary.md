@@ -48,7 +48,7 @@ _Math example_
 
 * Boolean ---> True or False 
 
-**Math commands**
+## **Math commands**
 
 **Division with //** 
 
