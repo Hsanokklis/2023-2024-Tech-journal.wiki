@@ -72,7 +72,25 @@ _Math example_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1b444031-9d8f-4b47-84c3-1848f18e332b)
 
+**str()** 
 
+* converts integer data type to string
+
+**int()**
+
+* converts a string data type to an integer
+
+**len()**
+
+* returns the total number of characters in a variable
+
+**float()**
+
+* converts integers(includes strings) into a float
+
+**input()** 
+
+* allows for user input 
 
 
 
