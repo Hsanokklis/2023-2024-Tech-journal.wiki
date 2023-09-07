@@ -48,6 +48,20 @@ _Math example_
 
 * Boolean ---> True or False 
 
+**Math commands**
+
+**Division with //** 
+
+* Makes the output rounded 
+
+**Division with /* 
+ 
+* divides normally 
+
+**Modulus** 
+
+* prints the remainder of a division problem 
+
 ## **Commands**
 
 **print**
@@ -92,9 +106,6 @@ _Math example_
 
 * allows for user input 
 
-**Division with //** 
-
-* Makes the output rounded 
 
 
 
