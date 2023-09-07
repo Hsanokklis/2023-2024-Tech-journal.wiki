@@ -92,6 +92,10 @@ _Math example_
 
 * allows for user input 
 
+** Division with //** 
+
+* Makes the output rounded 
+
 
 
 
