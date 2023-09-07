@@ -21,3 +21,7 @@
 
 
 ## Assignments
+
+[[Feedback - Readings for Week 2 - Data Types]]
+
+[[Week 2 Lab - Conversations with a computer]]
