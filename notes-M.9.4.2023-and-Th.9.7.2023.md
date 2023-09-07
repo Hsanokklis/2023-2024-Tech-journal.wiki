@@ -34,6 +34,14 @@ First Line of code!!
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e1658308-ed29-4661-8c6d-4f947febd58c)
 
+GPA calculator example: 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/dd2de5db-6b05-4871-9f84-e360438c7cdb)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/343f41c6-2f6b-4f19-bdbd-3c3eddc7821d)
+
+_when having a user input that might require a float, you must define your output as such or the program is going to freak out when you enter a number with decimal_ 
+
 
 
 
