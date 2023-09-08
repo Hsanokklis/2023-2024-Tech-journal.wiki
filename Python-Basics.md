@@ -9,7 +9,7 @@
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f8c1610a-8764-4100-8833-23cfd9fdf662)
 
-**Precedence or Order of Operations ** 
+**Precedence or Order of Operations** 
 
 * Order is ---> **, *,/,//,%,+,- and () trumps all 
 
