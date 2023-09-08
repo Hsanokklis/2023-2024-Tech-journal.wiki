@@ -101,9 +101,23 @@ _The middle pane should show 4 headings_
 
 **Identify the field in the Ethernet header that indicates the next layer's header**
 
+* Type: IPv4
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f9381756-50e5-4f70-832d-2d8559f588fe)
+
+
 **Identify the field in the IPv4 header that indicates the next layer's header** 
 
+* Protocol: ICMP 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7239b7d8-d855-4e3f-a1aa-5d316028bbc1)
+
+
 **Look at the very first 6 bytes in the packet - what is the purpose/role of those bytes?**
+
+The first 6 bytes contain the source and destination address for the packet. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4eb93da8-ad24-48a5-9893-96c6f767cd06)
 
 
 
