@@ -2,6 +2,8 @@
 
 [[Lab 02: DNS + ADDS Role]]
 
+[[Assignment: A Deeper Look at DNS]] 
+
 
 
 
