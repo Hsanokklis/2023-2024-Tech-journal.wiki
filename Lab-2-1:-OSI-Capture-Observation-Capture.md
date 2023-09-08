@@ -52,7 +52,66 @@
 ### Observe a simple capture - Ping outside LAN IP address 
 
 * Ping the IP address 34.174.229.22
- 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d16abe02-758f-437a-8356-54aeec672b46)
+
+**Source MAC address**
+* 48:21;0b:33:5e:44
+
+**Destination address**
+* d0:81:c5:23:bd:80
+
+**Ping your neighbors IP Address (192.168.3.116)** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b0e94bb2-b2c3-42e3-8ced-7bbc17e6596a)
+
+* Source MAC address: 48:21:0b:33:5e:44
+
+* Destination MAC address: 48:21:0b:33:57:99
+
+**Answer Question: What is the MAC address of your neighbors PC?** 
+
+* 48:21:0b:33:57:99
+
+### Review the packet headers and relate to the OSI reference model 
+
+**Inspect an ICMP Echo (Ping request packet) in Wireshark** 
+
+_The middle pane should show 4 headings_ 
+
+_* Frame n: This provides general info on the packet_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/97cf910f-7ee4-418d-8866-1aaced8257ea)
+
+_* Ethernet: This contains the decode of the bits in the ethernet Header (layer 2)_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/586a421c-5768-4861-9de2-72801a082731)
+
+_* Internet Protocol Version 4: Contains the decode of the IP v4 Header (layer 3)_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/df1eec69-23a6-45aa-9bda-1c973399451b)
+
+_* Internet Control Message Protocol: Contains the decode of the ICMP Header_ 
+
+### Answer these questions:
+
+**Identify the field in the Ethernet header that indicates the next layer's header**
+
+**Identify the field in the IPv4 header that indicates the next layer's header** 
+
+** Look at the very first 6 bytes in the packet - what is the purpose/role of those bytes?**
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
