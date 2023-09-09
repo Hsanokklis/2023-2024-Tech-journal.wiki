@@ -68,8 +68,49 @@ DNS does not use other protocols. DNS is a protocol itself.
 
 ### For use case 3, what server responds to the DNS request for champlain.edu, & is it authoritative?
 
+* No it is not authoritative 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/138fd6e5-7f74-4bcf-8e7d-77fe2ed3cccc)
+
+* The ad01 server replies to the DNS request for champlain.edu  
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e54e372f-7b38-4bcf-8e8e-0e8a03ced2be)
 
 ### What are the different types of DNS Records?  Provide a brief description of each in your own words. There are dozens of DNS record types, so discuss the more common ones (< 10 of them) but more than (CNAME,A,PTR) discussed in class.
+
+**CNAME record**
+
+A canonical name DNS record points one domain name to another domain rather then pointing to an IP address. 
+
+**NS record**
+
+A nameserver DNS record tells applications where they can find the IP address for a domain. Name servers connect a domain to the actual server that hosts a site. 
+
+**MX record**
+
+A mail exchange DNS record shows where the emails for a certain domain should be routed to, essentially it routes emails to a mail server.  
+
+**SOA record** 
+
+A start of authority DNS record store administrative information about a domain such as the email address of the admin and when the domain was updated last. 
+
+**TXT record** 
+
+A text DNS record allows for the owner of a domain store text values within in. There are some services that use text records to verify the ownership of a domain. 
+
+**SRV record** 
+
+SRV records are used to identify what computers are hosting specific services. It is able to store the IP address and port for specific services. 
+
+**CERT record** 
+
+This record stores public key certificates in the DNS. 
+
+**DCHID record** 
+
+A DCHID record can be used and created by some servers/clients to store Dynamic Host Configuration Protocol(DHCP) Information.
+
+
 
 
 
