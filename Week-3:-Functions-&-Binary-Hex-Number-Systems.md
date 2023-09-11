@@ -1,0 +1,25 @@
+### Readings/Lectures
+
+**Functions:** 
+
+[[Introduction to Functions]] 
+
+[[Commenting Functions]] 
+
+[[How to import and use the math Module]] 
+
+[[Built in Functions]] 
+
+**Binary and Hexadecimal Numbers** 
+
+[[Binary Numbers]] 
+
+[[Hexadecimal Numbers]] 
+
+[[Negative Numbers]] 
+
+[[Floating Point Precision]] 
+
+### Assignments 
+
+[[Week 3 Lab: Developing Functions]] 
