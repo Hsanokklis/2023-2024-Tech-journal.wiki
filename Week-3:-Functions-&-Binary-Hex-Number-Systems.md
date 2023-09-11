@@ -1,3 +1,5 @@
+[[notes M 9.11.2023 and Th 9.14.2023]]
+
 ### Readings/Lectures
 
 **Functions:** 
