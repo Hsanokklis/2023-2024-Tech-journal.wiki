@@ -1,6 +1,5 @@
 # Hannelore's Tech Journal FA2023 - SP2024
 ## [[Glossary]] 
-## [[Application Guides]]
 ## [[Helpful Links]]
 
 ***
