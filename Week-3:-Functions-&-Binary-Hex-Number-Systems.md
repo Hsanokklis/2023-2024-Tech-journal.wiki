@@ -10,7 +10,7 @@
 
 [[How to import and use the math Module]] 
 
-[[Built in Functions]] 
+[Built in Functions](https://docs.python.org/3/library/functions.html)
 
 **Binary and Hexadecimal Numbers** 
 
