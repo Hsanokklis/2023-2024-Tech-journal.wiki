@@ -5,6 +5,7 @@
 **Calling the function:**
 
 _This will print the function "hello_func"_
+
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/73e0da7f-c025-44ec-8c93-12372a67bcad)
 
 * This is what you should not do since if you have to change the strings you would have to go in manually and change all of them. 
