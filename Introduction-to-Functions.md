@@ -32,6 +32,7 @@ _This will print the function "hello_func"_
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7d4bce27-1edc-4453-91f9-446206ca9c39)
 
 _A parameter is the variable listed inside the parentheses in the function definition_
+
 _An argument is the value that are sent to the function when it is called_ 
 
 _https://www.w3schools.com/python/gloss_python_function_arguments.asp#:~:text=A%20parameter%20is%20the%20variable,function%20when%20it%20is%20called._
