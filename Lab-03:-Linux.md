@@ -198,6 +198,8 @@ _Systems Administrators will typically manage linux systems remotely via SSH (Se
 
 What security implementations does the .bash_history file represent? 
 
+When you view the .bash_history file, you are able to view that commands that have been executed for x amount of sessions. If a user from a previous session does not clear their .bash_history file an adversary might be able to view said commands and implement malicious code around what has been executed.
+
 * Pro: allows you to view commands you might have used in previous sessions 
 * Con: Adversaries can delete their commands by manually clearing the bash_history
 
