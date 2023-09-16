@@ -38,11 +38,25 @@ _http://osr600doc.sco.com/en/FD_files/dirC.dev.html_
 
 _I first navigated to the root directory, using cd.. and then I used cd to get to the correct directory and ls to list out the contents of network-scripts_ 
 
-### Figure out how to create a directory called "assignment" within your /home/yourname/sys255 directory.  What command would you use to copy the /etc/hosts file to your new directory?  Provide a screenshot of the tree command executed from your home directory.
+### Figure out how to create a directory called "assignment" within your /home/hannelore/sys255 directory.  What command would you use to copy the /etc/hosts file to your new directory?  Provide a screenshot of the tree command executed from your home directory.
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a3d985ae-5d7f-4948-9aa0-349f999bfd07)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2563bdcd-f94f-4b3a-9f77-17895a783787)
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8a6aafb8-6f01-4756-b5fc-445fcfd46927)
+_I used the **cd** command to get into my sys255 directory. Then I used the **mkdir** command to make the directory assignment._
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3811a67b-10ab-4938-8495-7b1f1171e77b)
+
+_I used the command **cp** (which stands for copy) to copy the hosts file into my assignment directory. I then used the **cd** command to go to my assignment directory and check that the hosts file was successfully copied to the directory._
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b957102e-9299-4187-8058-2b287fc06cf7)
+
+_Using the **tree** command you can see there are 2 directories and 1 file within my home directory._
+
+
+
+
+
+
 
 
 
