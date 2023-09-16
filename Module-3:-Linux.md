@@ -4,5 +4,5 @@
 
 [[Assignment: Linux]] 
 
-[[Quiz: AD-Ds + DNS]] 
+[[Quiz: AD/DS and DNS]] 
 
