@@ -110,6 +110,43 @@ _The hosts file displayed in nano!_
 
 * To exit nano press ctrl X 
 
+### 5. Which file contains a list of user accounts in Linux? Use the cat command to provide a screenshot of the contents of this file. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9f7c72e5-c2ea-4f5d-bfbc-fdf814121df4)
+
+_You can see information about local users in the passwd file within the /etc directory._
+
+_Sources used:_
+
+_https://phoenixnap.com/kb/how-to-list-users-linux#:~:text=Linux%20stores%20information%20about%20local,directory%2C%20and%20the%20login%20shell._
+
+### 6. Which file command would you use to create a user account name champlain and set its password. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4424c101-674e-473d-baa6-6da56b3b6f6f)
+
+_Adding the user_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/72fc6ecf-159d-4db3-b486-dbe4732bc9a3)
+
+_user has been successful added_ 
+
+_TROUBLESHOOTING: After creating my champlain user I was not able to access it since I am not the owner of the root. I tried using the sudo command but that did not work. I also tried another command I found in a forum but that didn't work either. Then I ended up using **sudo su** and that put me into root and I was able to access the directory._ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/95cd64ec-8f47-487e-a1fd-81c5fdec4567)
+
+_updating the password for the champlain directory to "champlain_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5576f7d0-64da-4b42-812c-cdf159257d3c)
+
+
+_Sources used:_ 
+
+_https://linuxize.com/post/how-to-create-users-in-linux-using-the-useradd-command/_ 
+_https://www.cyberciti.biz/faq/linux-set-change-password-how-to/_
+
+
+
+
 
 
 
