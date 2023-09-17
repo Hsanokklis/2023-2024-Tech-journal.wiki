@@ -164,8 +164,9 @@ _https://stackoverflow.com/questions/16961084/linux-shell-commands-cat-and-grep_
 
 ### 10: What is the difference between su and sudo -i?
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6bf462cf-ca67-4fcf-a459-4feb235cb507)
+**sudo** is to run one command as root, but if you do **sudo -i** then you're asking for a session so you can run more than one command as root
 
+**su** is to (s)witch (u)sers, defaulting to root if you don't specify and it always spawns a session which would let you run more than one command if you want to 
 
 
 ### 11: You know parts of the command and you want to acacomplish something, yet need to know more about the command and what options there are first. Where can you look in Linux to find additional information about a specific command? Provide a screenshot where you find more information about the “tree” command. 
