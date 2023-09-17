@@ -92,6 +92,35 @@ _TROUBLESHOOTING: the file was not showing anything within it when I ran the vi 
 
 * to escape from the VIM text editor, type in :q 
 
+**Nano Text Editor** 
+
+Install nano using:  
+
+* sudo yum install nano
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d40a06e2-a7e6-4fda-a38b-52dbcdd0f173)
+
+_It happened to be already installed_ 
+
+_The hosts file displayed in nano!_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fc540f36-4297-4fad-8af8-5c7cee4ca3f4)
+
+**Helpful Hint**
+
+* To exit nano press ctrl X 
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
