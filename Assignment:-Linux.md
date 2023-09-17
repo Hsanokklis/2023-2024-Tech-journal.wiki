@@ -158,9 +158,27 @@ _https://phoenixnap.com/kb/grep-multiple-strings#:~:text=The%20basic%20grep%20sy
 _https://stackoverflow.com/questions/16961084/linux-shell-commands-cat-and-grep_
 
 
-### 8: In your own words, please list out the process for setting a static IP address on CentOS Linux (you did this in the lab and it is documented in the video and the wiki links) Provide a link to your tech journal article. 
+### 8: In your own words, please list out the process for setting a static IP address on CentOS Linux (you did this in the lab and it is documented in the video and the wiki links) Provide a link to your tech journal article.
+
+**Here are the steps for setting up a static IP address on CentOS Linux:**
+
+* Get to the Network manager text user interface by typing in nmtui 
+* Edit the connection 
+* Change the IPv4 address to manual 
+* Set the IPv4 address, gateway, DNS server and search domains 
+* Set the hostname of the system (if you so chose to) 
+* Exit the program and restart the system 
+* Check that configurations were applies with ifconfig command 
+
+ 
 
 ### 9: What is a shell in Linux?
+
+A shell is a program that takes commands from the keyboard and gives them to the OS to perform. The program called bash acts as the shell on most Linux systems. 
+
+_source used:_ 
+
+_https://linuxcommand.org/lc3_lts0010.php_ 
 
 ### 10: What is the difference between su and sudo -i?
 
@@ -171,6 +189,9 @@ _https://stackoverflow.com/questions/16961084/linux-shell-commands-cat-and-grep_
 
 ### 11: You know parts of the command and you want to acacomplish something, yet need to know more about the command and what options there are first. Where can you look in Linux to find additional information about a specific command? Provide a screenshot where you find more information about the “tree” command. 
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0670d2f9-63d9-4906-a282-61a2f2deba61)
+
+_you can find more information about a command using the command manual. You can get to this by typing in **man** followed by the command you want to learn more about. In this case we are looking at the command manual page for the command **tree**._ 
 
 ### 12. What command would you use (be specific) to find out who is logged into the computer right now.  Provide a screenshot.
 
