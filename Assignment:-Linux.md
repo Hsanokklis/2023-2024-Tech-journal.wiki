@@ -84,8 +84,16 @@ _TROUBLESHOOTING: the file was not showing anything within it when I ran the vi 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0dae2adf-648c-4b20-86c9-da02d28b806e)
 
-**Helpful hints:** 
+**Helpful hints:**
+ 
 * ~ refers to the user directory, so instead of the /home directory it refers to /home/hannelore.  
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6f3bc0d2-2beb-49a2-b1e4-890e09ae3081)
+
+* to escape from the VIM text editor, type in :q 
+
+
+
 
 
 
