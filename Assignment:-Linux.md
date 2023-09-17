@@ -84,6 +84,10 @@ _TROUBLESHOOTING: the file was not showing anything within it when I ran the vi 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0dae2adf-648c-4b20-86c9-da02d28b806e)
 
+**Helpful hints:** 
+* ~ refers to the user directory, so instead of the /home directory it refers to /home/hannelore.  
+
+
 
 
 
