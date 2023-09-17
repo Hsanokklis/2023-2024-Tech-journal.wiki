@@ -76,11 +76,15 @@ _using the vi or vim command will open the hosts file in the vim CLI editor_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/005cc8b2-a93a-4fbb-9c1c-1b3752f3022b)
 
+_Within the VIM editor_
+
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/12f04758-5c99-43b3-afef-977b06c06b30)
 
-_TROUBLESHOOTING: the file was not showing anything within it when I ran the vi sys255/assignment/hosts command. This was because I was in the /home directory and not the /home/hannelore directory. The /hannelore directory contains all the files of the user ie me. The /home directory is one step above that so it didn't show the files because I was missing the /hannelore directory. If I was in the /home directory and then did /hannelore/sys255/assignment/hosts command it would have worked. 
+_TROUBLESHOOTING: the file was not showing anything within it when I ran the vi sys255/assignment/hosts command. This was because I was in the /home directory and not the /home/hannelore directory. The /hannelore directory contains all the files of the user ie me. The /home directory is one step above that so it didn't show the files because I was missing the /hannelore directory. If I was in the /home directory and then did /hannelore/sys255/assignment/hosts command it would have worked._
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0dae2adf-648c-4b20-86c9-da02d28b806e)
+
+
 
 
 
