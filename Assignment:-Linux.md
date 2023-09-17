@@ -122,13 +122,13 @@ _https://phoenixnap.com/kb/how-to-list-users-linux#:~:text=Linux%20stores%20info
 
 ### 6. Which file command would you use to create a user account name champlain and set its password. 
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4424c101-674e-473d-baa6-6da56b3b6f6f)
-
 _Adding the user_ 
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/72fc6ecf-159d-4db3-b486-dbe4732bc9a3)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4424c101-674e-473d-baa6-6da56b3b6f6f)
 
 _user has been successful added_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/72fc6ecf-159d-4db3-b486-dbe4732bc9a3)
 
 _TROUBLESHOOTING: After creating my champlain user I was not able to access it since I am not the owner of the root. I tried using the sudo command but that did not work. I also tried another command I found in a forum but that didn't work either. Then I ended up using **sudo su** and that put me into root and I was able to access the directory._ 
 
