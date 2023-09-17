@@ -1,6 +1,6 @@
 _Use configured dhcp01 for all commands and screenshots_ 
 
-### **List five common Linux directories and briefly state their purpose** 
+### **1: List five common Linux directories and briefly state their purpose** 
 
 1. / (the root directory)
 
@@ -32,13 +32,13 @@ _https://linuxhandbook.com/linux-directory-structure/_
 
 _http://osr600doc.sco.com/en/FD_files/dirC.dev.html_
 
-### **Which command would you use to change directories to /etc/sysconfig/network-scripts/? Provide a screenshot of the command and a listing of the contents of that directory.**
+### **2. Which command would you use to change directories to /etc/sysconfig/network-scripts/? Provide a screenshot of the command and a listing of the contents of that directory.**
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/12ccb35a-6721-4baa-bda3-07d8594baf6c)
 
 _I first navigated to the root directory, using cd.. and then I used cd to get to the correct directory and ls to list out the contents of network-scripts_ 
 
-### Figure out how to create a directory called "assignment" within your /home/hannelore/sys255 directory.  What command would you use to copy the /etc/hosts file to your new directory?  Provide a screenshot of the tree command executed from your home directory.
+### 3. Figure out how to create a directory called "assignment" within your /home/hannelore/sys255 directory.  What command would you use to copy the /etc/hosts file to your new directory?  Provide a screenshot of the tree command executed from your home directory.
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2563bdcd-f94f-4b3a-9f77-17895a783787)
 
@@ -52,7 +52,7 @@ _I used the command **cp** (which stands for copy) to copy the hosts file into m
 
 _Using the **tree** command you can see there are 2 directories and 1 file within my home directory._
 
-### What are the two major text editors used in Linux? Provide a screenshot of ~/sys255/assignment/hosts in each of these editors. 
+### 4. What are the two major text editors used in Linux? Provide a screenshot of ~/sys255/assignment/hosts in each of these editors. 
 
 * The 2 major text editors in Linux are Command-line text editors and GUI text editors.
 
