@@ -138,11 +138,24 @@ _updating the password for the champlain directory to "champlain_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5576f7d0-64da-4b42-812c-cdf159257d3c)
 
-
 _Sources used:_ 
 
 _https://linuxize.com/post/how-to-create-users-in-linux-using-the-useradd-command/_ 
 _https://www.cyberciti.biz/faq/linux-set-change-password-how-to/_
+
+
+### 7: Which command is used to search for words or files as a pipe ("|") after a command (example: command : ______ search).  Provide a screenshot where you search the concatenated (cat) output of the file from #5 for your username.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/80986b15-2800-421d-97cd-6289cacc8ca4)
+
+_I used the **grep** command to serach within the passwd file_
+
+
+_Source used:_ 
+
+_https://phoenixnap.com/kb/grep-multiple-strings#:~:text=The%20basic%20grep%20syntax%20when,before%20pipe%20%7C%20for%20regular%20expressions._
+
+_https://stackoverflow.com/questions/16961084/linux-shell-commands-cat-and-grep_
 
 
 
