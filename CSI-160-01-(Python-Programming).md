@@ -5,3 +5,6 @@
 ## [[Week 2: Introduction to Python]]
 
 ## [[Week 3: Functions & Binary/Hex Number Systems]] 
+
+## [[Week 4: Decision Structures]] 
+
