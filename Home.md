@@ -16,5 +16,5 @@
 
 ## Courses
 
-* [[NET-150-01 (Networking Fundamentals)]]
-* [[SEC-250-01 (Computer and Network Security)]]
+* [[SEC-260 (Web and Application Security)]]
+* [[SYS-265 (Sysadmin and Net Services II)]]
