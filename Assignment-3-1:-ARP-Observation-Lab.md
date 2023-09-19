@@ -8,7 +8,7 @@
 
 ### Capture and Analyze an ARP Request 
 
-** Open the terminal and run ip route** 
+**Open the terminal and run ip route** 
 
 * The default gateway is at 192.168.3.250 
 
