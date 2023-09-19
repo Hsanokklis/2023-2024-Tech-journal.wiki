@@ -7,9 +7,9 @@
 
 ## Courses
 
-* [[CSI-160 (Python Programming)]]
-* [[SYS-255 (Sysadmin & Net Services I)]]
-* [[NET-215 (Network Protocols)]]
+* [[CSI-160-01 (Python Programming)]]
+* [[SYS-255-01 (Sysadmin & Net Services I)]]
+* [[NET-215-01 (Network Protocols)]]
 
 
 # Spring 2024
