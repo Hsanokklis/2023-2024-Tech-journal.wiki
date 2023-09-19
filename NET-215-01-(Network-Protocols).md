@@ -2,3 +2,4 @@
 
 ## [[Week 2: OSI and TCP/IP Models]] 
 
+## [[Week 3: Layer 2 Addressing and ARP]] 
