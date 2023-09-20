@@ -194,9 +194,20 @@ _As an administrative power user (-adm), release the current DHCP release and th
 
 *  release your current DHCP release using the following command **ipconfig /release**
 
+* renew your configuration with **ipconfig /renew** 
+
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/104a3c3e-ec72-46b2-aeca-bd309cb42efd)
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6a42a5d7-31b3-41e8-9e2f-987fd5a91850)
+* ipconfig to see all the addresses
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e417702e-2dbc-419a-852b-452fbcd1a75b)
+
+## Deliverable 3.  Provide a screenshot that shows the 4 Key DHCP Messages.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/351ae053-75c1-45f4-b342-2655356957b5)
+
+
+
 
 
 
