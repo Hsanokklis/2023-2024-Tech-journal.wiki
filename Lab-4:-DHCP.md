@@ -180,8 +180,6 @@ _You can run any linux command on windows powershell_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f6dc0d2b-45ca-4799-89c4-7dcc8dd2ccf1)
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c077b727-ee62-4789-8775-65523493428b)
-
 
 ### Deliverable 2.  Log back into dhcp01 and find the DHCP log associated with wks01's request for DHCP information.  Take a snapshot similar to the one below.  The IP address, the workstation name, the layer 2 address should all match between deliverables 1 and 2.
 
@@ -214,6 +212,13 @@ _As an administrative power user (-adm), release the current DHCP release and th
 _The red marks the default lease time_ 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/526a56b6-474d-4229-a2db-7c2682419501)
+
+_Reconfigured conf file with new lease set_
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c077b727-ee62-4789-8775-65523493428b)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/816f007d-f0a7-482a-a5bf-657ef950958f)
+
 
 _Source used: https://linuxhint.com/dhcp_server_centos8/_ 
 
