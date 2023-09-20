@@ -217,10 +217,11 @@ _Reconfigured conf file with new lease set_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c077b727-ee62-4789-8775-65523493428b)
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/816f007d-f0a7-482a-a5bf-657ef950958f)
-
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/93b24809-79c2-47a3-9419-b56d749b47c3)
 
 _Source used: https://linuxhint.com/dhcp_server_centos8/_ 
+
+_TROUBLESHOOTING: I had to do the command **systemctl restart dhcp** to get the lease times to actually apply. Then I had to go to my workstation and do ipconfig /release and ipconfig /renew to actually get the lease times to show up_ 
 
 
 ## Deliverable 5. Tech Journal Entry - Explore 3 other items related to DHCP, and dig into their related Wireshark captured packets.
