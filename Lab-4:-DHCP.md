@@ -54,7 +54,41 @@ _once in vim, press "i" to go to insert mode to be able to type_
 
 https://www.computerhope.com/unix/uvi.htm
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/80aa430e-91d2-414b-9841-23a869c340d2)
+* vi filename or vim vim filename 
+
+Goes into the file
+
+* h --> left 
+* j --> down 
+* k --> up 
+* l --> right 
+
+* Esc 
+
+Cancel any command you've started typing
+
+* Return 
+
+complete certain commands and execute them 
+
+* Delete 
+
+interrupts anything that the editor has been doing and brings you back to the default state of the editor
+
+* ZZ 
+
+will write the contents of the buffer into the file you editing 
+
+* :q 
+
+This will quit vi 
+
+* i 
+
+will allow you to start typing in vi 
+
+
+
 
 
 
