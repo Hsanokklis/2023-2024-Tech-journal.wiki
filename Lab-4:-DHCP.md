@@ -206,6 +206,11 @@ _As an administrative power user (-adm), release the current DHCP release and th
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/351ae053-75c1-45f4-b342-2655356957b5)
 
+## Deliverable 4. Figure out how to change the default lease time given to dhcp clients to 1 hour with a max lease time of four hours. Provide a screenshot displaying the new configuration, along with the shot confirming the change.
+
+## Deliverable 5. Tech Journal Entry - Explore 3 other items related to DHCP, and dig into their related Wireshark captured packets.
+
+
 
 
 
