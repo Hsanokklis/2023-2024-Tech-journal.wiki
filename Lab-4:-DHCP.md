@@ -180,6 +180,9 @@ _You can run any linux command on windows powershell_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f6dc0d2b-45ca-4799-89c4-7dcc8dd2ccf1)
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c077b727-ee62-4789-8775-65523493428b)
+
+
 ### Deliverable 2.  Log back into dhcp01 and find the DHCP log associated with wks01's request for DHCP information.  Take a snapshot similar to the one below.  The IP address, the workstation name, the layer 2 address should all match between deliverables 1 and 2.
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3e22df7b-cf4b-4a2a-91f4-e1afd4186cd2)
@@ -207,6 +210,13 @@ _As an administrative power user (-adm), release the current DHCP release and th
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/351ae053-75c1-45f4-b342-2655356957b5)
 
 ## Deliverable 4. Figure out how to change the default lease time given to dhcp clients to 1 hour with a max lease time of four hours. Provide a screenshot displaying the new configuration, along with the shot confirming the change.
+
+_The red marks the default lease time_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/526a56b6-474d-4229-a2db-7c2682419501)
+
+_Source used: https://linuxhint.com/dhcp_server_centos8/_ 
+
 
 ## Deliverable 5. Tech Journal Entry - Explore 3 other items related to DHCP, and dig into their related Wireshark captured packets.
 
