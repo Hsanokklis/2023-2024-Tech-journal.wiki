@@ -46,13 +46,17 @@ _Succesfully installed the DHCP package_
 
 * open the dhcp config files in vim with command **vi /etc/dhcp/dhcpd.conf
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1b61712e-9097-4f6c-b09c-16ba3bf8be64)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c1f401b3-244f-4ee0-98bf-fdcf866722d3)
 
 _once in vim, press "i" to go to insert mode to be able to type_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a3a83d6b-9ce1-45f9-9409-914c288e43fb)
 
 ## VIM helpful commands!  
 
 https://www.computerhope.com/unix/uvi.htm
+
+https://www.cyberciti.biz/faq/how-do-i-save-changes-in-vim/
 
 * vi filename or vim vim filename 
 
@@ -75,9 +79,9 @@ complete certain commands and execute them
 
 interrupts anything that the editor has been doing and brings you back to the default state of the editor
 
-* ZZ 
+* :w 
 
-will write the contents of the buffer into the file you editing 
+will write the contents to save them
 
 * :q 
 
@@ -86,6 +90,47 @@ This will quit vi
 * i 
 
 will allow you to start typing in vi 
+
+*** 
+
+** Copy word for word the command below into Vim** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4e845eb7-0469-4bea-9afc-7e53ed792051)
+
+_The copied commands_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/91b7e6d7-29ad-457a-9606-33ab9caebbda)
+
+* Press esc and then use :w to write the commands
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/10f6c176-166b-4de4-a1ba-02881e1607eb)
+
+* cat the file to make sure it actually saved the configurations
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f1906197-3df8-47f5-95e9-2e8bea8e1fa5)
+
+### Start DHCP Services 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/14c7a201-fed4-4f9f-9919-b545d4070a39)
+
+_Understanding the **systemd** command_ 
+
+https://www.linux.com/training-tutorials/understanding-and-using-systemd/
+
+* systemctl is how you stop, stop and status services 
+
+**Start DHCP** 
+
+* 
+
+
+
+
+
+
+
+
+
 
 
 
