@@ -186,6 +186,21 @@ _You can run any linux command on windows powershell_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4e36cb90-ee39-4a08-ad41-21b52224cff5)
 
+### Wireshark 
+
+**Run a capture session against WKS01's Ethernet0 adapter.**
+
+_As an administrative power user (-adm), release the current DHCP release and then renew it on WKS01.  Your objective: Capture the four DHCP messages between client and server._
+
+*  release your current DHCP release using the following command **ipconfig /release**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/104a3c3e-ec72-46b2-aeca-bd309cb42efd)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6a42a5d7-31b3-41e8-9e2f-987fd5a91850)
+
+
+
+
 
 
 
