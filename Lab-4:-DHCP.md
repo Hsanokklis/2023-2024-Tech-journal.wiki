@@ -121,7 +121,87 @@ https://www.linux.com/training-tutorials/understanding-and-using-systemd/
 
 **Start DHCP** 
 
-* 
+* systemctl start dhcpd 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8f9ac141-22bd-47a6-beaa-23f06a59efc0)
+
+**Check the DHCP status**
+
+_the dhcp**D** means it’s a [Daemon](https://en.wikipedia.org/wiki/Daemon_(computing)), which is Linux speak for Service https://en.wikipedia.org/wiki/Daemon_(computing)_
+
+* Use command systemctl status dhcpd
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/62b1293e-4aad-4ef2-9567-1a07303395e8)
+
+### Enabling the service to start at boot 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/af9a2373-d8ed-4f8b-9a68-a00036cb902c)
+
+* command systemctl enable dhcpd
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/eb4d1e98-b031-4e02-ae8d-5820388122e8)
+
+### Configuring the Firewall to allow incoming DHCP requests
+
+_The default configuration on CentOS is to enable the firewall and allow both ICMP and SSH requests in.  The DHCP server will not work until we enable the firewall.  We will be using **firewalld** and the **firewall-cmd** utility to make this happen.  The **“firewall-cmd --list-all”** option shows the default firewall that allows dhcpv6-client (not to be confused with dhcp server) and ssh.  We will add the dhcp service (as opposed to its ports)._
+
+* Command firewall-cmd --list-all
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2b93b7a0-86da-4acd-a56f-0170ed0334dc)
+
+_The --permanent flag is important.  If you fail to add this, the next time you reboot, your changes will be lost.  Make sure you reload the firewall to invoke the change.  List all the rules and make sure your dhcp service has been added._
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/432fc1d7-93d6-4070-b374-6ebaf09a8a50)
+
+* firewall-cmd --add-service=dhcp --permanent
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/07d1f9c3-4d48-41b5-95a1-41b8dc0d5455)
+
+* firewall-cmd --reload
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/28e1611c-b713-44b5-96be-029c5d2992e9)
+
+* firewall-cmd --list-all (you should see that there is an additional dhcp in the services section
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f9945827-5a5e-4653-8ba6-71ea0235bc21)
+
+### Windows 10 DHCP Client
+
+**As a privileged user, you will now re-configure networking on WKS01 to use dynamic addressing rather than static addresses**
+
+_You can run any linux command on windows powershell_
+
+* Go to Ethernet0 and to IPv4 settings 
+* Select "Obtain an IP address automatically" for both sections
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c9e0ee3b-d280-4619-a9be-47d02e50fbee)
+
+### Deliverable 1: Take a snapshot of the results of ipconfig /all.  Note the DHCP server of 10.0.5.3 should be there, your IP address should be the first IP address in the scope you set earlier.  Your domain name, netmask and gateway should also be set correctly.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f6dc0d2b-45ca-4799-89c4-7dcc8dd2ccf1)
+
+### Deliverable 2.  Log back into dhcp01 and find the DHCP log associated with wks01's request for DHCP information.  Take a snapshot similar to the one below.  The IP address, the workstation name, the layer 2 address should all match between deliverables 1 and 2.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3e22df7b-cf4b-4a2a-91f4-e1afd4186cd2)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4e36cb90-ee39-4a08-ad41-21b52224cff5)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
