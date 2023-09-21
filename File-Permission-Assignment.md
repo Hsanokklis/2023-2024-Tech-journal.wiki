@@ -12,7 +12,79 @@
 
 ***
 
-* SSH to DHCP
+### Procedure
+
+**SSH to DHCP on wks01**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ecd58af7-e03b-49d6-979c-94af6a6a6375)
+
+**Add Bob, Alice and Fred as users** 
+
+* use command adduser 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9aaee746-35ce-45a7-8e1b-83e79a7900d5)
+
+
+**Give Bob a password** 
+
+* used command passwd bob 
+
+_password is hello_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d500b9b3-2f0f-4439-ab38-bf90c523482c)
+
+* ls /home to view all the users
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5e4d5eea-b762-4a29-8b1f-6aed2527b1b1)
+
+* ls -ld 
+
+_the -ld command lets you see the permissions for a directory. Doing this command in the "alice" directory lets you see the permissions for that directory_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/af0678b2-a1fa-408a-a13a-a7486558fd88)
+
+_The first alice is the owner of the file, the second alice is the group the file is in_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/56cd83e9-c44b-4ef3-a590-ee98ddeac6c5)
+
+**Here are the file permissions:**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/37ad6725-17af-4eb7-9c64-a19cd8321d7a)
+
+* the first letter indicates the **type of file** in this case it is a directory because it is a **d** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c88592ee-8b90-487a-9d61-d633bab48ca6)
+
+* The next 3 letters are the permissions for the owner of the file (which are read, write and execute) 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d8050bbf-4bcb-4f11-b4f6-cd0b0c28f32a)
+
+* the next 3 spaces indicate the permissions for the group
+
+_when a user is created, a new group is created and the user is then assigned to that group_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6d08c53a-e4a6-41c9-9846-2590f655fca3)
+
+* the last 3 spaces indicate the permissions for "other" 
+
+_ie people who are not in the group and not an owner of the file. This is what causes a lot of problems in the Cyber world because people don't set their other permissions correctly and people can easily gain access to things that should not be able to_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/07dc3e2a-1c97-4f85-b483-d5ed0db7165f)
+
+_Everyone needs to be able to read the /etc/passwd file. It is used to keep track of all the registered accounts that are on a system. Root is the owner of the /etc/passwd file._ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/94d7be29-9f13-46d2-b659-858a401a64cb)
+
+
+
+
+
+
+
+
+
+
+
 
 
 
