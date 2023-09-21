@@ -132,13 +132,24 @@ _a really good link used to understand the permissions https://www.pluralsight.c
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a6755c00-b884-4399-b86f-027565b9a5a3)
 
-**Become alice!**
+### Become alice!
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/854abddd-7e00-479b-b6ff-0b00f98eaddc)
 
-_ TROUBLESHOOTING: I couldn't do anything in the alice directory because I needed alice's password so I had to go back to the hannelore user and then change all the passwords for the users before I started back up again_ 
+_TROUBLESHOOTING: I was not able to see alice's home directory when I switched her user. I noticed that when I switched it would put me in the root directory rather then the ~ (home) directory. I fixed this by typing the command cd ~ and that put me in the correct directory._
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/bd77aab3-cea9-4b6f-97ae-6afc7f2b80fe)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/de64bbfc-68f1-4a20-b39e-47c8d422ea63)
+
+**Create an alice.txt file within the alice directory** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/12e45f7c-e21d-452f-95b6-a59169731f78)
+
+**Switch the user to bob and see if he can access the alice file** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0f2113bb-d5c7-4af0-a114-79295496eec5)
+
+_Bob does not have permissions to view the file within the directory!_ 
+
 
 
 
