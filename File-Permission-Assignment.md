@@ -69,11 +69,21 @@ _when a user is created, a new group is created and the user is then assigned to
 
 _ie people who are not in the group and not an owner of the file. This is what causes a lot of problems in the Cyber world because people don't set their other permissions correctly and people can easily gain access to things that should not be able to_ 
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/07dc3e2a-1c97-4f85-b483-d5ed0db7165f)
+**Example:** 
 
 _Everyone needs to be able to read the /etc/passwd file. It is used to keep track of all the registered accounts that are on a system. Root is the owner of the /etc/passwd file._ 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/94d7be29-9f13-46d2-b659-858a401a64cb)
+
+* root can read and write to the file (-rw-) 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c7c4749c-715f-40e2-8375-90e3fe1b7b69)
+
+* the root group can read the file (r--) 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3bfcfb5c-546e-478a-b7bb-88b43350efa8)
+
+* Everyone else can read the file (r--)
 
 
 
