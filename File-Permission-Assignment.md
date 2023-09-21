@@ -42,6 +42,10 @@
 
 * allows you to change the group 
 
+**chown** 
+
+* allows you to change the ownership of the file
+
 **chmod (ugo)(-+)(rwx) file**
 
 * allows you to change permissions of a file
@@ -254,6 +258,73 @@ _fred is in the marketing group so he was able to write a file to the directory_
 _if you want to know what you groups you are in you can do the command **id** and it will show you_ 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/37d9c272-1a5f-42a2-8445-f97e6ae91064)
+
+### Solve the Issues! 
+
+**Only the marketing group should have access to a file you create called /marketing/newproducts.txt**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0e58efc0-59ff-48c0-bf06-0d577f9a22fb)
+
+_alice does not have permission to view the file in marketing because she is not in the group_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d0f34359-c9eb-4eda-81bd-5c7d5432e197)
+
+_bob can see the file because he is in the marketing group_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3380fedb-8462-4a70-93cb-8b69c73fdfff)
+
+_fred can see the marketing group_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/480517da-38a5-405a-81ec-e9cb1269d75f)
+
+_I updated the permissions so that the marketing group can read, write and execute the file, and other users have no permissions at all._ 
+
+
+**Bob and Fred should be able to see newproducts.txt, but only Fred should be able to modify the file**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e336deec-00b9-4325-85e2-346868df522e)
+
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f17126f2-3aad-42fd-bfc0-d9c3960139e2)
+_Fred is now the owner of the file, which means I can set his permissions to be different then Bob but he is still in the same group_
+
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8dc301b4-ab16-449e-8de2-114cbed50d50)
+
+_I was able to modify the newproducts.txt file with Fred!_ 
+
+
+**Alice is the manager. The new file /management/bobreview.txt should only be accessible to Alice and the management group.** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1549fa37-ad0c-475c-b17e-c248190feb9f)
+
+_the group has been changed to management_
+
+The read, write and execute settings have been set for the owner and group and other users are not allowed to access the folder. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2cf433c3-9ae5-4acb-80dc-b34d8ca7f0d3)
+
+
+## Deliverable 1
+
+ls -ld /marketing
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a7e25d23-f8b8-45bb-9403-854cbf143f59)
+
+
+ls -l /marketing
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/72ccd77d-2eb3-4c30-92a2-3640c79e0a7d)
+
+ls -ld /management
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e8d29619-254a-4e28-990b-fecb4536a626)
+
+ls -l /management
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b366a183-8bcb-4186-83b4-97584d0d8ad8)
+
+
 
 
 
