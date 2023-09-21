@@ -55,6 +55,7 @@ and/or operators always take two Boolean values, so they're considered binary op
 ### Truth Table 
 
 Shows every possible result of a Boolean operator
+
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3ab8f65b-0202-46cf-9bf5-c3f6cdf9bbae)
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4186899a-0754-4d4d-b628-d9a04d61b6cb)
