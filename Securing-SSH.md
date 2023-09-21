@@ -1,7 +1,7 @@
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/65ab9a2c-1823-4081-8c54-a751c51ba16e)
 
 
-**Go to vi /etc/ssh/sshd_config
+**Go to vi /etc/ssh/sshd_config**
 
 * find **PermitRootLogin** and change yes to no
 
