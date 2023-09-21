@@ -20,7 +20,7 @@ _TROUBLESHOOTING: to actually have any failed log in attempts I had to sign out 
 
 ## Deliverable 2.  Figure out how to determine what root’s uid (user id) is.  What is it and based on the logs, what logic is used to prevent root's login?
 
-The roots User ID is zero. I would assume that preventing the roots login means that any user with the UID of zero is blocked from logging in.
+The roots User ID is zero. I would assume that preventing the roots login means that any user with the UID of zero will be returned as false and this blocked from logging in. 
 
 
 
