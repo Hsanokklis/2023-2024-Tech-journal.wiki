@@ -7,5 +7,6 @@
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a1fc9b4a-eb82-4a4c-8e27-5b46e213ecf9)
 
+_Changed to no_ 
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/efc00865-d386-4707-833f-332c76d3c3d2)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9bde6712-9dbd-42c2-8d95-1722172fee3b)
