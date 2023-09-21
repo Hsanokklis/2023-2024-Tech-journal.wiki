@@ -3,3 +3,5 @@
 [[Lab 4: DHCP]] 
 
 [[File Permission Assignment]] 
+
+[[Securing SSH]] 
