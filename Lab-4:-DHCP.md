@@ -40,7 +40,7 @@ _Succesfully installed the DHCP package_
 
 ### Configuring DHCP Services 
 
-* execute command **sudo -i** 
+**execute command **sudo -i** 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f1c5cc80-c822-4719-bd9e-f4160c3a8b53)
 
@@ -225,6 +225,63 @@ _TROUBLESHOOTING: I had to do the command **systemctl restart dhcp** to get the 
 
 
 ## Deliverable 5. Tech Journal Entry - Explore 3 other items related to DHCP, and dig into their related Wireshark captured packets.
+
+**The DORA process** 
+
+DHCP is used to get an IP address for the client from the server. DHCP does this with packet exchanges. This process is called the DORA process. 
+
+* DHCP Discover 
+* DHCP Offer 
+* DHCP Request 
+* DHCP ACCEPT 
+
+Here is an example of the DORA process in wireshark 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/959dfe90-1a7d-4da0-80f4-316e248bff44)
+
+**DHCP Renewal Process**
+
+Once the DHCP lease is up the client will need to renew the lease. To do this the client has to send 2 DHCP frame to get the new IP address. 
+
+* DHCP Request 
+
+This will be the same as a normal DHCP request packet but the client IP address will have the clients current IP. The client can just renew its current address so it doesn't need to be assigned another one. 
+
+* DHCP ACK 
+
+This packet is an acknowledgement of the DHCP request
+
+_Source used: https://linuxhint.com/explain-dhcp-using-wireshark/_
+
+**DHCP(BOOTP) Statistics**
+
+This information field gives information of the DHCP packets in your capture. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a5a8257b-926e-4827-b90e-ec4f7bbc24a9)
+
+* ACK --> shows acknowledged requests send to the DHCP server
+* Active Lease Query --> Requests on lease for a limited time period and expires after timeout
+* Bulk Lease Query --> shows requests on lease for IP addresses that have been provided with an IP address for a certain time period in bulk 
+* Decline --> declined requests 
+* Discover --> Discover nearby configuration device to send request for IP address 
+* Force Renew --> Used when a temp IP is about to expire but the session is still active. 
+* Inform --> info about success, failure, timeout time etc. 
+* Lease Active --> shows active requests acknowledged by the server 
+* Lease Query Done --> shows queries that are completed
+* Lease Query Status --> shows status of queries like done, unknown, unassigned etc. 
+* Lease Unassigned --> shows unassigned queries
+* Lease Unknown --> queries that do not reach the server
+* Lease Query -->lists queries that interact with DHCP server
+* NAK --> Negative Acknowledgement, shows queries that are not acknowledged
+* Offer --> response to the discover query for providing IP addresses
+* Release --> the temporary Ips are released once they are no longer needed in a session 
+* Request --> used to make a request for a temporary IP address
+* TLS --> Transport Layer Security, used in encrypting data sent over the internet. 
+
+_Source used: https://www.geeksforgeeks.org/dhcp-bootp-statistics-in-wireshark/_
+
+
+
 
 
 
