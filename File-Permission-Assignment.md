@@ -14,43 +14,43 @@
 
 ### Helpful Commands 
 
-* adduser 
+**adduser** 
 
-adds a user 
+* adds a user 
 
-* passwd 
+**passwd** 
 
-changes password for a user 
+* changes password for a user 
 
-* ls -ld 
+**ls -ld** 
 
-lets you see the permissions for a directory
+* lets you see the permissions for a directory
 
-* ls -l 
+**ls -l** 
 
-lets you see all the files and their permissions within a directory
+* lets you see all the files and their permissions within a directory
 
-* groupadd 
+**groupadd** 
 
-adds a new group
+* adds a new group
 
-* usermod -aG marketing bob/fred
+**usermod -aG marketing bob/fred**
 
-adds a user to a group 
+* adds a user to a group 
 
-* chgrp 
+**chgrp**
 
-allows you to change the group 
+* allows you to change the group 
 
-* chmod (ugo)(-+)(rwx) file
+**chmod (ugo)(-+)(rwx) file**
 
-allows you to change permissions of a file
+* allows you to change permissions of a file
 
-ugo - user, group, other 
+* ugo - user, group, other 
 
--+ adding or taking away permissions 
+* -+ adding or taking away permissions 
 
-rwx - read, write, execute
+* rwx - read, write, execute
 
 ***
 
