@@ -5,6 +5,7 @@
 **Create a new user called Fred and two new groups called Marketing and Management**
 
 **Bob and Fred should be in the Marketing Group**
+
 **Alice should be in the Management Group**
 
 **Create directories /marketing and /management**
