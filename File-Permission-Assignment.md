@@ -85,6 +85,62 @@ _Everyone needs to be able to read the /etc/passwd file. It is used to keep trac
 
 * Everyone else can read the file (r--)
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a2fecc86-15eb-4d16-a0ce-4581998b3c36)
+
+_a really good link used to understand the permissions https://www.pluralsight.com/blog/it-ops/linux-file-permissions#:~:text=Change%20Linux%20file%20permissions%20with,also%20presents%20potential%20security%20risks._
+
+### make your groups and add your users! 
+
+**Make a new group called Marketing and add Fred and Bob**
+
+* groupadd marketing 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3d3005d6-3967-44f6-99a7-d643798e92cd)
+
+**add bob and fred to the marketing group** 
+
+* usermod -aG marketing bob/fred
+
+* -a --> append 
+*  G --> group
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5786dc26-990e-4f82-8f7c-604436b8c219)
+
+**Make a new group called management and add alice** 
+
+* groupadd management 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ebb45ee5-3318-4cba-8691-4f81f6f0fce6)
+
+**add alice to the management group** 
+
+* usermod -aG management alice
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/749b2ba7-6fa9-45e0-92be-2fd0122360fc)
+
+### Make your directories
+
+**Create directory /marketing** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f1852266-5af7-44d7-a85f-b94a6a92b50a)
+
+**Create directory /management** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0e6d0980-c909-4f2f-9ce8-ffe0edec8d18)
+
+* check the directories were made (in the root) with **ls -l /**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a6755c00-b884-4399-b86f-027565b9a5a3)
+
+**Become alice!**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/854abddd-7e00-479b-b6ff-0b00f98eaddc)
+
+_ TROUBLESHOOTING: I couldn't do anything in the alice directory because I needed alice's password so I had to go back to the hannelore user and then change all the passwords for the users before I started back up again_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/bd77aab3-cea9-4b6f-97ae-6afc7f2b80fe)
+
+
 
 
 
