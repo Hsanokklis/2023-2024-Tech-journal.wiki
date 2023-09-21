@@ -1,0 +1,1 @@
+[Python for Beginners: Conditional and Booleans](https://www.youtube.com/watch?time_continue=6&v=DZwmZ8Usvnk&embeds_referring_euri=https%3A%2F%2Fchamplain.instructure.com%2Fcourses%2F2087520%2Fpages%2Fweek-4-additional-resources%3Fmodule_item_id%3D100669189&feature=emb_title&ab_channel=CoreySchafer)
