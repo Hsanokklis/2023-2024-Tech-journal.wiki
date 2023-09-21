@@ -12,6 +12,48 @@
 
 ***
 
+### Helpful Commands 
+
+* adduser 
+
+adds a user 
+
+* passwd 
+
+changes password for a user 
+
+* ls -ld 
+
+lets you see the permissions for a directory
+
+* ls -l 
+
+lets you see all the files and their permissions within a directory
+
+* groupadd 
+
+adds a new group
+
+* usermod -aG marketing bob/fred
+
+adds a user to a group 
+
+* chgrp 
+
+allows you to change the group 
+
+* chmod (ugo)(-+)(rwx) file
+
+allows you to change permissions of a file
+
+ugo - user, group, other 
+
+-+ adding or taking away permissions 
+
+rwx - read, write, execute
+
+***
+
 ### Procedure
 
 **SSH to DHCP on wks01**
@@ -149,6 +191,83 @@ _TROUBLESHOOTING: I was not able to see alice's home directory when I switched h
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0f2113bb-d5c7-4af0-a114-79295496eec5)
 
 _Bob does not have permissions to view the file within the directory!_ 
+
+### Check out the permissions in the Marketing group
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3fd22ac8-51ca-4ea8-bb59-b8903c1645fc)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8b707fe7-b887-4d6f-a540-b0b6b91ed6fa)
+
+**Make a file in accounting and then to see if alice has access to the file**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2f3531ca-8c2f-410b-a33e-5db4be29e308)
+
+_she does indeed have access to the file. The goal is to lock her and only allow fred and bob access to the file. Alice has permission to read and execute the file, but not to write the file_
+
+### change ownership of the **marketing** directory so only fred and bob can do things within it 
+
+_we want to change it so that the group is marketing and not root_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c42e4542-bcfc-42cb-bd48-9a781f39d8b4) 
+
+*Use **chgrp** to change the group 
+
+_The way to read the command is that you want to apply the marketing group to the marketing directory
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0f9e65dc-c0d7-44bb-8e5a-4002dffb0f1b)
+
+* check to make sure that the group has changed to marketing (the owner should still be root) 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f070e2dd-cf83-4a57-86be-139d65910e5e)
+
+**See if alice is able to write a file 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f4a5e59a-e3a5-4418-9847-201bdf50f253)
+
+_if everything has gone well she should not be able to write the file_ 
+
+### Change the permissions so that the group is able to write in the marketing
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7d9a1a62-2349-4af4-8f9b-bc753851b97a)
+
+_fred is in the marketing group so he was able to write a file to the directory_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/29dfa4b0-e4ee-4009-a2d4-409748dd5fe5)
+
+**LOL I made the /marketing directory be rwx for all permissions and now alice can cause chaos if she so pleaes**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6bae425c-9476-44bb-a8bf-28e955b6e3cf)
+
+**Oh no Alice had persmission to read the file in the marketing directory!(kill her)** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3858495f-2c65-43fa-905b-87cf7a5744c5)
+
+* take away all other used permissions with chmod o-rwx /marketing
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6b1cd44f-63b6-4d8b-8222-effe1a83358f)
+
+
+**permission is now deined for alice to see the fredfile.txt!**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f219154c-2456-437e-ad97-9a040602cf9d)
+
+_if you want to know what you groups you are in you can do the command **id** and it will show you_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/37d9c272-1a5f-42a2-8445-f97e6ae91064)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
