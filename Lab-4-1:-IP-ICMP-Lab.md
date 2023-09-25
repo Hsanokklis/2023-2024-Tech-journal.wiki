@@ -32,7 +32,9 @@ _This is a type of data transfer that is best used when there is a single sender
 _Broadcasting transfers(**one-to-all**) are split into 2 different categories:_ 
 
 > **Limited Broadcasting**
+> 
 > Used for sending a stream of packets to all the devices over your network. 
+> 
 > It will do this by attaching the Limited Broadcasting Address(255.255.255.255) to the destination address of the packet header 
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cfc8c7f8-f8bc-4c9a-bc46-2b47d63f3ecb)
