@@ -4,17 +4,17 @@
 
 **RIPv1**
 
-> A classful routing protocol 
-> Subnet masks are not included in routing updates
-> 
+* A classful routing protocol 
+* Subnet masks are not included in routing updates
+*  Broadcasts the routing table to the address 255.255.255.255 
 
 **RIPv2**
 
-> A classless routing protocol 
->
-> Subnet masks are included in routing updates
->
-> Mulitcasts entire routing table to all adjacent routers
+* A classless routing protocol 
+* Subnet masks are included in routing updates
+* Mulitcasts entire routing table to all adjacent routers 
+
+> It will cast the routing table at the address 224.0.0.9.
 
 _Sources Used for Research:_
 * _https://community.cisco.com/t5/networking-knowledge-base/ripv2-routing-information-protocol/ta-p/3117425_
