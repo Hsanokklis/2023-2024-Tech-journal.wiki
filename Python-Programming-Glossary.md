@@ -10,6 +10,8 @@
 
 [[Delimiter]] 
 
+### General Python Syntax:
+
 **Variables and variable naming**
 
 * Be descriptive with your variable naming 
