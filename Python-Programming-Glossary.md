@@ -54,6 +54,8 @@ _Math example_
 
 **Data Types** 
 
+_Defines the category of data held in a data structure_ 
+
 * String ---> Text ("Hello World"), ("5")
  
 * Integer ---> Numbers
