@@ -44,6 +44,10 @@ _Math example_
 **Lists** 
 
 * Can have mixed variables
+* defined by brackets [] 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1f6d53d2-8380-4314-91f1-568c7b98fe78)
+
 
 **Data Types** 
 
