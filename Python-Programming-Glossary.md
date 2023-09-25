@@ -6,12 +6,17 @@
 
 [[Computing Agent]]
 
+[[Data Structure]] 
+
+[[Delimeter]] 
+
 **Variables and variable naming**
 
 * Be descriptive with your variable naming 
 * No spaces
 * never start with a number (but you can still have a number in the variable name such as num1) 
 * Do not use special characters (except for underscore _) 
+* Cannot have mixed data structures
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/207bd43e-2dbf-4379-af03-d652deb0f1e2)
 
@@ -36,7 +41,9 @@ _Math example_
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b91a27b8-5efd-4fca-8c09-f30664d25b82)
 
 
+**Lists** 
 
+* Can have mixed variables
 
 **Data Types** 
 
