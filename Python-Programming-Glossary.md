@@ -10,6 +10,8 @@
 
 [[Delimiter]] 
 
+[[[Inheritance ](https://www.geeksforgeeks.org/inheritance-in-python/)]] 
+
 ## General Python Syntax
 
 
