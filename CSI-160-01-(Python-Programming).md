@@ -1,6 +1,8 @@
 ## [[Python Programming Glossary]]
 
-## [[Progate Practice]]
+## [[Progate Practice]] 
+
+## [[CodeAcademy Practice]]
 
 ## [[Week 1: Problem Solving and Algorithmic Thinking]] 
 
