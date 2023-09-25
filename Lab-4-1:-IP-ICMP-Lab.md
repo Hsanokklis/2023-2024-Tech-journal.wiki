@@ -11,7 +11,9 @@
 **RIPv2**
 
 > A classless routing protocol 
+>
 > Subnet masks are included in routing updates
+>
 > Mulitcasts entire routing table to all adjacent routers
 
 _Sources Used for Research:_
