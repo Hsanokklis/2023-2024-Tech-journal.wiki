@@ -1,5 +1,7 @@
 ## [[Python Programming Glossary]]
 
+## [[Progate Practice]]
+
 ## [[Week 1: Problem Solving and Algorithmic Thinking]] 
 
 ## [[Week 2: Introduction to Python]]
