@@ -50,10 +50,6 @@ _Broadcasting transfers(**one-to-all**) are split into 2 different categories:_
 >
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/259f1b38-066d-4dfd-bf29-a73e8d04e3fe)
 
-
-
-_ 
-
 **Multicast** 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fb89340e-52cc-49d9-be2f-7e944d724491)
