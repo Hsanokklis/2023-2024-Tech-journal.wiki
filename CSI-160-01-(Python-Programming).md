@@ -1,3 +1,5 @@
+https://www.learnpython.org/
+
 ## [[Python Programming Glossary]]
 
 ## [[Progate Practice]] 
