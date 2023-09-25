@@ -8,7 +8,7 @@
 
 [[Data Structure]] 
 
-[[Delimeter]] 
+[[Delimiter]] 
 
 **Variables and variable naming**
 
