@@ -1,7 +1,7 @@
 ## RIPv2 Field Research
 
 **Information about RIPv2**
-> The difference between RIPv1 and RIPv2**
+> **The difference between RIPv1 and RIPv2**
 
 > **RIPv1**
 > A classful routing protocol 
