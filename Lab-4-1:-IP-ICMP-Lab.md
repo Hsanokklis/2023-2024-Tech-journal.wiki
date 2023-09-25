@@ -16,7 +16,46 @@
 
 > It will cast the routing table at the address 224.0.0.9.
 
+**Types of casts** 
+
+_The term **cast** refers to data(a stream of packets) that is being transmitted to a recipient from the sender with some sort of communication channel._
+
+**Unicast** 
+
+_This is a type of data transfer that is best used when there is a single sender and a single recipient. This can also be known as a one-to-one transmission and is the most common form of data transfer over networks._ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cee885bd-b8bb-4e9c-b0f0-3f7b32fd1857)
+
+
+**Broadcast** 
+
+_Broadcasting transfers(one-to-all) are split into 2 different categories: 
+
+> **Limited Broadcasting**
+> Used for sending a stream of packets to all the devices over your network. 
+> It will do this by attaching the Limited Broadcasting Address(255.255.255.255) to the destination address of the packet header 
+>
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cfc8c7f8-f8bc-4c9a-bc46-2b47d63f3ecb)
+
+
+> Direct Broadcasting
+
+
+_ 
+
+**Multicast** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fb89340e-52cc-49d9-be2f-7e944d724491)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/bc7366a7-177b-4a7f-99d7-e36f3e500004)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/171446c8-34c6-4e07-b87b-6cfb9565dab2)
+
 _Sources Used for Research:_
+
+* _https://www.geeksforgeeks.org/difference-between-unicast-broadcast-and-multicast-in-computer-network/_
+
 * _https://community.cisco.com/t5/networking-knowledge-base/ripv2-routing-information-protocol/ta-p/3117425_
 
 
