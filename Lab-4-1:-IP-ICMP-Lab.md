@@ -4,9 +4,11 @@
 > **The difference between RIPv1 and RIPv2**
 
 > **RIPv1**
+
 > A classful routing protocol 
 
 > **RIPv2**
+
 > A classless routing protocol 
 
 
