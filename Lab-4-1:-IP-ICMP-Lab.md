@@ -29,17 +29,25 @@ _This is a type of data transfer that is best used when there is a single sender
 
 **Broadcast** 
 
-_Broadcasting transfers(one-to-all) are split into 2 different categories: 
+_Broadcasting transfers(**one-to-all**) are split into 2 different categories:_ 
 
 > **Limited Broadcasting**
 > Used for sending a stream of packets to all the devices over your network. 
 > It will do this by attaching the Limited Broadcasting Address(255.255.255.255) to the destination address of the packet header 
->
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cfc8c7f8-f8bc-4c9a-bc46-2b47d63f3ecb)
 
 
-> Direct Broadcasting
+> **Direct Broadcasting**
+> 
+> This is best used when a device in one network wants to transfer a packet stream to all the other devices in **another** network. 
+>
+> This is done with the Direct Broadcast Address by translating all the host ID bits of the destination address to 1, in the packet header.
+> 
+> This type of broadcasting is mainly used for television and audio distribution. 
+>
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/259f1b38-066d-4dfd-bf29-a73e8d04e3fe)
+
 
 
 _ 
