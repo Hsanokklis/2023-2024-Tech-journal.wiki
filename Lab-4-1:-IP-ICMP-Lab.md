@@ -1,6 +1,6 @@
 ## RIPv2 Field Research
 
-**The difference between RIPv1 and RIPv2**
+### The difference between RIPv1 and RIPv2**
 
 **RIPv1**
 
@@ -16,7 +16,7 @@
 
 > It will cast the routing table at the address 224.0.0.9.
 
-**Types of casts** 
+###Types of casts 
 
 _The term **cast** refers to data(a stream of packets) that is being transmitted to a recipient from the sender with some sort of communication channel._
 
@@ -59,15 +59,21 @@ _On a broadcast network, only certain designated receivers will receive the data
 > 
 > _The router will determine if hosts have been configured to receive multicast packets using the IGMP protocol (Internet Group Management Protocol)_ 
 
+**Visualization of Cast Types** 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4243cd26-d24a-4843-b10b-e2b264c03f56)
 
+**Benefits and Downsides to each Cast types** 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fb89340e-52cc-49d9-be2f-7e944d724491)
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/bc7366a7-177b-4a7f-99d7-e36f3e500004)
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/171446c8-34c6-4e07-b87b-6cfb9565dab2)
+
+### Classful vs Classless Routing Protocols
+
+
 
 _Sources Used for Research:_
 
@@ -80,7 +86,7 @@ _Sources Used for Research:_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/56a2b46c-b1e2-41fb-95eb-f81c6a5d4daa)
 
-
+## Deliverables
 
 1. The job of any routing protocol is to provide a mechanism for exchanging information about routes so routers can keep their routing tables up-to-date. Describe in your own words (a few sentences and/or detailed bullet points) the mechanism RIP uses so that routers in a network can build their routing table. (2 Points)
 
