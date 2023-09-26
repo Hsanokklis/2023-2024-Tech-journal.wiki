@@ -275,12 +275,12 @@ _The Cost metric in context of the OSPF routing protocol accounts for the time/d
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1be146f6-0938-4f49-b903-5bcde4f86926)
 
-1. RIP is a vector distance router protocol.  It considers the number of hops to reach a destination and picks the shortest one.   Based on hop count. what is the shortest path between the client computer in the lower left and the server in Burlington, Vt and the number of hops. (1 Point)
+**1. RIP is a vector distance router protocol.  It considers the number of hops to reach a destination and picks the shortest one.   Based on hop count. what is the shortest path between the client computer in the lower left and the server in Burlington, Vt and the number of hops. (1 Point)**
 
 _6 hops is the shortest route from PC0 to the Burlington Router_ 
 
 
-1. OSPF is a cost-based protocol and determines the path with the least cost.  Based on cost, find the  lowest cost path between the client computer in the lower left and the server in Burlington, Vt. and  what is the total cost of the route? (1 Point)
+**1. OSPF is a cost-based protocol and determines the path with the least cost.  Based on cost, find the  lowest cost path between the client computer in the lower left and the server in Burlington, Vt. and  what is the total cost of the route? (1 Point)**
 
 _140 is the lowest cost from PC0 to the Burlington Router_
 
