@@ -1,6 +1,6 @@
 ## RIPv2 Field Research
 
-### The difference between RIPv1 and RIPv2**
+### The difference between RIPv1 and RIPv2
 
 **RIPv1**
 
@@ -16,7 +16,7 @@
 
 > It will cast the routing table at the address 224.0.0.9.
 
-###Types of casts 
+### Types of casts 
 
 _The term **cast** refers to data(a stream of packets) that is being transmitted to a recipient from the sender with some sort of communication channel._
 
