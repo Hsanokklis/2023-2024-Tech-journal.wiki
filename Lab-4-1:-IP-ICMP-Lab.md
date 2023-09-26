@@ -52,6 +52,17 @@ _Broadcasting transfers(**one-to-all**) are split into 2 different categories:_
 
 **Multicast** 
 
+_On a broadcast network, only certain designated receivers will receive the data transmission_ 
+
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1af79860-07b3-42df-90f4-15489c999d57)
+> 
+> _The router will determine if hosts have been configured to receive multicast packets using the IGMP protocol (Internet Group Management Protocol) _ 
+
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4243cd26-d24a-4843-b10b-e2b264c03f56)
+
+
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fb89340e-52cc-49d9-be2f-7e944d724491)
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/bc7366a7-177b-4a7f-99d7-e36f3e500004)
@@ -64,8 +75,12 @@ _Sources Used for Research:_
 
 * _https://community.cisco.com/t5/networking-knowledge-base/ripv2-routing-information-protocol/ta-p/3117425_
 
+* _https://orhanergun.net/multicast-vs-broadcast#:~:text=Multicast%20vs%20Broadcast%3A%20Main%20Differences&text=In%20a%20broadcast%20network%2C%20all,receivers%20will%20receive%20the%20transmission._
+
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/56a2b46c-b1e2-41fb-95eb-f81c6a5d4daa)
+
+
 
 1. The job of any routing protocol is to provide a mechanism for exchanging information about routes so routers can keep their routing tables up-to-date. Describe in your own words (a few sentences and/or detailed bullet points) the mechanism RIP uses so that routers in a network can build their routing table. (2 Points)
 
