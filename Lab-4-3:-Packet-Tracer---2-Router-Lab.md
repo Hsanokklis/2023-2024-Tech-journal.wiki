@@ -8,7 +8,7 @@
 
 ### Set up
 
-1. Set up 2 PCs 
+* Set up 2 PCs 
 
 > PC5 
 > * IP address: 30.30.30.105 
@@ -20,9 +20,9 @@
 > * default gateway: 30.30.30.1
 > * netmask: 255.255.255.0
 
-1. Set up a 2950-24 switch 
+**Set up a 2950-24 switch** 
 
-1. Set up a 1841 router
+**Set up a 1841 router**
 
 > IP address on FA0/0 is 30.30.30.1 
 > * This will be the default gateway for the LAN 
@@ -39,7 +39,7 @@ _PC5 and PC6 can both ping each other and the router_
 
 _The routers will be connected via serial cables_
 
-1. Save the current configuration on the routers 
+**Save the current configuration on the routers** 
 
 > * Go to CLI and get to router#
 > * Type **copy start run** 
@@ -48,8 +48,22 @@ _The routers will be connected via serial cables_
 > 
 > This saves the running configuration (recent changes) to the startup configuration- so the changes will persist after a reboot
 
+_TROUBLESHOOTING: to get to router# from Router> you type **enable**_ 
 
-1. Add serial ports to the routers 
+**Add serial ports to the routers** 
+
+1. Select Physical tab on the router
+1. Power the router off 
+1. Drag the WIC-1T interface card into 
+1. turn power back on 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cd4eb1ca-f309-4bef-a596-ecdaa7f35eb7)
+
+_the slot is on the left_
+
+
+
+
 
 
 
