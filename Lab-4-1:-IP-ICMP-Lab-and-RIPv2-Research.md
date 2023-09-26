@@ -141,9 +141,33 @@ _Sources Used for Research:_
 
 _RIP or routing information protocol defines how data should best be transmission via routers on a Local area network. To do this routers configured with RIP broadcast what is know as a **routing table**(a list of all destinations the router knows how to reach) every 30 seconds to their closest neighbor router(closest means directly connected). The neighbor will then broadcast its routing table to its neighbors and so on a so forth, until all the routers configured with RIP on the network know about each other and about which paths they are able to send and receive data packets on._ 
 
-1. Describe in your own words, how RIP uses the Route Distance Metric (1 Point)
+_Source Used:_ 
+
+* _https://www.techtarget.com/searchnetworking/definition/Routing-Information-Protocol#:~:text=RIP%20uses%20a%20distance%20vector,closest%20neighbors%20every%2030%20seconds._
+
+**1. Describe in your own words, how RIP uses the Route Distance Metric (1 Point)**
+
+_RIP uses the hop count to find the best possible route to a host or network. This will determine how many routers a date packet will have to go through to reach its final destination. The maximum hop count is 15, if a network has a hop count of more then 15, it is considered to be unreachable._
+
+_ Sources uses:_ 
+
+* _https://www.ibm.com/docs/en/zos/2.2.0?topic=omproute-routing-information-protocol_  
+
+* _https://www.sciencedirect.com/topics/computer-science/maximum-hop-count#:~:text=RIP%20has%20a%20hop%20count,before%20arriving%20at%20its%20destination._
 
 1. Describe in your own words (a few sentences or detailed bullet points) the limitations of RIP on a larger network (2 Points)
+
+* Hop Count 
+
+_Since RIP does not support a hop count of more then 15 within the same network, it might take longer for a packet to be transmitted as it might take more time for the routers to figure out the shortest path to deliver the packet, or if they even can deliver it all all_ 
+
+_Source Used:_ 
+
+* _https://www.sciencedirect.com/topics/computer-science/routing-information-protocol#:~:text=Limitations%20of%20RIP%2D1%20include%20the%20following%3A&text=RIP%20cannot%20support%20an%20internal,the%20way%20to%20its%20destination.&text=RIP%20cannot%20support%20variable%2Dlength%20subnet%20masking._
+
+
+
+
 
 
 
