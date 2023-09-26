@@ -1,5 +1,27 @@
 ## RIPv2 Field Research
 
+### What is RIP (Routing Information Protocol? 
+
+_RIP defines how routers should share information when moving traffic among an interconnected group of local area networks._ 
+
+> RIP uses a distance vector Algorithm to decide which path a packet should be put on in order to get to its destination. 
+> 
+> Each RIP router maintains a routing tables with a list of all the destination the router knows about/can reach 
+> 
+> Routers broadcast their entire routing table to their closest neighbors every 30 seconds. 
+> * Neighbors are other routers connected directly(on the same network segment as the broadcasting router)
+> * The neighbors then pass it to their neighbors until all the routers in the network have the same knowledge of routing paths. 
+
+**Shared knowledge is known as convergence** 
+
+> If a router receives an update that there is a **shorter** path for a packet to take to get to a certain destination, it will update its routing table with that new route. 
+> 
+> If a router receives an update that there is a new **longer** path for a packet, it will wait for a **hold-down** period to see if there are anymore updates with shorter paths. If not then it will update the table with the longer path once it is deemed stable. 
+> 
+> If a router/network crashes this is discovered because it will stop broadcasting its routing table. 
+> * If the router is unresponsive for 6 update cycles/180 seconds the other RIP routers will drop the router from its routing table. 
+
+
 ### The difference between RIPv1 and RIPv2
 
 **RIPv1**
@@ -106,6 +128,7 @@ _Sources Used for Research:_
 
 * _https://www.oreilly.com/library/view/ip-routing/0596002750/ch05s04.html_
 
+* _https://www.techtarget.com/searchnetworking/definition/Routing-Information-Protocol#:~:text=RIP%20uses%20a%20distance%20vector,closest%20neighbors%20every%2030%20seconds._
 
 ## Deliverables
 
