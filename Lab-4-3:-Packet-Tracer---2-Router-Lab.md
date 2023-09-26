@@ -106,6 +106,11 @@ _The fully set up  network_
 
 _The routes are the networks directly connected and Router0 does not know about the 30.30.30.0 network_ 
 
+SUBMIT (1 Point): Record the networks showing up in Router 1's routing table (either via text or screenshot)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c04ea968-a188-4316-a543-b51192ed4acb)
+
+
 ### Need for Routing Protocols
 
 _In order for all PCs to be able to communicate, the 2 routers need to be able to communicate their routing information to each other.  They can then build their routing tables so packets can be directed to the proper interface._
@@ -116,7 +121,9 @@ _We will use the Routing Information Protocol (RIP). With RIP, the routers will 
 
 _Add the 1.1.1.0, 10.10.10.0 and 20.20.20.0 network_ 
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6422f690-9ead-4667-aaf7-1c28ba169d7a)
+**![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6422f690-9ead-4667-aaf7-1c28ba169d7a)**
+
+
 
 **Go to Router1** 
 
