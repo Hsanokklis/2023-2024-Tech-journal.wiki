@@ -96,9 +96,6 @@ _Classless routing **DOES** send the subnet masks with their updates. Its called
 > EIGRP 
 > OSPF 
 
-
-
-
 _Sources Used for Research:_
 
 * _https://www.geeksforgeeks.org/difference-between-unicast-broadcast-and-multicast-in-computer-network/_
@@ -107,12 +104,17 @@ _Sources Used for Research:_
 
 * _https://orhanergun.net/multicast-vs-broadcast#:~:text=Multicast%20vs%20Broadcast%3A%20Main%20Differences&text=In%20a%20broadcast%20network%2C%20all,receivers%20will%20receive%20the%20transmission._
 
+* _https://www.oreilly.com/library/view/ip-routing/0596002750/ch05s04.html_
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/56a2b46c-b1e2-41fb-95eb-f81c6a5d4daa)
 
 ## Deliverables
 
-1. The job of any routing protocol is to provide a mechanism for exchanging information about routes so routers can keep their routing tables up-to-date. Describe in your own words (a few sentences and/or detailed bullet points) the mechanism RIP uses so that routers in a network can build their routing table. (2 Points)
+**RIPv2 Packet Header** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/56a2b46c-b1e2-41fb-95eb-f81c6a5d4daa)
+
+
+**1. The job of any routing protocol is to provide a mechanism for exchanging information about routes so routers can keep their routing tables up-to-date. Describe in your own words (a few sentences and/or detailed bullet points) the mechanism RIP uses so that routers in a network can build their routing table. (2 Points)**
 
 1. Describe in your own words, how RIP uses the Route Distance Metric (1 Point)
 
