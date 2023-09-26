@@ -9,9 +9,9 @@
 
 1. **Check the network addresses on the PC's from 10.10.100.X and make sure that 10.10.10.1 is set as the gateway.**
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ae9ffc39-f2c5-44a6-86d7-7d16972aa241)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b44ff42d-7064-458d-a612-691bff19bda0)
 
-_I set the default gateway for all 4 computers to be 10.0.0.1_
+_I set the default gateway for all 4 computers to be 10.10.10.1_
 
 1. **Add a Cisco 2950-24 switch** 
 
