@@ -135,21 +135,49 @@ _OSPF is a routing protocol used to find the best path for packets as they pass 
 
 ### Link State Vs Distance Vector Routing 
 
+_Distance Vector Routing is the routing protocol that selects the path based on **parameter distance** (hops) and Link State Routing is the routing protocol that chooses the best path based on the **cost** of the path._
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/924e3def-0b7d-4e24-bce8-3d12f3cd7d14)
+
+
 **Link State Routing** 
 
 _Each router shares the knowledge of its neighborhood with every other router and there are 3 things that define link state routing:_ 
 
->Knowledge about the neighborhood: 
+> Three separate tables are created by every link state router: 
+> * One used for storing info related to the directly connected neighbors 
+> * One used to store info about the topology of the entire network 
+> * An actual routing table
+> 
+> Knowledge about the neighborhood: 
 > * Instead of sending its entire routing table, a router sends info about its neighborhood only. 
 > * A router will then broadcast its information and costs to the directly attached links to other routers. 
 > 
 > Flooding: 
 > * Each router sends the information to every other router on the internetwork except its neighbors. 
-> * Every router that recives a packet will then send it to all of its neighbors
+> * Every router that receives a packet will then send it to all of its neighbors
 > 
 > Information Sharing: 
 > * A router sends the information to every other router only when the change occurs in the information. 
 
+**Link state routing has 2 phases**
+
+> Reliable Flooding
+> * routers know the cost of their neighbors 
+> Route Calculation 
+> * Routers use Dijkstra's algorithm to calculate the shortest possible path to get packets to their destination. 
+
+**Cost**
+
+_Cost can be defined at the **price** of sending traffic out of a given interface._ 
+
+> Represents the delay/time it takes for a packet to traverse a network link
+>
+> More traffic means more cost which is not effective. 
+> 
+> Using OSPF compared to RIP is more cost-effective 
+> 
+> Can include available bandwidth
 
 
 **Distance Vector Routing**
@@ -182,6 +210,10 @@ _Sources Used for Research:_
 * _https://www.techtarget.com/searchnetworking/definition/OSPF-Open-Shortest-Path-First?Offer=abMeterCharCount_var3_
 
 * _https://www.geeksforgeeks.org/distance-vector-routing-dvr-protocol/_
+
+* _https://www.scaler.com/topics/distance-vector-routing-vs-link-state-routing/_
+
+* _http://www.cs.emory.edu/~cheung/Courses/558/Syllabus/13-Routing/intro.html#:~:text=Each%20edge%20on%20the%20graph,adjacent%20edges%20in%20the%20graph._ 
 
 ## Deliverables
 
