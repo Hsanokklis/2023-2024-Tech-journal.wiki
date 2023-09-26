@@ -215,6 +215,8 @@ _Sources Used for Research:_
 
 * _http://www.cs.emory.edu/~cheung/Courses/558/Syllabus/13-Routing/intro.html#:~:text=Each%20edge%20on%20the%20graph,adjacent%20edges%20in%20the%20graph._ 
 
+* _https://orhanergun.net/ospf-cost#:~:text=The%20OSPF%20cost%20is%20calculated,the%20more%20preferable%20the%20link._
+
 ## Deliverables
 
 **RIPv2 Packet Header** 
@@ -255,26 +257,33 @@ _Since RIP does not support a hop count of more then 15 within the same network,
 
 1. Describe in your own words (a few sentences and/or detailed bullet points) the mechanism OSPF uses so that routers in a network can build their routing table and how it differs from RIP v2. (2 Points)
 
-
+_The OSPF or Open-Shortest Path First protocol uses link state routing that take into account the **cost** of a path rather then the hop count. This means that when sending a packet to a destination routers will look at the delay/time it would take for a packet to traverse a network link(cost). Link state routers create 3 separate tables: One for storing information about connected neighbors, one for the network topology and one as an actual routing table. Similarly, link-state routers operate in 2 phases. Phases one being the router establishing the cost of their neighbor and step 2 being the calculation of the shortest possible path using **Dijkstra's algorithm**. Unlike RIP, when a change is made to a router, the entire routing table does not need to be broadcasted. Instead just the change is broadcasted and routers will update accordingly. The biggest difference between RIP and OSPF is how it sends data. RIP sends data based on hop count (with a max of 15) and OSPF sends data based on the cost and does not account for hops. This is why OSPF is generally used in enterprises as there are many interconnected LAN's that would take more then 15 hops to transmit a packet to them._ 
 
 
 > _Sources Used:_
 > * _https://www.techtarget.com/searchnetworking/definition/OSPF-Open-Shortest-Path-First?Offer=abMeterCharCount_var3_
 > * _https://www.metaswitch.com/knowledge-center/reference/what-is-open-shortest-path-first-ospf#:~:text=The%20OSPF%20protocol%20is%20a,the%20topology%20of%20the%20AS._
+> * _https://orhanergun.net/ospf-cost#:~:text=The%20OSPF%20cost%20is%20calculated,the%20more%20preferable%20the%20link._
 
 
 1. Describe in your own words, how OSPF uses the "Cost" Metric (1 Point)
 
+_The Cost metric in context of the OSPF routing protocol accounts for the time/delay of a network connection that a packet will traverse. The lower the cost, the more likely a packet will be send via that route, as it is considered more **cost-effective**. 
 
-**The next questions are based on the following router network.  Each interface includes a network address and cost**
+
+**The next questions are based on the following router network. Each interface includes a network address and cost**
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1be146f6-0938-4f49-b903-5bcde4f86926)
 
 1. RIP is a vector distance router protocol.  It considers the number of hops to reach a destination and picks the shortest one.   Based on hop count. what is the shortest path between the client computer in the lower left and the server in Burlington, Vt and the number of hops. (1 Point)
 
+_6 hops is the shortest route from PC0 to the Burlington Router_ 
 
 
 1. OSPF is a cost-based protocol and determines the path with the least cost.  Based on cost, find the  lowest cost path between the client computer in the lower left and the server in Burlington, Vt. and  what is the total cost of the route? (1 Point)
+
+_140 is the lowest cost from PC0 to the Burlington Router_
+
 
 
 
