@@ -73,6 +73,30 @@ _On a broadcast network, only certain designated receivers will receive the data
 
 ### Classful vs Classless Routing Protocols
 
+**Classful Routing** 
+
+_Classful routing **DOES NOT** send the subnet masks with their updates. Classful routing uses the class of an IP address to make routing decisions._ 
+
+> The Router will assume the natural mask for an IP address within its class as in: 
+> * A ---> /8 
+> * B ---> /16 
+> * C ---> /24 
+> 
+> Older routing protocols use classful routing such as 
+> * RIPv1 
+> * IGRP 
+
+
+**Classless routing**
+
+_Classless routing **DOES** send the subnet masks with their updates. Its called "classless routing" because routing decisions are not tied to the class of the IP address (A,B,C). They are based on any portion of the 32-bit IP address specified in the mask._ 
+
+> Newer routing protocols use classless routing such as 
+> * RIPv2 
+> EIGRP 
+> OSPF 
+
+
 
 
 _Sources Used for Research:_
