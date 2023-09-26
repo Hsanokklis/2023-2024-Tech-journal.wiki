@@ -139,6 +139,8 @@ _Sources Used for Research:_
 
 **1. The job of any routing protocol is to provide a mechanism for exchanging information about routes so routers can keep their routing tables up-to-date. Describe in your own words (a few sentences and/or detailed bullet points) the mechanism RIP uses so that routers in a network can build their routing table. (2 Points)**
 
+_RIP or routing information protocol defines how data should best be transmission via routers on a Local area network. To do this routers configured with RIP broadcast what is know as a **routing table**(a list of all destinations the router knows how to reach) every 30 seconds to their closest neighbor router(closest means directly connected). The neighbor will then broadcast its routing table to its neighbors and so on a so forth, until all the routers configured with RIP on the network know about each other and about which paths they are able to send and receive data packets on._ 
+
 1. Describe in your own words, how RIP uses the Route Distance Metric (1 Point)
 
 1. Describe in your own words (a few sentences or detailed bullet points) the limitations of RIP on a larger network (2 Points)
