@@ -57,7 +57,7 @@ _On a broadcast network, only certain designated receivers will receive the data
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1af79860-07b3-42df-90f4-15489c999d57)
 > 
-> _The router will determine if hosts have been configured to receive multicast packets using the IGMP protocol (Internet Group Management Protocol) _ 
+> _The router will determine if hosts have been configured to receive multicast packets using the IGMP protocol (Internet Group Management Protocol)_ 
 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4243cd26-d24a-4843-b10b-e2b264c03f56)
