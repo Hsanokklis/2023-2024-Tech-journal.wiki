@@ -1,4 +1,4 @@
-## RIPv2 Field Research
+## RIPv2 and OSPF Research
 
 ### What is RIP (Routing Information Protocol? 
 
@@ -118,6 +118,55 @@ _Classless routing **DOES** send the subnet masks with their updates. Its called
 > EIGRP 
 > OSPF 
 
+### Open Shortest Path First (OSPF)
+
+_OSPF is a routing protocol used to find the best path for packets as they pass through a set of connected networks. It was designed with the goal of moving traffic around a larger autonomous system such as an enterprise network(which can be made up of many separate LAN networks linked through router)_ 
+
+> The OSPF protocol has replaced RIP in cooperate networks
+> 
+> When a router gets wind that there is a change to a routing table immediately multicasts that info to all the other OSPF hosts in the network. 
+> 
+> OSPF will only send its routing tables when there is a change made/an update  
+> * Similarly it will only send the part of the routing table that has been updated and not the entire thing. 
+> 
+> Instead of counting hops, OSPF makes decisions based on **link states** that take into account additional network info such as cost. 
+> 
+> To find the shortest path the routers have to use the [Dijkstra algorithm ](https://www.geeksforgeeks.org/dijkstras-shortest-path-algorithm-greedy-algo-7/). 
+
+### Link State Vs Distance Vector Routing 
+
+**Link State Routing** 
+
+_Each router shares the knowledge of its neighborhood with every other router and there are 3 things that define link state routing:_ 
+
+>Knowledge about the neighborhood: 
+> * Instead of sending its entire routing table, a router sends info about its neighborhood only. 
+> * A router will then broadcast its information and costs to the directly attached links to other routers. 
+> 
+> Flooding: 
+> * Each router sends the information to every other router on the internetwork except its neighbors. 
+> * Every router that recives a packet will then send it to all of its neighbors
+> 
+> Information Sharing: 
+> * A router sends the information to every other router only when the change occurs in the information. 
+
+
+
+**Distance Vector Routing**
+
+_Requires that a router inform its neighbors of topology changes periodically._
+
+> Each router contains a **distance vector table** that contains the distance between itself and ALL possible destinations hosts. (routing table).
+> 
+> It is easier to maintain the link-state routing 
+> 
+> It is slower the converge than link state routing 
+>
+> It creates more traffic due to hop counting 
+> * Having to broadcast updates so often causes a waste of bandwidth
+> 
+> Uses the UDP protocol for transportation. 
+
 _Sources Used for Research:_
 
 * _https://www.geeksforgeeks.org/difference-between-unicast-broadcast-and-multicast-in-computer-network/_
@@ -130,16 +179,21 @@ _Sources Used for Research:_
 
 * _https://www.techtarget.com/searchnetworking/definition/Routing-Information-Protocol#:~:text=RIP%20uses%20a%20distance%20vector,closest%20neighbors%20every%2030%20seconds._
 
+* _https://www.techtarget.com/searchnetworking/definition/OSPF-Open-Shortest-Path-First?Offer=abMeterCharCount_var3_
+
+* _https://www.geeksforgeeks.org/distance-vector-routing-dvr-protocol/_
+
 ## Deliverables
 
 **RIPv2 Packet Header** 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/56a2b46c-b1e2-41fb-95eb-f81c6a5d4daa)
 
+### RIP 
 
 **1. The job of any routing protocol is to provide a mechanism for exchanging information about routes so routers can keep their routing tables up-to-date. Describe in your own words (a few sentences and/or detailed bullet points) the mechanism RIP uses so that routers in a network can build their routing table. (2 Points)**
 
-_RIP or routing information protocol defines how data should best be transmission via routers on a Local area network. To do this routers configured with RIP broadcast what is know as a **routing table**(a list of all destinations the router knows how to reach) every 30 seconds to their closest neighbor router(closest means directly connected). The neighbor will then broadcast its routing table to its neighbors and so on a so forth, until all the routers configured with RIP on the network know about each other and about which paths they are able to send and receive data packets on._ 
+_RIP or routing information protocol defines how data should best be transmission via routers on a Local area network via distance vector protocol. To do this routers configured with RIP broadcast what is know as a **routing table**(a list of all destinations the router knows how to reach) every 30 seconds to their closest neighbor router(closest means directly connected). The neighbor will then broadcast its routing table to its neighbors and so on a so forth, until all the routers configured with RIP on the network know about each other and about which paths they are able to send and receive data packets on._ 
 
 >_Source Used:_ 
 >
@@ -149,7 +203,7 @@ _RIP or routing information protocol defines how data should best be transmissio
 
 _RIP uses the hop count to find the best possible route to a host or network. This will determine how many routers a date packet will have to go through to reach its final destination. The maximum hop count is 15, if a network has a hop count of more then 15, it is considered to be unreachable._
 
->_ Sources uses:_ 
+>_Sources Used:_ 
 >
 >* _https://www.ibm.com/docs/en/zos/2.2.0?topic=omproute-routing-information-protocol_  
 >
@@ -164,6 +218,36 @@ _Since RIP does not support a hop count of more then 15 within the same network,
 > _Source Used:_ 
 > 
 > * _https://www.sciencedirect.com/topics/computer-science/routing-information-protocol#:~:text=Limitations%20of%20RIP%2D1%20include%20the%20following%3A&text=RIP%20cannot%20support%20an%20internal,the%20way%20to%20its%20destination.&text=RIP%20cannot%20support%20variable%2Dlength%20subnet%20masking._
+
+### Open-Shortest Path First(OSPF) 
+
+1. Describe in your own words (a few sentences and/or detailed bullet points) the mechanism OSPF uses so that routers in a network can build their routing table and how it differs from RIP v2. (2 Points)
+
+
+
+
+> _Sources Used:_
+> * _https://www.techtarget.com/searchnetworking/definition/OSPF-Open-Shortest-Path-First?Offer=abMeterCharCount_var3_
+> * _https://www.metaswitch.com/knowledge-center/reference/what-is-open-shortest-path-first-ospf#:~:text=The%20OSPF%20protocol%20is%20a,the%20topology%20of%20the%20AS._
+
+
+1. Describe in your own words, how OSPF uses the "Cost" Metric (1 Point)
+
+
+**The next questions are based on the following router network.  Each interface includes a network address and cost**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1be146f6-0938-4f49-b903-5bcde4f86926)
+
+1. RIP is a vector distance router protocol.  It considers the number of hops to reach a destination and picks the shortest one.   Based on hop count. what is the shortest path between the client computer in the lower left and the server in Burlington, Vt and the number of hops. (1 Point)
+
+
+
+1. OSPF is a cost-based protocol and determines the path with the least cost.  Based on cost, find the  lowest cost path between the client computer in the lower left and the server in Burlington, Vt. and  what is the total cost of the route? (1 Point)
+
+
+
+
+
 
 
 
