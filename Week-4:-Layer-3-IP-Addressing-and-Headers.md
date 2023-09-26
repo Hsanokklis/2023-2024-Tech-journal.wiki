@@ -6,7 +6,7 @@
 
 ## Class Labs/Activities 
 
-[[Lab 4 1: IP ICMP Lab and RIPv2 Research ]]
+[[Lab 4-1: IP/ICMP Lab]]
 
 [[Lab 4-2: Packet Tracer - Single Router Lab]] 
 
