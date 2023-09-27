@@ -10,4 +10,6 @@
 
 ### Updating the value of a variable 
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7d316011-a1ea-4e97-b284-a700fd510e6a)
+
 
