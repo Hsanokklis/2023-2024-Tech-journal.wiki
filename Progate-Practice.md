@@ -1,1 +1,13 @@
-poiuipuji;po
+
+### Print statements with division and multiplication  
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a7916a39-f7f0-4962-b290-a451768dd6a2)
+
+### assigning variables 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cad1230e-5268-402b-9993-a50f73195777)
+
+
+### Updating the value of a variable 
+
+
