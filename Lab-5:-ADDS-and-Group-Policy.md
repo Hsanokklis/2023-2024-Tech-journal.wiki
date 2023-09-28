@@ -164,6 +164,46 @@ _There is already a default domain policy for the SYS255 OU. This is what contro
 > 
 >By default, All Authenticated Users have access to apply and read group policy, we will restrict this through the following steps.
 
+**Step 1. Add the custom-desktop group created earlier to the Security Filter**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d0649f78-5f8a-4aa2-9991-60090277889b)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2c300613-fce2-4cf7-a77b-f5ea42f782a0)
+
+**Step 2. Remove Authenticated Users from the Security Filter.**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/818b56d5-d738-4847-8c14-3f27b66a4723)
+
+**Step 3. Add Domain Computers**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2fb2390c-4936-4cce-8034-06d0d9c05b0a)
+
+**Step 4.  Delegation tab -> Advanced (Uncheck Apply Group Policy, Select Deny)**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6444532a-17f7-4ce0-89b0-74ab913b530f)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7b0c565a-408e-4164-9e33-2b53ee21de64)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a912b487-5c31-4c72-a560-85478fac7b79)
+
+**defined who this policy applies to, author what the group policy does**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e14d739b-df29-4df3-8f46-1c42825ee5c6)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/10563a18-cb30-43c1-aee1-b0bd8ee4ecca)
+
+### Nuking the Recycle Bin
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b0b3e694-2df5-458e-bedb-8d3dd126949c)
+
+
+
+
+
+
+
+
+
 
 
 
