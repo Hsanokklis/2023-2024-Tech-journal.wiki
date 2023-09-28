@@ -233,7 +233,22 @@ _There is already a default domain policy for the SYS255 OU. This is what contro
 
 **The Security Filter on this policy should be applied to Domain Computers (not Authenticated Users).**
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/87fab612-2f1e-496b-9dbe-3312a5a40b3c)
+
 **Edit the policy so that the "Do not display last user name" is enabled.**
+
+> Computer Configuration -> Windows Settings -> Security Settings -> Local Policies -> Security Options -> 'Interactive logon: Don't display last signed-in' to 'Enabled'
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/435f3483-5f74-4067-8d2c-fb2b56156ec2)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7e579d3f-c7af-4944-9b0f-77616c99a9eb)
+
+## Deliverable 2:  On WKS01, from an elevated domain administrative command prompt, issue the following commands:
+gpupdate /force
+gpresult /scope computer /r  
+Provide a screenshot showing the DisableLastLogin Policy was applied.
+
+
 
 
 
