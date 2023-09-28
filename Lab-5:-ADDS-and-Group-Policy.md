@@ -186,15 +186,50 @@ _There is already a default domain policy for the SYS255 OU. This is what contro
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a912b487-5c31-4c72-a560-85478fac7b79)
 
+### Nuking the Recycle Bin
+
 **defined who this policy applies to, author what the group policy does**
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e14d739b-df29-4df3-8f46-1c42825ee5c6)
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/10563a18-cb30-43c1-aee1-b0bd8ee4ecca)
 
-### Nuking the Recycle Bin
+**Find the Remove Recycle Bin icon setting under User Configuration, and click Edit Policy Setting in the group policy editor.**
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b0b3e694-2df5-458e-bedb-8d3dd126949c)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6a5cbe1c-ac53-492c-8e69-79407bceed82)
+
+**Enable the Remove Recycle Bin Icon from Desktop settings**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d2180d67-7c34-4815-a0c4-8abaa8ce7624)
+
+## Deliverable 1.  Login to WKS01 as Alice, and your desktop should not include the Recycle Bin.  Provide a screenshot showing both your VM name, the lack of Recycle Bin, and the results of gpresult /r (using Alice's account).
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7929e5d7-d669-4828-b872-5446a9582572)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8f818a14-e5be-4046-bbc5-98462b77d3d1)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3240f0e4-3728-4569-a0dd-89eb332c71ad)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ee05602e-59fe-4771-9124-d1fa2b9eeb91)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/026c70ed-f611-4123-9731-550c77abf349)
+
+
+### Creating a computer policy
+
+> Computer policies are applied before login and affect the entire system and thus any logged in users.
+
+### Disable Last Login
+
+
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/908ad049-7122-42e9-8797-d3e0dd4ad135)
+
+
+
+
+
 
 
 
