@@ -118,8 +118,65 @@ _wks01 in SYS255/Computers_
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/06fe9960-ca1e-4bf9-818c-97de108f1f8a)
 > 
 > You can add the users name and press "check name" for your system to check to see if they recognize the user
+> 
+> Make sure you press **apply** once you are done adding your users
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d4a93296-c09e-40a1-86a0-d9f53d072fc4)
+
+_Here are bob and alice successfully added to the custom-desktop group_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d029477f-6c5c-4fdf-86fe-8a09b48dfcfc)
+
+### Group Policy - User
+
+**create a group policy that defines some User level settings** 
+
+> * go to tools 
+> * go to Group Policy Management 
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a3bbc518-0a9a-4cdd-b14d-ed95bd82fa4c)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3f82bcc7-37ee-4c61-ad97-7e4a878c2643)
+
+_HELPFUL INFO: group policy window does not show the contents of an OU like accounts and computers, but allows you to apply policy to them._ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2f6a01dc-a0e2-48e6-8215-a3543e003e46)
+
+_There is already a default domain policy for the SYS255 OU. This is what controls default password expiration and complexity requirements._
+
+### Creating a User Policy
+
+**Select the SYS255 OU and create a new group policy object (GPO) called sys255-desktop** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/06372c26-033e-4d05-b1ab-13456bef4202)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ea4e29f2-eb51-43d0-8133-8b4117180902)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a49d371c-4a27-4908-a1ec-335668f4a54d)
+
+**right click on the new GPO and click edit**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ccc047ed-3077-465c-9546-a90e97d1f008)
+
+>SYS255-desktop Group Policy should only apply to those users in this OU who are members of the custom-desktop security group.
+>
+>You set this using the security filters section of the group policy. 
+> 
+>By default, All Authenticated Users have access to apply and read group policy, we will restrict this through the following steps.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
