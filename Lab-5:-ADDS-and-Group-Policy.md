@@ -223,8 +223,19 @@ _There is already a default domain policy for the SYS255 OU. This is what contro
 
 ### Disable Last Login
 
-
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/908ad049-7122-42e9-8797-d3e0dd4ad135)
+
+**Create and Link a new GPO within the SYS255\Computers OU called DisableLastLogin.**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/56776002-237c-41a4-b0cb-ca93ef322d00)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f5cee1ca-59d2-4a38-b018-efd4d218d856)
+
+**The Security Filter on this policy should be applied to Domain Computers (not Authenticated Users).**
+
+**Edit the policy so that the "Do not display last user name" is enabled.**
+
+
 
 
 
