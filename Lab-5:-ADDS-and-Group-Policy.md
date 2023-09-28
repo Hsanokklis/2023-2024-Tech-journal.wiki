@@ -41,9 +41,14 @@ _Here is the SYS255 OU_
 > 
 > All of these objects are whats known as [Schema](https://learn.microsoft.com/en-us/windows/win32/ad/active-directory-schema) which can be thought of as an instruction sheet/map listing all available pieces in AD. 
 
+**Make three more OU's under the SYS255 OU (Accounts, Computers, and Groups)** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6a9ebca5-4e20-44e2-91fc-f321c193a349)
+
+
 ### Create Users and Groups
 
-**Create three users: alice, bob and charlie** 
+**Create three users in the accounts OU: alice, bob and charlie** 
 
 > TROUBLESHOOTING
 >
@@ -54,38 +59,77 @@ _Here is the SYS255 OU_
 > password: =3>a2"A)l1to8Xe
 > make sure "user must change password at next logon" is unchecked (not good practice but makes this lab easier
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/897ff6a7-d970-482e-bd64-20ff6301e6bd)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/94a8430a-2ea1-40bc-a3e9-d849559cdc33)
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7d7a3ba1-6c4f-433a-b1a2-9edb4225ac69)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e839da19-7d89-415a-b0fa-431744d8bffd)
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/311be2fa-3b98-4ef7-a63b-5fe64d7402e3)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/65d7e351-34ff-4921-9152-73a7c5debb46)
 
 * bob 
 
 > password: =3>a2"A)l1to8Xe
 > make sure "user must change password at next logon" is unchecked (not good practice but makes this lab easier
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fe163a92-8626-4019-b135-32a10d935d9f)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9718a585-ad77-4489-a832-82a563bb41a5)
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5092e235-a433-458c-90ed-d3bc2412d994)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fa8acbb8-e5a7-4148-9bc7-3631fb33c02d)
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f3aa66ab-1dfa-460a-895c-dcb5b481e5cb)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d318bfa2-7238-4306-b60f-0cc9bc9ec021)
 
 * charlie 
 
 > password: =3>a2"A)l1to8Xe
 > make sure "user must change password at next logon" is unchecked (not good practice but makes this lab easier
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e4e60087-7de4-45ee-909f-f52714a608e2)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0f5595a1-7ad9-4883-8ac3-9934c31b9303)
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a4e1d4d6-1e27-47d8-bcd0-c56d8202a387)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d59f362e-0ca2-4b25-b1cb-ed0a031e036d)
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5d72d032-4d20-4078-9ec9-743d8e7cf654)
- 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e5217bcc-3c34-4ca7-b397-50deae09eaa5) 
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/06115aba-753e-415e-9977-f8dcc44be680)
+***
 
-_The successful creation of the 3 users within SYS255_
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ddeb19b5-6d84-405a-9129-9a3adf91ca6c)
+
+_The successful creation of the 3 users within SYS255/Accounts_
+
+**drag WKS01 from the yourname.local\Computers Folder to the SYS255\Computers OU.** 
+
+> This will allow us to treat SYS255 OU Computers differently than others.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e7a20414-64d8-48b2-afe7-6eb30db5dc43)
+
+_wks01 in hannelore.local/computers_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ffc80195-94e9-4434-8b46-d0ea93720e58)
+
+_wks01 in SYS255/Computers_ 
+
+**Within the SYS255\Groups OU, add a global security group called _custom-desktop_**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4ba87658-061d-44cf-8d5c-d9867cc1abeb)
+
+**Add alice and bob to the custom-desktop group**
+
+> * go to "custom-desktop properties" 
+> * go to "members" 
+> * go to add 
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/06fe9960-ca1e-4bf9-818c-97de108f1f8a)
+> 
+> You can add the users name and press "check name" for your system to check to see if they recognize the user
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d4a93296-c09e-40a1-86a0-d9f53d072fc4)
+
+
+
+
+
+
+
+
+
+
 
 
 
