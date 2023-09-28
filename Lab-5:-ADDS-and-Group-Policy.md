@@ -38,6 +38,70 @@ _Here is the SYS255 OU_
 > * Groups
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b9f791c1-897f-4c29-b43d-06e9ad166d1a)
+> 
+> All of these objects are whats known as [Schema](https://learn.microsoft.com/en-us/windows/win32/ad/active-directory-schema) which can be thought of as an instruction sheet/map listing all available pieces in AD. 
+
+### Create Users and Groups
+
+**Create three users: alice, bob and charlie** 
+
+> TROUBLESHOOTING
+>
+> The passwords have to be complicated, that includes no dictionary words. I used a random password generator to get a password that actually worked because I was using too many dictionary words in mine
+
+* alice
+
+> password: =3>a2"A)l1to8Xe
+> make sure "user must change password at next logon" is unchecked (not good practice but makes this lab easier
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/897ff6a7-d970-482e-bd64-20ff6301e6bd)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7d7a3ba1-6c4f-433a-b1a2-9edb4225ac69)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/311be2fa-3b98-4ef7-a63b-5fe64d7402e3)
+
+* bob 
+
+> password: =3>a2"A)l1to8Xe
+> make sure "user must change password at next logon" is unchecked (not good practice but makes this lab easier
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fe163a92-8626-4019-b135-32a10d935d9f)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5092e235-a433-458c-90ed-d3bc2412d994)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f3aa66ab-1dfa-460a-895c-dcb5b481e5cb)
+
+* charlie 
+
+> password: =3>a2"A)l1to8Xe
+> make sure "user must change password at next logon" is unchecked (not good practice but makes this lab easier
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e4e60087-7de4-45ee-909f-f52714a608e2)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a4e1d4d6-1e27-47d8-bcd0-c56d8202a387)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5d72d032-4d20-4078-9ec9-743d8e7cf654)
+ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/06115aba-753e-415e-9977-f8dcc44be680)
+
+_The successful creation of the 3 users within SYS255_
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
