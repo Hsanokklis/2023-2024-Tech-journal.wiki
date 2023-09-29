@@ -65,24 +65,53 @@ There are many reasons why Domain Controllers replicate AD information that are 
 > * This allows tasks to be split across multiple domain controllers such as authentication and directory lookup. 
 > 
 > Fault Tolerance 
-> * 
+> * If data if corrupted or deleted, multiple copies of AD data allows for quick data recovery. 
+> 
 > Reduced Network Latency 
+> * Login times and WAN traffic is reduced by replicating AD data to Domain Controllers in different locations. 
 > 
 > Support for Multi-site environments
+> * Allows for reliable AD information as Domain controllers replication information to make sure each site has up to date info. 
 > 
 > Consistency and Data Integrity
-> 
-> Support for Directory Services Features 
+> * Replication ensures data is consistent, without replication there could be data conflicts which can lead to authentication issues, security vulnerabilities, and operational problems. 
 > 
 > Scalability
+> * Bigger organizations have more data, and having more domain controllers with replicated data is important for redundancy and consistency across the organization. 
 > 
 > Disaster Recovery
+> * Goes along with availability and redundancy, if one DC fails then the others still have the data and data recovery can be quick. 
 > 
 > Efficient Updates
- 
+> * Changes to AD objects are replicated which helps reduce the amount of network traffic and processing required for synchronization. 
 
 **1. What is the purpose of an Organizational Unit?**
 
+The Purpose of an Organizational Unit in Active Directory is to provide a flexible and hierarchical structure for organizing, delegating admin control, applying policies, and managing permissions for resources within a domain. 
+
+> Here are some OU tasks: 
+> * Organizing resources 
+> * Delegating Admin Control 
+> * Applying Group Policies 
+> * Simplifying Permissions Management
+> * Isolation of Resources
+> * Streamlining Searches and Queries 
+> * Scoping Group Memberships 
+> * Enhancing Reporting and Auditing
  
 
 **1. You have a group policy setup and want to test it on a particular account or computer before making changes everywhere? How could you accomplish this?**
+
+To test a group policy before applying it globally you can use Group Policy filtering. Group policy filtering allows you to target specific users, groups or computers. 
+
+> Here are the steps to use group policy filtering 
+> 
+> Create of Identify the Group Policy Object (GPO) 
+> 
+> Edit the GPO 
+>  
+> Configure the GPO settings 
+> 
+> Filter the GPO 
+> 
+> Test the filters
