@@ -2,7 +2,7 @@
 
 [[Lab 5: ADDS and Group Policy]] 
 
-[[Additional Research for Lab 5]] 
+[[Preparation for EXPLOSION]] 
 
 [[Homework: ADDS and Group Policy]]
 
