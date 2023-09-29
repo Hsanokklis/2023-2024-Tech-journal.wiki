@@ -6,7 +6,7 @@
 
 pfsense, router, firewall , upstream DNS for `ad01` and any non-AD machines in LAN 
 
-> IP Address: 10.0.5.4 
+> IP Address: 10.0.5.2
 
 ### ad01
 
