@@ -4,7 +4,11 @@
 
 * `gpresult`
 
-This command can be used to display the **Resultant Set of Policy(RSoP)** for a user or computer. 
+This command can be used to display the **Resultant Set of Policy(RSoP)** or which group policies and settings are applied to users and computers. 
+
+> This is how to display the RSoP for the currently logged-in user 
+> 
+> `gpresult /user <username> /h <path\to\output\file.html>`
 
 * 
 
