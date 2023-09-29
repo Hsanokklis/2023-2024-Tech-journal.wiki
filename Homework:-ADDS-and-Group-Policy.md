@@ -85,7 +85,7 @@ There are many reasons why Domain Controllers replicate AD information that are 
 > Efficient Updates
 > * Changes to AD objects are replicated which helps reduce the amount of network traffic and processing required for synchronization. 
 
-**1. What is the purpose of an Organizational Unit?**
+**4. What is the purpose of an Organizational Unit?**
 
 The Purpose of an Organizational Unit in Active Directory is to provide a flexible and hierarchical structure for organizing, delegating admin control, applying policies, and managing permissions for resources within a domain. 
 
@@ -100,7 +100,7 @@ The Purpose of an Organizational Unit in Active Directory is to provide a flexib
 > * Enhancing Reporting and Auditing
  
 
-**1. You have a group policy setup and want to test it on a particular account or computer before making changes everywhere? How could you accomplish this?**
+**5. You have a group policy setup and want to test it on a particular account or computer before making changes everywhere? How could you accomplish this?**
 
 To test a group policy before applying it globally you can use Group Policy filtering. Group policy filtering allows you to target specific users, groups or computers. 
 
