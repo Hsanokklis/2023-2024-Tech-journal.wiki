@@ -60,8 +60,10 @@ There are many reasons why Domain Controllers replicate AD information that are 
 
 > High Availability and Redundancy 
 > * If one Domain Controller becomes unavailable, others can continue to provide AD services thus allowing systems to stay functional. 
+> 
 > Load Balancing
 > * This allows tasks to be split across multiple domain controllers such as authentication and directory lookup. 
+> 
 > Fault Tolerance 
 > * 
 > Reduced Network Latency 
