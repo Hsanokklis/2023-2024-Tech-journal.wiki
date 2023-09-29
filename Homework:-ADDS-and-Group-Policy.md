@@ -22,7 +22,7 @@ This command can be used to force an immediate update of group policy settings o
 
 > This is how to exectute the command 
 > 
-> `gpupdate /force
+> `gpupdate /force`
 > 
 > `/force` ensures that all policies are reapplied
  
