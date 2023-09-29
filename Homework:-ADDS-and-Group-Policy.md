@@ -9,9 +9,22 @@ This command can be used to display the **Resultant Set of Policy(RSoP)** or whi
 > This is how to display the RSoP for the currently logged-in user 
 > 
 > `gpresult /user <username> /h <path\to\output\file.html>`
+> 
+> This is how to display the RSoP for a specific computer
+> 
+> `gpresult /computer <computername> /h <path\to\output\file.html>`
+> 
+> `/h` is used to export the results to an HTML file so that its easier to read
 
-* 
+* `gpupdate` 
 
+This command can be used to force an immediate update of group policy settings on a computer. If policies have not been updated, this command will force them to update and be reapplied. 
+
+> This is how to exectute the command 
+> 
+> `gpupdate /force
+> 
+> `/force` ensures that all policies are reapplied
  
 
 **1. When are COMPUTER group policy settings applied, and when are USER group policy settings applied.**
