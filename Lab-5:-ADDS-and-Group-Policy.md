@@ -244,9 +244,23 @@ _There is already a default domain policy for the SYS255 OU. This is what contro
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7e579d3f-c7af-4944-9b0f-77616c99a9eb)
 
 ## Deliverable 2:  On WKS01, from an elevated domain administrative command prompt, issue the following commands:
-gpupdate /force
-gpresult /scope computer /r  
-Provide a screenshot showing the DisableLastLogin Policy was applied.
+* gpupdate /force
+* gpresult /scope computer /r  
+* Provide a screenshot showing the DisableLastLogin Policy was applied.
+
+> TROUBLESHOOTING: I could not figure out my admin login so here it is for future reference. 
+> 
+> hannelore.sanokklis-adm@hannelore.local 
+> * password: 262Lenne!greg
+> 
+>![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/17f275d7-a50f-4dfe-acf7-29d95e74cd1b)
+
+* Command `gpupdate /force`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8b0349b3-61ce-4af5-94d2-3051fcfb7311)
+
+
+ 
 
 
 
