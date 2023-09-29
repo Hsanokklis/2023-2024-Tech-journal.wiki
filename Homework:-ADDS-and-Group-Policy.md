@@ -2,6 +2,12 @@
 
 **1. In dealing with Group Policy, what are two commands and their use for verifying and troubleshooting group policies applied by a Domain Controller?**
 
+* `gpresult`
+
+This command can be used to display the **Resultant Set of Policy(RSoP)** for a user or computer. 
+
+* 
+
  
 
 **1. When are COMPUTER group policy settings applied, and when are USER group policy settings applied.**
