@@ -43,8 +43,18 @@ Computer and Group Policies are applied at different times and in different circ
 > * You can force a group policy update with the command `gpupdate /force` 
 
 
-* User Group Policy
- 
+**User Group Policy**
+
+> During User Logon
+> * Applied when a user logs into a computer. Some policies will be user specific, and they will be applied. 
+> 
+> Every 90 minutes 
+> * User policies are refreshed every 90 minutes. 
+> 
+> When forced 
+> * You can manually force the user group policy with command `gpupdate /force`
+
+
 
 **1. Within a Windows Domain, why is it important that Domain Controllers replicate Active Directory information?**
 
