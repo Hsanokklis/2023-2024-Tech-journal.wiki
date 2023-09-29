@@ -1,5 +1,7 @@
 ## Systems 
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f362c97d-ae2c-4667-be89-2501de04b7a3)
+
 ### wks01 
 
 Windows, workstation on `ad01` AD domain
