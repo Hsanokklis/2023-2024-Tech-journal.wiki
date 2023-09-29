@@ -259,6 +259,23 @@ _There is already a default domain policy for the SYS255 OU. This is what contro
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8b0349b3-61ce-4af5-94d2-3051fcfb7311)
 
+* Command `gpresult /scope computer /r`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4f804b96-3a3b-40da-850d-f59389129186)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e2f073c9-034c-4392-bbc2-28bcab3b37d4)
+
+## Deliverable 3.  Sign out of WKS01, and provide a screenshot showing the changes to the login screen.  You should no longer see evidence of the last user who had logged in.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6defc220-ddbd-42b9-88d0-523e921972d3)
+
+### Deliverable 4: For your Tech Journal Entry - Create a detailed plan of how to prepare for next week’s assessment. This plan should include a Current Network Diagram (example tool: https://app.diagrams.net) containing at least devices, hostnames, IPs, services, and “cabling”.
+
+
+
+
+
+
 
  
 
