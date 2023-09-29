@@ -31,7 +31,8 @@ Windows, workstation on `ad01` AD domain
 > *
 > * 
 
-
+## Reconstruction Plan 
+\
 
 
 
