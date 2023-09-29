@@ -6,7 +6,7 @@
 
 Windows, workstation on `ad01` AD domain
 
-> * LAN IP Address: 10.0.5.2/24
+> * LAN IP Address: 10.0.5.100/24
 > * WAN IP Address: 10.0.17.115/24
 > *
 > * 
