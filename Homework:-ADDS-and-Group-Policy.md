@@ -54,10 +54,29 @@ Computer and Group Policies are applied at different times and in different circ
 > When forced 
 > * You can manually force the user group policy with command `gpupdate /force`
 
+**3. Within a Windows Domain, why is it important that Domain Controllers replicate Active Directory information?**
 
+There are many reasons why Domain Controllers replicate AD information that are circuital to maintaining a healthy and functional windows network. 
 
-**1. Within a Windows Domain, why is it important that Domain Controllers replicate Active Directory information?**
-
+> High Availability and Redundancy 
+> * If one Domain Controller becomes unavailable, others can continue to provide AD services thus allowing systems to stay functional. 
+> Load Balancing
+> * This allows tasks to be split across multiple domain controllers such as authentication and directory lookup. 
+> Fault Tolerance 
+> * 
+> Reduced Network Latency 
+> 
+> Support for Multi-site environments
+> 
+> Consistency and Data Integrity
+> 
+> Support for Directory Services Features 
+> 
+> Scalability
+> 
+> Disaster Recovery
+> 
+> Efficient Updates
  
 
 **1. What is the purpose of an Organizational Unit?**
