@@ -27,8 +27,23 @@ This command can be used to force an immediate update of group policy settings o
 > `/force` ensures that all policies are reapplied
  
 
-**1. When are COMPUTER group policy settings applied, and when are USER group policy settings applied.**
+**2. When are COMPUTER group policy settings applied, and when are USER group policy settings applied.**
 
+Computer and Group Policies are applied at different times and in different circumstances. 
+
+**Computer Group Policy** 
+
+> During Startup 
+> * Policies are applied when computer starts up
+> 
+> Every 90 minutes 
+> * Computers periodically refresh their group policy settings every 90 minutes. 
+> 
+> When Forced 
+> * You can force a group policy update with the command `gpupdate /force` 
+
+
+* User Group Policy
  
 
 **1. Within a Windows Domain, why is it important that Domain Controllers replicate Active Directory information?**
