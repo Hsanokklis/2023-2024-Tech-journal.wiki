@@ -22,7 +22,7 @@ Say you have the list `['cat','bat','rat','elephant']` stored in the variable `s
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ca5b2057-9500-44dc-95ea-9d12915b3db2)
 
-The expression `'Hello` + spam[0]` evaluates to `'Hello' + 'cat'` 
+The expression `'Hello' + spam[0]` evaluates to `'Hello' + 'cat'` 
 
 * Python will give you an `IndexError` error message if you use an index that exceeds the number of values in your list value ie `spam[100000]` 
 
