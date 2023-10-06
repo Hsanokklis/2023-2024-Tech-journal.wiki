@@ -1,0 +1,10 @@
+### The List Data Type 
+
+A _list_ is a value that contain multiple values in an ordered sequence. The term _list value_ refers to the list itself not just the values inside of the list value.
+
+> This is what a list value looks like: 
+> 
+> `['cat', 'bat', 'rat', 'elephant'] 
+
+* A list can be distinguished by `[]` 
+
