@@ -4,7 +4,7 @@ A _list_ is a value that contain multiple values in an ordered sequence. The ter
 
 > This is what a list value looks like: 
 > 
-> `['cat', 'bat', 'rat', 'elephant'] 
+> `['cat', 'bat', 'rat', 'elephant']`
 
 * A list can be distinguished by `[]` 
 
