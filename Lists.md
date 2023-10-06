@@ -7,4 +7,6 @@ A _list_ is a value that contain multiple values in an ordered sequence. The ter
 > `['cat', 'bat', 'rat', 'elephant']`
 
 * A list can be distinguished by `[]` 
+* Values inside a list are called _items_ 
+* - items are separated with commas 
 
