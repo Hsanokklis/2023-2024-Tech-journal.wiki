@@ -16,3 +16,21 @@ Say you have the list `['cat','bat','rat','elephant']` stored in the variable `s
 
 * The code `spam[0]` would evaluate to `'cat'` and `spam[1]` would evaluate to `'bat'`
 
+> The integer inside the brackets that follows the list is called an index. The first value in the list is at index `0`, the scond value is at index `1`, the third value is at index `2`, and so on. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c54d0817-3831-4327-97ba-1feef5193bca)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ca5b2057-9500-44dc-95ea-9d12915b3db2)
+
+_The expression `'Hello` + spam[0]` evaluates to `'Hello' + 'cat'`_ 
+
+* Python will give you an `IndexError` error message if you use an index that exceeds the number of values in your list value ie `spam[100000]` 
+
+* Indexes can only be integer values and not floats  
+  - `spam[1.0] will not work 
+  - `spam[1]` will work
+
+
+
+
+
