@@ -42,6 +42,19 @@ In the example above we use `spam[0][1]` to access both of the lists values
 > `spam[0][1]` will print `bat`
 > * this means its choosing from the first list and then choosing the first index which is `bat`
 
+### Negative Indexes 
+
+Indexes start at `0`, but you can still use negative numbers for the index.
+
+* The index `-1` refers to the last index in a list 
+* The index `-2` to the second-to-last index in the list and so on 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/22d9f28a-4404-4dac-bc53-5af54a072c0f)
+
+> if you return `spam[-1]` it will print `elephant`
+
+
+
 
 
 
