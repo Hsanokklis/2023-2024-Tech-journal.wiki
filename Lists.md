@@ -90,7 +90,17 @@ Normally a variable name goes on the left side of an assignment statement like `
 
 * means assigns the value at index `1` in the the list `spam` to the string `aardvark`. 
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ea63f03a-037f-4f97-b21f-25ea9c353476)
 
+### List Concatenation and List Replication
+
+The `+` operator can combine two lists to create new list values in the same way it combines two strings into a new string value. The `*` operator can also be used with a list and an integer value to replicate the list. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8455e5d4-349f-492b-9f1e-592eac7dbe9a)
+
+### Removing Values from Lists with del Statements
+
+The `del` statement will delete values at an index in a list. All of the values in the list after the deleted value will be moved up one index. 
 
 
 
