@@ -53,6 +53,13 @@ Indexes start at `0`, but you can still use negative numbers for the index.
 
 > if you return `spam[-1]` it will print `elephant`
 
+### Getting Sublists with Slices 
+
+A _slice_ can get several values from a list, in the form of a new list. 
+
+* `spam[2]` this is an index (one integer) 
+* `spam[1:4]` this is a slice (2 integers) 
+
 
 
 
