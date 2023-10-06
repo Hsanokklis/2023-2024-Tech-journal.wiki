@@ -102,6 +102,9 @@ The `+` operator can combine two lists to create new list values in the same way
 
 The `del` statement will delete values at an index in a list. All of the values in the list after the deleted value will be moved up one index. 
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/58a9736a-00ef-4de3-89c9-beb87edb7c82)
+
+
 
 
 
