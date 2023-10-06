@@ -60,6 +60,37 @@ A _slice_ can get several values from a list, in the form of a new list.
 * `spam[2]` this is an index (one integer) 
 * `spam[1:4]` this is a slice (2 integers) 
 
+> In a slice
+> * the first integer is the index where the slice starts. 
+> * The second integer is the index where the slice ends. 
+
+A slice goes up to, but will not include the value at the second index. A slice evaluates to a new list values. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0f930e30-2fad-4a05-ba45-24e2e2886d12)
+
+> as a shortcut you can just leave out one or both of the indexes on either side of the colon in the slice. 
+> * Leaving out the first index is the same as using `0` 
+> * Leaving out the second index is the same as using the length of the list (or slicing to the end of the list)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/062beb32-5d16-4f79-9dba-bf28fe2798e4)
+
+### Getting a List's Length with len()  
+
+The `len()` function will return the number of values that in a list value passed to it, just like counting the number of characters in a string value. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/97d0c87f-0346-43aa-bbad-2f7d82f9aa6b)
+
+### Changing Values in List with Indexes 
+
+Normally a variable name goes on the left side of an assignment statement like `spam = 42`, however you can use an index of a list to change the value at that index. 
+
+**Example** 
+
+`spam[1] = 'aardvark'` 
+
+* means assigns the value at index `1` in the the list `spam` to the string `aardvark`. 
+
+
 
 
 
