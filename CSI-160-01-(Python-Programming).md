@@ -12,4 +12,6 @@ https://www.learnpython.org/
 
 ## [[Week 4: Decision Structures]] 
 
-## [[
+## [[Week 5: Lists and Other Data types]] 
+
+## [[Week 6: Iterative Control Structures]]
