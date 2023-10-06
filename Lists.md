@@ -30,6 +30,17 @@ The expression `'Hello' + spam[0]` evaluates to `'Hello' + 'cat'`
   - `spam[1.0]` will not work 
   - `spam[1]` will work
 
+* lists can contain other values and the values of the lists can be accessed using multiple indexes
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8ec20f22-d75d-4d15-b2d1-367c77de3357)
+
+In the example above we use `spam[0][1]` to access both of the lists values 
+
+* the first index indicates which list to use 
+* the second index indicates the value within the list value 
+
+> `spam[0][1]` will print `bat`
+> * this means its choosing from the first list and then choosing the first index which is `bat`
 
 
 
