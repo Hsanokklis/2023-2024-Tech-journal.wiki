@@ -2,6 +2,8 @@ https://www.learnpython.org/
 
 ## [[Python Programming Glossary]]
 
+##[[Python Institute]]
+
 ## [[Progate Practice]] 
 
 ## [[Week 1: Problem Solving and Algorithmic Thinking]] 
