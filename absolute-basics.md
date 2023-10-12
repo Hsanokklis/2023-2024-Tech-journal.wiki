@@ -52,3 +52,22 @@ Python is the most popular programming language in the world
 
 _Python falls in the middle of these 2 languages_ 
 
+### Python 2 and Python 3 
+
+**Python 2** 
+
+* The older version of Python 
+* ITs development has been stalled(updates are done only to fix newly discovered bugs* 
+ 
+> Though not normally used in current applications, there are many applications already built in Python 2, so it cannot just be discarded.
+
+**Python 3** 
+
+* The newer/current version of python
+
+_Python 2 and 3 are not compatible with one another, because they are 2 separate languages._ 
+
+> Note that CPython and JPython are extensions of Python 3 
+> * CPython attempts to solve pythons lack of efficiency (the course focuses on Cpython)
+> * JPython - Python that can communicate with JavaScript
+
