@@ -2,7 +2,7 @@ https://www.learnpython.org/
 
 ## [[Python Programming Glossary]]
 
-##[[Python Institute]]
+## [[Python Institute]]
 
 ## [[Progate Practice]] 
 
