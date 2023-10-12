@@ -71,3 +71,6 @@ _Python 2 and 3 are not compatible with one another, because they are 2 separate
 > * CPython attempts to solve pythons lack of efficiency (the course focuses on Cpython)
 > * JPython - Python that can communicate with JavaScript
 
+
+
+
