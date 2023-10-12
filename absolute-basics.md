@@ -21,4 +21,6 @@ The interpreter first checks the text for any errors, then it reads the code fro
 
 Python is an **interpreted language** 
 
+### Python - Who and What
+
 
