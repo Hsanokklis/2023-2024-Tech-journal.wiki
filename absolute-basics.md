@@ -21,7 +21,7 @@ The interpreter first checks the text for any errors, then it reads the code fro
 
 Python is an **interpreted language** 
 
-### Python - Who and What
+### Python (all the stuff) 
 
 Python is a widely-used, interpreted, object-oriented, and high-level programming language with dynamic semantics, used for general-purpose programming 
 
@@ -36,5 +36,12 @@ Python was created by Guido Van Rossum and he defined this goals in his creation
 
 Python is the most popular programming language in the world 
 
+**Why is Python Special** 
+
+* Its easy to learn 
+* Its easy to teach 
+* Its easy to use 
+* Its easy to understand 
+* Its east to obtain, install and deploy
 
 
