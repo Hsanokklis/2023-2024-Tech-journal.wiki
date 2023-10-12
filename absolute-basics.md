@@ -25,7 +25,7 @@ Python is an **interpreted language**
 
 Python is a widely-used, interpreted, object-oriented, and high-level programming language with dynamic semantics, used for general-purpose programming 
 
-**Named after Monty Python's Flying Circus**
+_Named after Monty Python's Flying Circus!_
 
 Python was created by Guido Van Rossum and he defined this goals in his creation of the language: 
 
@@ -44,4 +44,11 @@ Python is the most popular programming language in the world
 * Its easy to understand 
 * Its east to obtain, install and deploy
 
+**Python Rivals**  
+
+* Perl - resembles some of the old languages derived from the C programming language 
+
+* Ruby - more innovative and newer then python 
+
+_Python falls in the middle of these 2 languages_ 
 
