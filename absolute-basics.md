@@ -23,4 +23,18 @@ Python is an **interpreted language**
 
 ### Python - Who and What
 
+Python is a widely-used, interpreted, object-oriented, and high-level programming language with dynamic semantics, used for general-purpose programming 
+
+**Named after Monty Python's Flying Circus**
+
+Python was created by Guido Van Rossum and he defined this goals in his creation of the language: 
+
+* an easy and intuitive language just as powerful as those of the major competitors 
+* open source, so anyone can contribute to its development 
+* code that is as understandable as plain English 
+* suitable for everyday tasks, allowing for short development times 
+
+Python is the most popular programming language in the world 
+
+
 
