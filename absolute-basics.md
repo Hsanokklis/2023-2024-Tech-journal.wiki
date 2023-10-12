@@ -11,3 +11,14 @@ The source code is read by an interpreter so that it can be executed. It interpr
 * source code is usually place in text files as a computer program is a piece of text 
 * source code has to be pure text - no fonts, colors, link etc. 
 
+The interpreter first checks the text for any errors, then it reads the code from top to bottom and from left to right. 
+
+`Advantages and Disadvantages` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/772d16bd-1621-4bcc-9e91-ee2a5b505d70)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8baac398-b7ce-40aa-b3c7-2fe0204ea3ae)
+
+Python is an **interpreted language** 
+
+
