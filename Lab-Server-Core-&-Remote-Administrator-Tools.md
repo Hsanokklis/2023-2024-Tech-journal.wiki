@@ -79,6 +79,13 @@ _using sconfig's Domain/Workgroup option_
 
 _here is the `fs01` server joined to the `hannelore.local` domain_ 
 
+### Log in to your AD Domain using -adm account via the Other user option
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c8f61bae-5960-4bb1-aa33-e7fe261c6b4b)
+
+
+
+
 
 
 
