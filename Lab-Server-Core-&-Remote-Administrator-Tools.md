@@ -58,6 +58,11 @@ _here is the changed name, the machine had to restart to apply the name change_
 
 _This is the successfully changed network settings_ 
 
+ ## reboot the server and then join your Active Directory Domain 
+
+_using sconfig's Domain/Workgroup option_
+
+
 
 
 
