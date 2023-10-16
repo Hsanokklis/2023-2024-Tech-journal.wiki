@@ -60,6 +60,8 @@ _This is the successfully changed network settings_
 
  ## reboot the server and then join your Active Directory Domain 
 
+> reboot with option `13` in the sconfig menu 
+
 _using sconfig's Domain/Workgroup option_
 
 
