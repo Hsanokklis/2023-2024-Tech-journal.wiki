@@ -64,6 +64,23 @@ _This is the successfully changed network settings_
 
 _using sconfig's Domain/Workgroup option_
 
+> LOOK AT THE NETWORK ADPATER - CHECK YOURSELF BEFORE YOU WRECK YOURSELF
+> 
+> I could not join my domain even when I knew my domain password. I went back and checked my `ad02` machine to make sure I had the right username and I did, so then I checked my network adapter and it was still set to WAN so that is why it was not working
+ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f9ba69c5-a31f-49ee-8d1e-78749f2ab523)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/79dc90bb-ef07-4493-98ea-5f3bb1c0a12c)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1384a507-f281-4c35-a986-a41d1e7b4e27)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9adfb36f-ceb0-4e94-bfba-8753c2f26473)
+
+_here is the `fs01` server joined to the `hannelore.local` domain_ 
+
+
+
 
 
 
