@@ -345,6 +345,18 @@ _Bob cannot write to sales_
 > 
 > After figuring this out, I went back to my DNS manager and deleted my forward/reverse lookup zones for my workstation and remade them with the correct IP address. After doing this I was able to  sign into workstation with my admin account and the problem was fixed! 
 
+_Continuing with alice and bob accessing the sales shares folder_
+
+> TROUBELSHOOTING: 
+> 
+> I could not figure out how to view the "hifromalice.txt" in file manager, when I would try and type in the path `\\fs01-hannelore\sales` I was not able to access anything. 
+> * This is because network discovery is turned off, so I am not able to look in the share. 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a82c3e5a-4a18-49b1-ae75-9ad5154e65ff)
+> 
+> * If you right click on the windows tab and then run, you can open paths through the file explorer. 
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/80190d55-45c0-427c-aac6-7d9b845704c7)
+
 
 
 
