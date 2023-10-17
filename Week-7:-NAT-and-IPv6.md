@@ -89,7 +89,14 @@ _This is the packet as it leaves the PC - make note of the SRC IP (and layer 2 M
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/940db32f-d78c-412a-8ab2-ccbe596373f0)
 
 * view the NAT Table that the router is using to track sessions
-  - d
+  - Go to Cyber.Local router and  get the the Router# prompt
+  - Then type the following command: 
+
+` Router#sh ip nat translations` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/93e087fd-2202-4a82-bedb-95b56bc546fb)
+
+> This shows the NAT Table and how TCP ports are used to track connections for the different Skiff and Foster Clients all using the same 216.93.144.10 address!
 
 
 
