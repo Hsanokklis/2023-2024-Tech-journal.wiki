@@ -64,7 +64,40 @@ _This is the packet as it leaves the PC - make note of the SRC IP (and layer 2 M
 
 * **Screenshot the OSI model layers**
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c3a69e0d-b059-4df8-82bb-7bfbf400298c)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5b535f94-6eab-4524-8cf8-8d595c27fe55)
+
+* Go into the events list and view the PDU information when the packet's last device is Skiff 100 Switch
+
+> This is the packet as crosses the router- make note of the SRC IP (and layer 2 MAC addresses) changes between inbound and outbound - this is NAT at Work!
+
+* **Take Screenshot of OSI Model Layers showing In and Out Layers**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/30711888-57bb-479b-9a10-19fc7a40012e)
+
+###  Show NAT Translation Table
+
+* Return to realtime mode 
+* Go to a PC ---> desktop ---> `104.27.144.81` 
+* repeat this on at least 4 PC's 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/584114a5-4f75-4b52-bfc9-96ad289771d2)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e31c4567-7981-4c1c-a9de-9fca823434d8)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4729f5d3-ad38-4ee5-84cc-73f7253ecefc)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/940db32f-d78c-412a-8ab2-ccbe596373f0)
+
+* view the NAT Table that the router is using to track sessions
+  - d
+
+
+
+
+
+
+
+
 
 
 
