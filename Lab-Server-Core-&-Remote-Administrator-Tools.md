@@ -373,11 +373,11 @@ _Continuing with alice and bob accessing the sales shares folder_
 
 ## Deliverable 5. Research and Create a Group Policy to Map the S:\ drive to the \\FS01\Sales share for all users in the the Sales-Users group, and then document this process in your tech-journal.
 
-_Provide:
-● Screenshot showing your successful gpresults
-● Screenshot of the mapped drive
-● Link to your tech-journal article exploring some of this lab’s
-topics further_ 
+_Provide:_
+
+* _Screenshot showing your successful gpresults_
+* _Screenshot of the mapped drive_
+* _Link to your tech-journal article exploring some of this lab’s topics further_ 
 
 
 
