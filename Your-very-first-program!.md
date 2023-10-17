@@ -44,6 +44,25 @@ a **string** is delimited with quotes (""). They says that whatever is written i
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ac47a653-d821-4809-9967-41b3d2313073)
 
+The code above prints as: 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7fe4f53b-e738-4ec9-8712-aaafa9b2c7f4)
+
+### Using multiple arguments
+
+* One way to combine arguments within a string is with commas
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f88ed0f0-bcf0-42e7-a74f-74390ad5c9fa)
+
+### Keyword arguments 
+
+These are arguments that are added to the end of a string in the `print()` function and can change the output of the string 
+
+* 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/678a1621-6086-45ff-b584-3a4f41017d00)
+
+
 
 
 
