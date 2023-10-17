@@ -340,7 +340,13 @@ _Bob cannot write to sales_
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5a6626bc-fda7-4f33-8e4b-5302db1934f2)
 > 
+> * Now that there are logs for windows I was able to see the IP address for the `wks02-hannelore` which is `10.0.5.150`
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/506aadd0-5c30-43fa-84f9-2c694da31c3a)
 > 
+> After figuring this out, I went back to my DNS manager and deleted my forward/reverse lookup zones for my workstation and remade them with the correct IP address. After doing this I was able to  sign into workstation with my admin account and the problem was fixed! 
+
+
+
 
 
 
