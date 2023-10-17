@@ -311,6 +311,15 @@ _Bobs cannot not read to sales_
 
 _Bob cannot write to sales_ 
 
+> TROUBLESHOOTING: 
+> 
+> As I was trying to sign into my workstation with my bob and alice accounts I kept getting  this message:
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8234f8e5-e5ed-4e68-a328-2603376192a3)
+> 
+> 
+
+
 
 
 
