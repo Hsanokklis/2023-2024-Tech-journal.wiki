@@ -406,6 +406,12 @@ _Link used: https://activedirectorypro.com/map-network-drives-with-group-policy/
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/bd9baf79-b0ac-4bed-9ccf-51ce74eda5b0)
 
+* add targeting 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/06e4838c-f338-46d5-a950-6254384898b9)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/51f5851b-57fd-4f45-943c-cb1b0c4b020f)
+
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9a9f1ba1-0e89-4092-bde2-3aa466e2bb4f)
 
 _here is the mapped drive_ 
