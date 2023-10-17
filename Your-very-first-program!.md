@@ -26,11 +26,14 @@ a **string** is delimited with quotes (""). They says that whatever is written i
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9874e5a8-63fd-40d5-b774-d4c437f0eb47)
 
-***
-
-You can use the `print()` function on its own to create a line separation 
+* You can use the `print()` function on its own to create a line separation 
  
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5a8298c3-0c3a-4c5b-a2d1-1957c54ffcac)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9af3bc47-37f7-49e1-a024-2042ab09db96)
+
+***
+
 
 
 
