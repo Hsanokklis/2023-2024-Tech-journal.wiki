@@ -249,6 +249,77 @@ _Successful creation of `Sales-Users` Group_
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f97ce2a7-516c-4ac8-b449-9254214fdf3a)
 
 
+**Create a share named Sales, & take note of the Local and Remote paths to the share:**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8ca864f0-49f2-4169-85f2-7ca3f2662cef)
+
+**Next and Finish Configuring the Settings**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9feb270e-edb8-4c2d-b958-6df6b987c1a5)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/250e2742-0c92-4a3e-9a46-93db08829b49)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/37a673da-463a-4e70-827e-7c32db5b8eb5)
+
+
+**For Customized Permissions, assign the Sales-Users Group created earlier with Full Control Custom Permissions to the share.  Remove "Everyone access to the Share".**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/83f0f885-1817-4e43-b04e-5aca98c4c137)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8914c152-39b8-4b60-93e3-4c682f426ebb)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f81e6974-3a2f-4af5-8093-935d46ed4971)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a53195ba-485b-4d37-be0e-02446d080967)
+
+_Remove that everyone can access the share_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cb7efb1b-8678-4317-81eb-f9d9301c72dc)
+
+_Add Full control for the Sales-Users group_
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5b8ec86e-b870-400a-83ad-eebd6da37c4a)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0ac05ff0-9b00-42ff-9c0e-65bc26187f75)
+
+### Test access for Bob and Alice
+
+## Deliverable 4:  Test access to the \\fs01-yourname\Sales while alternately logged into WSK02 as Bob and as Alice.  Provide screenshots showing that Alice can write and read from \\fs01\Sales and that Bob cannot.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b4f122e7-8c43-44ca-8db4-f943139807c9)
+
+_signed into fs01-hannelore as alice_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b6116d85-51c7-48aa-99e2-ba6e1c2325ee)
+cat 
+_alice is able to view the file in the directory from the fs01-hannelore machine_
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1a50a005-61c2-4b67-8b72-0b86244572d9)
+
+_Hi from alice in the ad02-hannelore CMD_
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/537ebc20-c70e-4072-b4f2-f98a6fd8e877)
+
+_alices text file in ad02-hannelore_ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
