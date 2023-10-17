@@ -184,6 +184,16 @@ _Make sure you are logged on to ad02 as your AD Domain named -adm user_
 
 _Successful creation of users Bob and Alice in the `Users` OU._ 
 
+**Create a new Global security group (Sales-Users) in the Groups OU**
+
+> * Go to groups OU
+> * Create new group 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/51887c1f-0f69-4597-8943-b5eb1c827e21)
+
+_Creating Global security group `Sales-Users`_
+
+
 
 
 
