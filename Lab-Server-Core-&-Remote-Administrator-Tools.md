@@ -302,6 +302,20 @@ _Hi from alice in the ad02-hannelore CMD_
 
 _alices text file in ad02-hannelore_ 
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/85c4f307-b1ee-44b5-9d90-45e97d9d712f)
+echo
+
+_Bobs cannot not read to sales_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d800e8f6-cc38-46b8-8eb7-5a53a54e3f61)
+
+_Bob cannot write to sales_ 
+
+
+
+
+
+
 
 
 
