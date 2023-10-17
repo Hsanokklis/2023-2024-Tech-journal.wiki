@@ -95,7 +95,12 @@ _here is the `fs01` server joined to the `hannelore.local` domain_
 > * created a new user called `feet` on the `ad02-hannelore` server but when I logged out and tried to log in, I was met with a message telling me I did not have permission to sign in with that account. 
 > 
 > I did not add the `feet` account to the Admin Group in the `ad02-hannelore` server. This is why I was getting the error saying that I could not sign in. 
-> * 
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f693517c-1c00-439f-ae67-fd22db62b8fc)
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5bd42a06-49f9-4d99-8c55-29934b8a3f3c)
+> From now on my admin user will be `feet`
+
 
 
 
