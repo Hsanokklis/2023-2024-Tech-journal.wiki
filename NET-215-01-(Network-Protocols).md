@@ -8,4 +8,4 @@
 
 ## [[Week 5: IP Addressing]] 
 
-33 [[Week 7: NAT and IPv6]]
+## [[Week 7: NAT and IPv6]]
