@@ -4,6 +4,8 @@ Functions are meant to either cause some `effect` or evaluate a value and return
 
 **function arguments** 
 
+function arguments are whatever goes with in the parentheses, ie in `print('Hello World')` the argument would be `'Hello World`.
+
 
 
 
