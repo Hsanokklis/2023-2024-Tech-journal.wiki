@@ -144,6 +144,17 @@ _Make sure you are logged on to ad02 as your AD Domain named -adm user_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5a77a75f-0524-41e6-9a23-3e8ea77bd313)
 
+### On AD02, create the following OU Structure:
+
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7812dea8-30ac-40a2-a750-f7d10cfcad4b)
+> 
+> * Create a new Global security group (Sales-Users) in the Groups OU. 
+> * Create two users (Bob and Alice) as standard domain users, in the new SYS255\Users OU
+> * Add Alice to the Sales-Users group
+
+
+
 
 
 
