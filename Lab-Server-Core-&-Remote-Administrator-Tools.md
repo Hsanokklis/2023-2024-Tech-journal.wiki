@@ -153,6 +153,42 @@ _Make sure you are logged on to ad02 as your AD Domain named -adm user_
 > * Create two users (Bob and Alice) as standard domain users, in the new SYS255\Users OU
 > * Add Alice to the Sales-Users group
 
+**Make a SYS-255 OU** 
+
+> Include these OUs within the SYS-255 Folder: 
+> * Computers
+> * Users 
+> * Groups
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7deaabd6-1239-4229-855e-93e7878152ac)
+
+**Create two users (Bob and Alice) as standard domain users, in the new SYS255\Users OU**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/70554ac2-92e2-4720-9590-1bc10ebc139f)
+
+> * user: bob 
+> * pw: H@nnelore1123581321
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/dc773ab5-849c-4464-8411-5cfdb776d04f)
+
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/717f21e8-ac90-40b3-9eea-522231f42f14)
+
+> * user: alice
+> * H@nnelore1123581321
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1bd455eb-4457-4a32-8b17-d22f7f3c3e83)
+
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5552991a-ba2e-42e9-b848-fa6302d70d2c)
+
+_Successful creation of users Bob and Alice in the `Users` OU._ 
+
+
+
+
+
+
 
 
 
