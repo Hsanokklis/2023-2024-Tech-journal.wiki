@@ -99,7 +99,30 @@ _here is the `fs01` server joined to the `hannelore.local` domain_
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f693517c-1c00-439f-ae67-fd22db62b8fc)
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5bd42a06-49f9-4d99-8c55-29934b8a3f3c)
+> 
 > From now on my admin user will be `feet`
+
+## Deliverable 1: Show the sconfig cmd after setting the network, computer name, update settings, and joining the AD domain. (example below)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2ac5d1a8-7ea1-4e52-8490-4cf125cb31d2)
+
+_`sconfig` showing that the `fs01-hannelore` box is joined to the `hannelore.local` domain. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/da69df20-6433-4ba0-8bba-0fc0e07e94e7)
+
+_Network adapter with correct IP address `10.0.5.8`_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b5ecf2ea-2e99-478f-8c69-e5093efcddae)
+
+_Network settings with the subnet mask, DNS server and default gateway configured_ 
+
+### Use RSAT to Manage FS01 via AD02
+
+**On AD02, within the `Remote Server Administration Tools (RSAT)` Feature (which is not a Role), add `File Service Tools` and `File Server Resource Manager Tools`.**
+
+_Make sure you are logged on to ad02 as your AD Domain named -adm user_
+
+
 
 
 
