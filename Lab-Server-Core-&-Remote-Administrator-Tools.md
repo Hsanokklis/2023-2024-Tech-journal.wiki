@@ -193,6 +193,56 @@ _Successful creation of users Bob and Alice in the `Users` OU._
 
 _Creating Global security group `Sales-Users`_
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/aeae17db-f206-4265-b746-0d7f83feed17)
+
+_Successful creation of `Sales-Users` Group_ 
+
+**Add Alice to the Sales-Users group** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6d098b36-9220-4661-924e-e1f12fce4d65)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9dad620b-9751-4e1e-bd4b-7a6323b00db1)
+
+### Use RSAT to add to FS01 and create a Sales Users share
+
+**On AD02, use the Add Roles and Features option on FS01**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/20668866-88f0-4fb5-969d-8ad20084edf4)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8978efeb-f9a9-4fb7-a2ea-2c7625fa81b0)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/46746fb2-ca04-455d-a86b-2193475c7cc1)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c0fb616f-aa0c-45b2-a061-2f5802813c26)
+
+### Run the following [Net Shell (netsh)](https://learn.microsoft.com/en-us/windows-server/networking/technologies/netsh/netsh) command on fs01 to open the firewall for managing the File Server: 
+
+`netsh advfirewall firewall set rule group=”Remote File Server Resource Manager Management” new enable=yes`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7a1cf781-28f0-401a-9053-30ab1809a8de)
+
+**On AD02, Connect to FS01 using File Server Resource Manager to test the command just ran above.  Make sure to select Files and Storage Services -> Servers.**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/44cd62e0-fbe3-45fd-914c-d973849efc74)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8fd70f61-6517-432d-935b-6166151510fc)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b38f26a6-e8f5-440e-ae9b-814c5d1ffabc)
+
+
+## Deliverable 3:  Take a screenshot of the FSRM and VM banner similar to that below:
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/99517e6c-dc47-473c-962d-f3a79b9a398d)
+
+
+
+
+
+
+
+
+
+
 
 
 
