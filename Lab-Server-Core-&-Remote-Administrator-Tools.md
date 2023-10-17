@@ -379,6 +379,52 @@ _Provide:_
 * _Screenshot of the mapped drive_
 * _Link to your tech-journal article exploring some of this lab’s topics further_ 
 
+* Go to Group Policy Management
+* Create a new GPO in SYS-255 --> Users 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5beddaba-ed72-42fc-a347-bdfbdaa5eb32)
+
+* Edit the new GPO 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/dd9a5b41-5ef7-42ed-9165-aff666a6ed49)
+
+* Go to mapped drives 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/877f272a-35b7-4ec6-a7a0-aae87dcc8a55)
+
+* Click `new` ---> `mapped drive`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f0d8ac65-0d31-41ae-b8f0-1e1c1e449b73)
+
+* Create drive for \\fs01-hannelore\sales
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7230f716-3026-4459-8bf5-cf3114a4feaa)
+
+* apply the drive in the context of the users
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/bd9baf79-b0ac-4bed-9ccf-51ce74eda5b0)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9a9f1ba1-0e89-4092-bde2-3aa466e2bb4f)
+
+_here is the mapped drive_ 
+
+### logged on as alice, viewing the sales drive! 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2730f7a6-1e30-4f87-b707-5d12b8f198c7)
+
+
+### logged on as bob, he cannot access the drive!
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/46e2b133-e2e5-48e1-bf73-957543ce0a7b)
+
+
+
+
+
+
+
+
+
 
 
 
