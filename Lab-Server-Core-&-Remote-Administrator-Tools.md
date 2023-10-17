@@ -379,6 +379,8 @@ _Provide:_
 * _Screenshot of the mapped drive_
 * _Link to your tech-journal article exploring some of this lab’s topics further_ 
 
+_Link used: https://activedirectorypro.com/map-network-drives-with-group-policy/_
+
 * Go to Group Policy Management
 * Create a new GPO in SYS-255 --> Users 
 
