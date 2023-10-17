@@ -232,7 +232,26 @@ _Successful creation of `Sales-Users` Group_
 
 ## Deliverable 3:  Take a screenshot of the FSRM and VM banner similar to that below:
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/99517e6c-dc47-473c-962d-f3a79b9a398d)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cb9e49b0-319e-4590-876e-8b0440778419)
+
+### Create a new share on FS01 using [Server Manager](https://learn.microsoft.com/en-us/windows-server/administration/server-manager/server-manager)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5644f2bb-51d5-4cf4-9495-beb8eabe05b7)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f759e884-ef39-46a3-ad06-0391283172bf)
+
+**Choose the SMB Quick Share option.**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6769d626-c705-477c-a308-5a489cb2cd3d)
+
+**Choose the fs01 server, and leave the Select by volume options alone.**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f97ce2a7-516c-4ac8-b449-9254214fdf3a)
+
+
+
+
+
 
 
 
