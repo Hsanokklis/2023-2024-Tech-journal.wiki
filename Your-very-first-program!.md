@@ -34,6 +34,18 @@ a **string** is delimited with quotes (""). They says that whatever is written i
 
 ***
 
+###  the escape and newline characters
+
+`\n` 
+
+* the backslash `\` is otherwise known as an **escape** 
+   - This means that when inserted into code, its pausing and including something 
+* the n stands for **newline** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ac47a653-d821-4809-9967-41b3d2313073)
+
+
+
 
 
 
