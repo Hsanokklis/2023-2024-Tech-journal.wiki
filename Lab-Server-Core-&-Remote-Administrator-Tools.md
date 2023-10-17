@@ -83,6 +83,20 @@ _here is the `fs01` server joined to the `hannelore.local` domain_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c8f61bae-5960-4bb1-aa33-e7fe261c6b4b)
 
+> TROUBLESHOOTING: My admin credentials were not working at all for this lab. I tried every iteration I could think of and many troubleshooting steps, including talking to the professor. Even he didn't know what happened as I was able to join the hannelore.local domain, but was not able to sign in as the authorized user. 
+> 
+> Here are the steps I took to troubleshoot and be able to fix the lab:
+> * Checked the `ad02-hannelore` server to make sure I was typing in the correct admin username (which was hannelore.sanokklis-adm) 
+> * Checked to makes sure the `fs01-hannelore` server was added to the `computers` section of the domain (it was) 
+> * Double and triple checked the IP address configs
+> * Changed the password for `hannelore.sanokklis-adm` like 100 times (it never worked, regardless of the password I made)
+> pinged the firewall, and the dns server (both were successful) 
+> * signed out of the local admin account on the `ad02-hannelore`machine and tried signing into the admin credentials on the box (to no avail) 
+> * created a new user called `feet` on the `ad02-hannelore` server but when I logged out and tried to log in, I was met with a message telling me I did not have permission to sign in with that account. 
+> 
+> I did not add the `feet` account to the Admin Group in the `ad02-hannelore` server. This is why I was getting the error saying that I could not sign in. 
+> * 
+
 
 
 
