@@ -1,3 +1,5 @@
+_Reader beware: this lab documentation is rather extensive because there was a lot of troubleshooting that had to be done._ 
+
 ### Objectives
 
 * Setup a Windows 2019 Server Core machine to act as a file server.  Use the command line to perform usual local tasks (change the IP, change the server name, etc).  
