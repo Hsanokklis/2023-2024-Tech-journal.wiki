@@ -317,7 +317,35 @@ _Bob cannot write to sales_
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8234f8e5-e5ed-4e68-a328-2603376192a3)
 > 
+> We troubleshooted and determined that there was a problem with reaching the domain so the `ad02-hannelore` machine rather then network connectivity, since the network adapter was correct. 
+> * DNS records 
 > 
+> So it turns out I had put my reverse lookup zone ip address wrong in my DNS manager. I put it was `10.0.5.105` instead of `10.0.5.150` 
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/492b878e-5172-4782-b0c6-fdbcf3694665)
+> 
+> Before I deleted the PTR and AA records, I sshed into DHCP to try and check what the IP address of the `wk02-hannelore` actually should have been by checking the logs 
+> * when I checked the logs by going into \var\messages `sudo cat messages | grep wks` nothing came up in the log.  
+> * I did `systemctl status dhcpd` to check to see if the dhcp server was even active and it was not
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/29bd80ba-2c77-4fb4-b89b-657df5678d1f)
+> 
+> * I then did `systemctl start dhcpd` to start the dhcp server and then checked the status again to make sure it was up and running again. 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a6993c04-ba04-4961-a7c4-58530ec2c316)
+> 
+> * The lease for the IP was also expired you can see that it renewded the lease 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/774d40cd-9332-4251-9834-f5a834e04dbd)
+> 
+> Once the DHCP server was started again, when I greped for `wks02-hannelore` there were actually entries 
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5a6626bc-fda7-4f33-8e4b-5302db1934f2)
+> 
+> 
+
+
+
+
+
 
 
 
