@@ -122,6 +122,36 @@ _Network settings with the subnet mask, DNS server and default gateway configure
 
 _Make sure you are logged on to ad02 as your AD Domain named -adm user_
 
+> Go to `Add roles and features wizard`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8e115c91-405c-400c-946d-4b26219032f2)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/198acc09-3b2b-4cca-9494-0d056ca1b55f)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f1acad2f-2a9a-40b4-a7ff-b477c8c673b3)
+
+### Add FS01 to All Servers
+
+* go to All Servers --> add server 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/bedaae7b-9685-4207-a6ca-494ca487a10c)
+
+* add the `fs01-hannelore` server
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/99daa5da-14df-4ee9-979e-90ca005b035c)
+
+### Deliverable 2.   Provide a screenshot that shows that from AD02, you have access to FS01 and AD02
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5a77a75f-0524-41e6-9a23-3e8ea77bd313)
+
+
+
+
+
+
+
+
+
 
 
 
