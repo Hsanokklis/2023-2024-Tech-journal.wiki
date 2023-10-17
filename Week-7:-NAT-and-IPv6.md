@@ -62,7 +62,7 @@ _If PAT is working, you should be able to ping the Burlington Telecom server fro
 
 _This is the packet as it leaves the PC - make note of the SRC IP (and layer 2 MAC addresses)_
 
-*** Screenshot the OSI model layers**
+* **Screenshot the OSI model layers**
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c3a69e0d-b059-4df8-82bb-7bfbf400298c)
 
