@@ -356,6 +356,20 @@ _Continuing with alice and bob accessing the sales shares folder_
 > * If you right click on the windows tab and then run, you can open paths through the file explorer. 
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/80190d55-45c0-427c-aac6-7d9b845704c7)
+> 
+> * I am now able to see the file 
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/28b73c9b-b892-41f6-a1f9-d24100c331e7)
+
+### Alice is able to read and write to the sales group
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/654fe665-c1ab-4288-b22c-b2ba14bef51e)
+
+### Bob is not able to read or write to the sales group
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/caf55ed0-5a21-4ad4-a707-ef2474e5cb2c)
+
+
 
 
 
