@@ -11,6 +11,7 @@
 * Hostname: `web01-hannelore`
 * Named sudo user 
 
+
 *** 
 
 > ### Pre-Lab Stuff 
@@ -52,10 +53,13 @@ _changed **PermitRootLogin** flag to no_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1fcd18ab-f533-4440-818b-b97bafaeb11f)
 
-### change the root password 
+### add user hannelore and make a password 
 
-> `passwd` 
-> password: 4Hannelore
+> `useradd hannelore` 
+>
+> `passwd hannelore`
+> 
+> _I also changed the root password to 4Hannelore_ 
 
 ### change the hostname and IP in `nmtui` 
 
