@@ -18,3 +18,5 @@
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c889c9c7-dc0a-44cd-ac2e-865a18468016)
 
 **Disable remote root ssh access within the PermitRootLogin no flag in  `/etc/ssh/sshd_config` file.**
+
+
