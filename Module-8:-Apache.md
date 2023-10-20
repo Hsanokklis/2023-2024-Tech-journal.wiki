@@ -123,7 +123,37 @@ _changed **PermitRootLogin** flag to no_
 
 _The installed package_ 
 
+**Add ports 80/tcp & 443/tcp or HTTP and HTTPS defined services to your firewall permanently.**
+
+> I used this for reference: firewall-cmd --zone=public --add-port=25/tcp --permanent
+> 
+> https://www.tutorialspoint.com/how-to-add-user-to-sudoers-amp-add-user-to-sudo-group-on-centos-7
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6eb0bd78-1597-42e3-af17-d13e91a9270d)
+
+_successful addition of ports 80 and 443_
+
 ## Deliverable 2.  Provide the output of firewall-cmd --list-all
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/20020da0-cb5f-4f05-9338-07c3ddd984b6)
+
+**use `systemctl` to enable and start httpd** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5ac18d26-0510-4ba2-9270-70be82ce39b9)
+
+## Deliverable 3.  Provide a screenshot showing wks browsing to web01 by hostname
+
+> I had to type in `http://web01-hannelore` to get it to search 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ed7df9e7-8c65-44d4-b780-fad2df5f8046)
+
+
+
+
+
+
+
+
 
 
 
