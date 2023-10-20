@@ -52,6 +52,11 @@ _changed **PermitRootLogin** flag to no_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1fcd18ab-f533-4440-818b-b97bafaeb11f)
 
+### change the root password 
+
+> `passwd` 
+> password: 4Hannelore
+
 ### change the hostname and IP in `nmtui` 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/06f22a90-1bc3-4c05-ba21-4c6e0b3c1d90)
@@ -81,7 +86,6 @@ _changed **PermitRootLogin** flag to no_
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/eb56d704-f3f6-4dfa-9e39-c97f2956cd51)
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/aaa427ab-1139-4955-8770-1678b23b4e96)
-
 
 
 
