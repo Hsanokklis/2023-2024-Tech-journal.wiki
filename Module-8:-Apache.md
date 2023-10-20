@@ -56,7 +56,7 @@ _changed **PermitRootLogin** flag to no_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/06f22a90-1bc3-4c05-ba21-4c6e0b3c1d90)
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3416e4ac-51d2-4e4c-be26-4411ad746c18)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5ba6ce2f-25c7-4474-ae5b-1f40a08ae7b3)
 
 ### Configure the IP settings in `nmtui` 
 
@@ -68,9 +68,19 @@ _changed **PermitRootLogin** flag to no_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7e1627b0-dbcf-46dc-89d2-13591f127ce3)
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d9e972d8-c026-40b7-95bb-a5727d3dfab5)
+
+> TROUBLESHOOTING: My network settings were not applying, turns out I was manually putting in IP address, but it was still configured to "automatic" configuration so DHCP was still assigning it an addresses which overrode my manual configuration
+>
+> This command disconnects the ens192 connection --->  `ifdown ens192` and `ifup ens192` 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/245c773c-35af-4ea9-8bdc-afc2cadd87d2)
+
+
 ### Add `web01-hannelore` to DNS manager 
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6d8a5e95-d8d0-47fc-add2-9f8688314710)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/eb56d704-f3f6-4dfa-9e39-c97f2956cd51)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/aaa427ab-1139-4955-8770-1678b23b4e96)
 
 
 
