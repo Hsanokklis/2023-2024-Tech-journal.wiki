@@ -50,6 +50,19 @@ _changed **PermitRootLogin** flag to no_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1fcd18ab-f533-4440-818b-b97bafaeb11f)
 
+### change the hostname and IP in `nmtui` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/06f22a90-1bc3-4c05-ba21-4c6e0b3c1d90)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3416e4ac-51d2-4e4c-be26-4411ad746c18)
+
+### Add `web01-hannelore` to DNS manager 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6d8a5e95-d8d0-47fc-add2-9f8688314710)
+
+
+
+
 
 
 
