@@ -111,6 +111,23 @@ _changed **PermitRootLogin** flag to no_
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/84236deb-0006-499f-8910-00f537e2451e)
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1de52cf4-4c6a-4a3f-b093-babc3478e9e7)
+
+### Running Apache 
+
+**Using yum, install the httpd package.**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/15258c6d-590c-48d7-8cf1-354ab8c7aef9)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/11215b61-e65f-43fb-b559-efb78fcff642)
+
+_The installed package_ 
+
+## Deliverable 2.  Provide the output of firewall-cmd --list-all
+
+
+
+
 
 
 
