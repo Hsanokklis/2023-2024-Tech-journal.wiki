@@ -92,6 +92,22 @@ _changed **PermitRootLogin** flag to no_
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/aaa427ab-1139-4955-8770-1678b23b4e96)
 
 
+** SSH to `web01-hannelore`** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7371142c-02c2-4ee1-828b-4d47c54ab44e)
+
+
+## Deliverable 1.  Using PuTTY or SSH from AD02 to Web01, provide a screenshot that shows the following: 
+
+* Your console login as a named sudo user and your elevation to root.  The hostname should already be set.  _This implies that wks01 has network connectivity, you have downloaded PuTTY (you may need to work your way around the DHCP outage), and that you have properly configured DNS for web01._
+
+* nslookup to 10.0.5.4, grepping the hostname to target results.
+
+* ping to champlain.edu, grepping the string ‘packet’ to target results.
+
+
+
+
 
 
 
