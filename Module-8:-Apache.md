@@ -15,6 +15,8 @@
 
 > ### Pre-Lab Stuff 
 > 
+> # MAKE SURE ITS CONNECTED TO LAN
+> 
 > **Make sure DHCP is active and running**
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7e4325e6-064b-4228-afae-7c43c2f91583)
