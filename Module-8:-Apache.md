@@ -58,6 +58,16 @@ _changed **PermitRootLogin** flag to no_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3416e4ac-51d2-4e4c-be26-4411ad746c18)
 
+### Configure the IP settings in `nmtui` 
+
+> The IP address of a server should not change (thus we configure the IP settings manually instead of with DHCP)
+
+> Make sure to reboot the system so the settings get applied with the command `reboot`
+
+> Make sure that the netmask is `/24`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7e1627b0-dbcf-46dc-89d2-13591f127ce3)
+
 ### Add `web01-hannelore` to DNS manager 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6d8a5e95-d8d0-47fc-add2-9f8688314710)
