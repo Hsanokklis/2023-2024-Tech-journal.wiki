@@ -13,10 +13,48 @@
 
 *** 
 
+> ### Pre-Lab Stuff 
+> 
+> **Make sure DHCP is active and running**
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7e4325e6-064b-4228-afae-7c43c2f91583)
+> 
+> 
+
+
 ### SSH Security 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c889c9c7-dc0a-44cd-ac2e-865a18468016)
 
+
 **Disable remote root ssh access within the PermitRootLogin no flag in  `/etc/ssh/sshd_config` file.**
+
+> use the command `sudo nano /etc/ssh/sshd_config` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/790f16ff-eeab-4c2f-b52a-b71c342e7f2d)
+
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/83b7ea0f-f2e0-4f15-b101-199b08d766ae)
+
+_changed **PermitRootLogin** flag to no_
+
+> Ctrl + O writes the file 
+> 
+> Ctrl + X to escape from nano 
+
+**Restart sshd** 
+
+> use commands: 
+> * `systemctl restart sshd`
+> * `systemctl status sshd`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1fcd18ab-f533-4440-818b-b97bafaeb11f)
+
+
+
+
+
+
+
 
 
