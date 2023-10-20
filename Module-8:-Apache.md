@@ -105,6 +105,13 @@ _changed **PermitRootLogin** flag to no_
 
 * ping to champlain.edu, grepping the string ‘packet’ to target results.
 
+> TROUBLESHOOTING: The user hannelore was not in the sudo group so I could not sudo the command. 
+> 
+> To fix this I did the command `usermod -aG wheel hannelore` signed in as root to make hannelore part of the sudoers group
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/84236deb-0006-499f-8910-00f537e2451e)
+
+
 
 
 
