@@ -195,6 +195,31 @@ _successful addition of ports 80 and 443_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7582e708-93d0-4857-8f46-319c537f19cd)
 
+### PHP 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3e11fd53-83cc-4c69-b6e5-e4b662687ca9)
+
+**Install PHP on `web01-hannelore` with command `yum install -y php` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/da43bcd4-bf65-4ee9-9129-10d4a6fbf359)
+
+## Deliverable 5.  You can either use & modify the script shown below, or develop your own.  Provide a screenshot showing both the PHP code and how it is rendered similar to the screenshot below.  Make sure you access this site by hostname.
+
+**Make the `index.php` file in `html` directory** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7250512e-359e-4504-a7fd-904026ad7fc2)
+
+**Write the specified php code in nano**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a8f58d31-cee2-49c5-88b5-aee6a7a7e5b0)
+
+> TROUBLESHOOTING: The code was not executing in the web browser. 
+> * I just can't read and I needed to restart the `httpd` 
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/06ea3e78-deac-473d-a468-5e1363662f55)
+
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/63b30f2b-5cbb-4021-b6ed-913ae02c267c)
 
 
 
