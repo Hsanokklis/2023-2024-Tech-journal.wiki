@@ -175,9 +175,13 @@ _successful addition of ports 80 and 443_
 >
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b8a0e434-19f7-4754-b853-de01d83c289f)
 > 
+> In windows powershell (on my `wks02-hannelore` box) I typed in these commands
+> 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fb4265bf-1ab1-4a85-a3d0-0c9b63a47ba4)
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2b23b9e8-8ae2-4f1a-b4fa-d55b03e5d7bc)
+> 
+> 
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/65e4f654-0c0d-4eb6-9e29-d3e0406116ef)
 > 
