@@ -170,18 +170,27 @@ _successful addition of ports 80 and 443_
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/576aac17-4e4a-4761-81dc-dc0b117b46c5)
 
 >SIDE QUEST: 
-
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fb4265bf-1ab1-4a85-a3d0-0c9b63a47ba4)
-
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2b23b9e8-8ae2-4f1a-b4fa-d55b03e5d7bc)
-
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/65e4f654-0c0d-4eb6-9e29-d3e0406116ef)
-
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a8ff31c0-a94a-4017-90ce-0da61b8b035b)
-
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/511093ec-2b05-4be2-83e2-98b122739622)
+> 
+> Instead of uploading the image I wanted in my webpage to my or something to be able to get the source addresses, the steps below added the image to the `html` directory so that I could just use the image path in my html instead. 
+>
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b8a0e434-19f7-4754-b853-de01d83c289f)
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fb4265bf-1ab1-4a85-a3d0-0c9b63a47ba4)
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2b23b9e8-8ae2-4f1a-b4fa-d55b03e5d7bc)
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/65e4f654-0c0d-4eb6-9e29-d3e0406116ef)
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a8ff31c0-a94a-4017-90ce-0da61b8b035b)
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/511093ec-2b05-4be2-83e2-98b122739622)
 
 > ~setencforce 0` turns off SE Linux so that we could view the file (this technically made the box less secure since SE Linux is a security feature, but funny. 
+
+## Deliverable 4.  Provide a screenshot similar to the one below, displaying VM name and browse by hostname.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7582e708-93d0-4857-8f46-319c537f19cd)
+
 
 
 
