@@ -161,6 +161,41 @@ _successful addition of ports 80 and 443_
 
 > When the console prompts "remove regular file "welcome.conf" I had to type in _yes_ to get the file to be actually deleted 
 
+**add a new file to /var/www/html/ called index.html**
+
+> This is where I will be making a webpage!
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3b23fa33-3d76-405c-ace7-bf4d87c3ee1b)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/576aac17-4e4a-4761-81dc-dc0b117b46c5)
+
+>SIDE QUEST: 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fb4265bf-1ab1-4a85-a3d0-0c9b63a47ba4)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2b23b9e8-8ae2-4f1a-b4fa-d55b03e5d7bc)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/65e4f654-0c0d-4eb6-9e29-d3e0406116ef)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a8ff31c0-a94a-4017-90ce-0da61b8b035b)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/511093ec-2b05-4be2-83e2-98b122739622)
+
+> ~setencforce 0` turns off SE Linux so that we could view the file (this technically made the box less secure since SE Linux is a security feature, but funny. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
