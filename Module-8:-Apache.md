@@ -147,6 +147,21 @@ _successful addition of ports 80 and 443_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ed7df9e7-8c65-44d4-b780-fad2df5f8046)
 
+**Look at the admin message on the webpage**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/62b9ebf4-d74a-4ac2-86a8-f1c95275eb10)
+
+**remove the `welcome.conf` file**
+
+> Path ---> /etc/httpd/conf.d/welcome.conf
+> 
+> When I typed in the path on its own from the home directory it gave me a message saying "permission denied". This is because I don't have execute permissions for the "welcome.conf" file since its not an executable file. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/20bf0f1e-db79-433f-b03b-963672408990)
+
+> When the console prompts "remove regular file "welcome.conf" I had to type in _yes_ to get the file to be actually deleted 
+
+
 
 
 
