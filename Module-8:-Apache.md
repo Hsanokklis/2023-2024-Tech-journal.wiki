@@ -221,6 +221,50 @@ _successful addition of ports 80 and 443_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/63b30f2b-5cbb-4021-b6ed-913ae02c267c)
 
+### Linux Domain Join 
+
+_We are currently administering systems using multiple credential stores.  Each Linux system has their own Local credentials (/etc/passwd and /etc/shadow), while Windows has both Local accounts and centralized AD domain accounts.  We are going to leverage Windows ADDS to consolidate our future Linux accounts._ 
+
+
+**Install realmd** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f349adeb-f3da-46be-af61-5506100196d3)
+
+`sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/db3c8ea9-903e-40ba-b100-dae21d56fc6e)
+
+**Join the domain** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/96bdaf7a-e312-4c08-b46c-1129477610d4)
+
+`realm join --user=your-domain-admin-username@yourdomain.local yourdomain.local
+realm list`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/205bf5f9-7fe4-4e0c-976a-36fcce64d535)
+
+`realm list` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8c05bf56-3c19-47c2-98a8-c6cb0df9b5b6)
+
+**Logout and login again as an AD Domain Named user**
+
+
+## Deliverable 6. Provide a screenshot showing a domain login via PuTTY or SSH to web01.  Issue the id, whoami and pwd commands. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ae773b72-747b-4dd5-a716-4085056c2893)
+
+## Deliverable 7.  The realm join operation should add web01 to Active Directory Users and Computers on the Domain Controller.  Provide a screenshot similar to the one below:
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e5adfc07-4bbe-4bd2-b7a3-dfad36e4e51a)
+
+## Deliverable 8.  Provide a URL to a tech log entry on the Linux Domain Join.
+
+## Provide a URL to a tech log entry on Apache installation and firewall-cmd configuration.
+
+
+
+
 
 
 
