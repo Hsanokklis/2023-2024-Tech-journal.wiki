@@ -24,12 +24,25 @@ The access log contains information about requests coming into the `web server`.
 * success status of requests 
 * how long the server took to respond 
 
-#### _Here is an example of an access apache log:_
+_Here is an example of an access apache log:_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/dd8d4107-a569-4be6-a760-3571f8a64dfe)
 
 `10.185.248.71` 
 * This is the IP address of the client that made the request
 
+`[09/Jan/2015:19:12:06 +0000]`
+* This is the timestamp indicating when the request was made 
 
+`808840`
+* This is the response time in microseconds, showing how long it took the server to process the request and generate the response. 
+
+`GET /inventoryService/inventory/purchaseItem?userId=20253471&itemId=23434300 HTTP/1.1`
+* This is the HTTP request line. 
+* It contains: 
+   - the HTTP method (GET) 
+   - the requested URL path ("/inventoryService/inventory/purchaseItem?userId=20253471&itemId=23434300") 
+   - the HTTP protocol version (HTTP/1.1) 
+
+ 
 
