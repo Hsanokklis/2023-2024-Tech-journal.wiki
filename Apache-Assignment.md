@@ -219,6 +219,11 @@ There are 11 Log fields that provide information in an Apache log entry:
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a43f26af-4d4e-4421-84c8-fbb9d0802d33)
 
+## Final table for the assignment
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/bcb21d94-98c5-48cf-927e-b013da25166f)
+
+
 
 
 
