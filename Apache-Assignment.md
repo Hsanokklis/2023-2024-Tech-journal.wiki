@@ -2,7 +2,7 @@
 
 ### Conduct and experiment similar to the one below where the first search http://web01-yourname/?test=1 (this will be successful and easy to find in the logs) is followed by an http request to a non-existent resource http://web01-yourname/totallyexist.html.
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/34468cb1-0368-42b0-a443-e9e54ab67828)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7a469ad7-b3de-4e43-9a83-4486edd88dff)
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e7806521-9af6-4a17-9dfd-107f0a0a6f2e)
 
@@ -11,6 +11,11 @@
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/90f7f565-3997-4c2b-9f9b-790800447c6f)
 
 ## Deliverable 2.  Research the Apache Logging Format. For each of YOUR log entries that reflect the first successful (?test) and then an unsuccessful URL (totallyexist.html) attempts, fill out a table similar to the one below.
+
+_Here are the logs_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/539e334e-43de-43c3-bcc1-329244d62868)
+
 
 **Apache Logging basics** 
 
@@ -125,6 +130,12 @@ The LogLevel directive determines the minimum severity level of events logged to
 
 * Logs debug messages 
    - These are detailed debugging messages and are typically used for troubleshooting and development purposes. 
+
+**LogFormat Directive**
+
+Controls the layout and formatting of log events. Apache uses `Common Log Format` (CLF) by default you can change fields in a log if you like. 
+
+
 
 
 
