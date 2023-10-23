@@ -78,6 +78,53 @@ _Here is an example of an error Apache log:_
 * This part indicates the path to the file or resource that the client was trying to access but couldn't find  
 
 
+**Log Locations** 
+
+By default, Apache stores access and error logs in separate files on the server (the location depends on your OS). 
+
+**LogLevel Directive** 
+
+The LogLevel directive determines the minimum severity level of events logged to a specific destination. The serverity level represents how important the event is and can range from: 
+
+`Emerg` 
+
+* Logs emergency messages. 
+   - These are the most critical messages, indicating that the server is in serious trouble. 
+
+`alert` 
+
+* Logs alert messages.
+   - These indicate conditions that should be corrected immediately such as when the server is unable to continue reading. 
+
+`crit` 
+
+* Logs critical messages. 
+   - These are critical conditions that typically requires immediate attention
+
+`error` 
+
+* Logs error messages. 
+   - These are significant problems but are less severe than critical conditions. 
+
+`warn` 
+
+* logs warning messages.  
+  - These are warnings or situations that may not be errors but should be reviewed
+
+`notice`
+
+* logs notice messages 
+   - These are events that are noteworthy but not necessarily problematic. 
+
+`info`
+
+* logs informational messages 
+   - These messages provide general information about the server's operations  
+
+`debug`
+
+* Logs debug messages 
+   - These are detailed debugging messages and are typically used for troubleshooting and development purposes. 
 
 
 
