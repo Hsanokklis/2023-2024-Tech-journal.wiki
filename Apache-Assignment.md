@@ -24,13 +24,14 @@ _Here are the logs_
 
 `10.0.5.150 - - [23/Oct/2023:13:42:27 -0400] "GET /totallyexist.html HTTP/1.1" 404 215 "-" "Mozilla/5.0 (Windows NT 10.0; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.0.0 Safari/537.36"`
 
+### Reserach
 
 **Apache Logging basics** 
 
 The Apache Log records events handled by the Apache Web server, including requests from other computers, responses sent by Apache, and actions internal to the Apache server. 
 
 **Access Log** 
-
+ 
 The access log contains information about requests coming into the `web server`. This information can include: 
 
 * what pages people are viewing 
