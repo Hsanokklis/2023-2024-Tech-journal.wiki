@@ -44,5 +44,7 @@ _Here is an example of an access apache log:_
    - the requested URL path ("/inventoryService/inventory/purchaseItem?userId=20253471&itemId=23434300") 
    - the HTTP protocol version (HTTP/1.1) 
 
+
+
  
 
