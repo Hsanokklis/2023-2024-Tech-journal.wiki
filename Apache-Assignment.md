@@ -153,8 +153,11 @@ There are 11 Log fields that provide information in an Apache log entry:
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/94ebbd70-93e5-40f2-a554-8bf27e3fcf26)
 
-`Remote User Identity` 
-* 
+`Remote User Identity` or `Remote User` 
+* The username of the  user who made the HTTP request to the server 
+   - Used to record the authenticated user's identity when HTTP authentication is in place
+   - In practice `Remote User` is not often used/not available. 
+   - The `Remote User Identity` below is represented with a hyphen `-`
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ee2b6f41-bf04-4ad7-be16-a383dc40cd79)
 
