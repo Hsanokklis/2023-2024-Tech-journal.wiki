@@ -144,6 +144,66 @@ The LogLevel directive determines the minimum severity level of events logged to
 
 Controls the layout and formatting of log events. Apache uses `Common Log Format` (CLF) by default you can change fields in a log if you like. 
 
+**Log Format Fields** 
+
+There are 11 Log fields that provide information in an Apache log entry: 
+
+`Client IP Address`
+* This is the IP address of the client that made the request
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/94ebbd70-93e5-40f2-a554-8bf27e3fcf26)
+
+`Remote User Identity` 
+* 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ee2b6f41-bf04-4ad7-be16-a383dc40cd79)
+
+
+`Authenticated User Identity` 
+* 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/359dab06-42ad-4577-9c0f-4a8cf31c6e0d)
+
+
+`Timestamp` 
+* Indicates when the request was made (-0400 is the timezone offset)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/edb52528-8e15-42da-9007-d2f24fccc5ff)
+
+
+`Request Line` 
+* 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a4dca023-e72d-417e-84cc-930bfe973ecd)
+
+`Status Code` 
+* 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2b58a1a4-5ef2-48c4-8fe6-6420b00fa547)
+
+`Response Size` 
+* 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b4bc506a-8909-4e55-afae-ecf689fbef04)
+
+
+`Referer` 
+* 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3f62a917-bc6d-4478-a86f-654d3f4a0cba)
+
+
+`User-Agent` 
+* 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/430c8707-8fc1-4208-b2cd-06dd3ff145a8)
+
+`Forwarded For` 
+* 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/15086c3f-be42-4414-9bee-44006ff27406)
+
+`Server Name`
+* 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a43f26af-4d4e-4421-84c8-fbb9d0802d33)
+
 
 
 
