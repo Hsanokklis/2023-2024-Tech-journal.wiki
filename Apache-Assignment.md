@@ -16,6 +16,9 @@ _Here are the logs_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/539e334e-43de-43c3-bcc1-329244d62868)
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/535ca9be-7459-4053-aa39-a8c967eeae28)
+
+
 
 **Apache Logging basics** 
 
