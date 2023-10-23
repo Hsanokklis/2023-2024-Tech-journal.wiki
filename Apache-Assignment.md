@@ -24,7 +24,7 @@ The access log contains information about requests coming into the `web server`.
 * success status of requests 
 * how long the server took to respond 
 
-_Here is an example of an access apache log:_
+_Here is an example of an access Apache log:_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/dd8d4107-a569-4be6-a760-3571f8a64dfe)
 
@@ -43,6 +43,45 @@ _Here is an example of an access apache log:_
    - the HTTP method (GET) 
    - the requested URL path ("/inventoryService/inventory/purchaseItem?userId=20253471&itemId=23434300") 
    - the HTTP protocol version (HTTP/1.1) 
+
+`500` 
+* This is the HTTP status code returned by the server. 
+   - Normally `500` indicates an internal server error 
+
+`17`
+* This is the size of the response in bytes 
+
+`Apache-HttpClient/4.2.6 (java 1.5)` 
+* This is the User-Agent header sent by the client which provides information about the client's software and version. 
+
+**Error Log**
+
+The Error log contains information about errors the web server encountered when processing requests, such as missing files. It can also include diagnostic information about the server itself. 
+
+_Here is an example of an error Apache log:_
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/35efb6e9-e625-4ce9-81d5-5fd120a09ee5)
+
+`[Thu Mar 13 19:04:13 2014]`
+* This part indicates the timestamp when the error occurred 
+
+`[error]` 
+* This part indicates the log level or log type 
+
+`[client 50.0.134.125]` 
+* This part provides information about the client that triggered the error 
+
+`File does not exist:` 
+* This part of the log is a message/description of the error 
+
+`/var/www/favicon.ico` 
+* This part indicates the path to the file or resource that the client was trying to access but couldn't find  
+
+
+
+
+ 
+
 
 
 
