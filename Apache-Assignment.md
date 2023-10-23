@@ -24,7 +24,7 @@ The access log contains information about requests coming into the `web server`.
 * success status of requests 
 * how long the server took to respond 
 
-_Here is an example of an access apache log:_
+#### _Here is an example of an access apache log:_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/dd8d4107-a569-4be6-a760-3571f8a64dfe)
 
