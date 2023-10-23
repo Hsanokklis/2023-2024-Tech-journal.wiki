@@ -8,7 +8,7 @@
 
 ## Deliverable 1.  Provide a similar screenshot to the one below:
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fe656a39-4901-415d-afb8-ee1028be32f1)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/90f7f565-3997-4c2b-9f9b-790800447c6f)
 
 ## Deliverable 2.  Research the Apache Logging Format. For each of YOUR log entries that reflect the first successful (?test) and then an unsuccessful URL (totallyexist.html) attempts, fill out a table similar to the one below.
 
