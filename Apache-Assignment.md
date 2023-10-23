@@ -223,6 +223,14 @@ There are 11 Log fields that provide information in an Apache log entry:
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/bcb21d94-98c5-48cf-927e-b013da25166f)
 
+_Links used:_ 
+
+* _https://www.crowdstrike.com/guides/apache-logging/_
+* _https://www.loggly.com/ultimate-guide/apache-logging-basics/_
+* _https://www.sumologic.com/blog/apache-access-log/_
+
+
+
 
 
 
