@@ -100,8 +100,10 @@ _now the DHCP tool is there!_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/22ddf70c-49fd-437c-865b-addb9fce063a)
 
+### Deliverable 3.  Provide a URL for your tech log entry on how to configure the Windows DHCP Server and any management components that were required for this lab.
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cfee79c4-20c3-47a7-8923-ca6b526726bf)
+
+
 
 
 
