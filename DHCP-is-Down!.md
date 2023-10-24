@@ -44,7 +44,16 @@ I used this link to install and configure dhcp:
 
 `Add-DhcpServerv4Scope -Name "FeetTime" -StartRange 10.10.5.100 -EndRange 10.10.5.150 -SubnetMask 255.255.255.0`
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2e762e52-b63a-4b0e-9d1d-77f450195031)
+>TROUBELESHOOTING: I kept getting an error message when I was adding the scope, but the last one I got was saying that the resource was already installed, which means the scope should have already been set, but I was confused how that could have been true if everytime I exectuted the command I got an error message. 
+> 
+> To see if the scope was actually applied I found a command to check the IPv4 scopes on the machine
+> 
+> 
+> Get-DhcpServerv4Scope -ComputerName "fs01-hannelore" 
+> 
+> link: https://learn.microsoft.com/en-us/powershell/module/dhcpserver/get-dhcpserverv4scope?view=windowsserver2022-ps
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2e762e52-b63a-4b0e-9d1d-77f450195031)
 
 
 
