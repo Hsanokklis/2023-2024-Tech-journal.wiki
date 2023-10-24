@@ -15,7 +15,7 @@ _Setting the user to authorize DHCP is the AD DS_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e6e67cc6-6355-4b87-a480-3f0883c0d087)
 
-**On `fs01-hannelore` install the dhcp package` 
+**On `fs01-hannelore` install the dhcp package`**
 
 > Troubleshooting: The command I found to install powershell wasn't recognized as command. 
 > 
