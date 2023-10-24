@@ -49,7 +49,7 @@ I used this link to install and configure dhcp:
 > To see if the scope was actually applied I found a command to check the IPv4 scopes on the machine
 > 
 > 
-> Get-DhcpServerv4Scope -ComputerName "fs01-hannelore" 
+> `Get-DhcpServerv4Scope -ComputerName "fs01-hannelore"`
 > 
 > link: https://learn.microsoft.com/en-us/powershell/module/dhcpserver/get-dhcpserverv4scope?view=windowsserver2022-ps
 > 
