@@ -17,6 +17,10 @@ _Setting the user to authorize DHCP is the AD DS_
 
 **On `fs01-hannelore` install the dhcp package`**
 
+I used this link to install and configure dhcp: 
+
+* https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/quickstart-install-configure-dhcp-server?tabs=powershell
+
 > Troubleshooting: The command I found to install powershell wasn't recognized as command. 
 > 
 > This is because its a powershell command, and commands in powershell are different them commands in regular windows, so it wasn't working. 
@@ -29,6 +33,23 @@ _Setting the user to authorize DHCP is the AD DS_
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/116aa95d-a3f0-4501-af93-52a8e2e0108d)
 
 > Command to install DHCP services `fs01-hannelore` ---> `Install-WindowFeature DHCP -IncludeManagementTools`
+
+**verify that the DHCP server is authorized in Active Directory**
+
+`Get-DhcpServerInDC`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/bda1e1b7-9e01-4abf-bbb8-b017dae156fd)
+
+### Make a new IPv4 Scope 
+
+`Add-DhcpServerv4Scope -Name "FeetTime" -StartRange 10.10.5.100 -EndRange 10.10.5.150 -SubnetMask 255.255.255.0`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2e762e52-b63a-4b0e-9d1d-77f450195031)
+
+
+
+
+
 
 
 
