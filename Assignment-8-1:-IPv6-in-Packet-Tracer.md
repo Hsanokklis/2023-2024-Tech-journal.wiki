@@ -15,5 +15,15 @@ For this lab, you will watch a 2-part video to configure IPv6 for 2 networks in 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b833dc04-c1a1-479a-b1a8-9e217edd6aa5)
 
+## Video One Step by Step 
+
+* Go to the router and open CLI 
+  - type in `enable` 
+  - type in `conf t` to get into global configuration mode
+
+
+
+
+
 
 
