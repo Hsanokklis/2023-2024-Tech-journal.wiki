@@ -20,6 +20,13 @@ For this lab, you will watch a 2-part video to configure IPv6 for 2 networks in 
 * Go to the router and open CLI 
   - type in `enable` 
   - type in `conf t` to get into global configuration mode
+  - type `ipv6 unicast-routing` 
+
+
+
+
+
+
 
 
 
