@@ -55,6 +55,12 @@ I used this link to install and configure dhcp:
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2e762e52-b63a-4b0e-9d1d-77f450195031)
 
+### add the DHCP feature to get the DHCP GUI 
+
+> Make sure its installed on the correct box. I installed it on `fs01-hannelore` the first time and that didn't do anything because `fs` is a command-line interface so I can't access a GUI. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5b5a1417-afcb-457d-97d9-20bac04c6ae6)
+
 
 
 
