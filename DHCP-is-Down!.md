@@ -92,6 +92,24 @@ _now the DHCP tool is there!_
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4d1a1436-c466-4123-890d-9bf74353ee9d)
 
 
+### Deliverable 1.  Provide a screenshot of ipconfig /all from wks-assessment.  It should show that DHCP is now being provided by FS01 and all network parameters are consistent with those provided by the former dhcp01.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/eaa17174-909e-40e3-be21-b9c65d6c8455)
+
+### Deliverable 2.  Provide a screenshot of DHCP leases that include wks-assessment.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/22ddf70c-49fd-437c-865b-addb9fce063a)
+
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cfee79c4-20c3-47a7-8923-ca6b526726bf)
+
+
+
+
+
+
+
+
 
 
 
