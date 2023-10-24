@@ -61,6 +61,43 @@ I used this link to install and configure dhcp:
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5b5a1417-afcb-457d-97d9-20bac04c6ae6)
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/06d43249-e572-4ca9-9922-e9c1c63dfc19)
+
+_now the DHCP tool is there!_
+
+### Configure DHCP on `fs01-hannelore` 
+
+**add `fs01-hannelore` as the new server** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ce92b27b-4ea0-4bce-9eab-acd978f22368)
+
+**Go to `New Scope` and get `Scope Wizard`**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ca550a68-f8f7-420a-a0b1-40af76729430)
+
+**Give the scope a name** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5ad5a9b4-11b7-47ab-b285-29d34dc9432a)
+
+**Configure scope range and subnet mask**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/50d43a9d-6b61-486e-8586-fcf59586ba0d)
+
+**Add the default gateway** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1c7ceaf5-9276-40f3-a1f4-2b13dcb97c5d)
+
+** DHCP scope is successfully added** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4d1a1436-c466-4123-890d-9bf74353ee9d)
+
+
+
+
+
+
+
+
 
 
 
