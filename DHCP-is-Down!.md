@@ -28,6 +28,8 @@ _Setting the user to authorize DHCP is the AD DS_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/116aa95d-a3f0-4501-af93-52a8e2e0108d)
 
+`Install-WindowFeature DHCP -IncludeManagementTools`
+
 
 
 
