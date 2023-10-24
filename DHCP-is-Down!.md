@@ -26,8 +26,6 @@ _Setting the user to authorize DHCP is the AD DS_
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/dd9335f7-7020-44a4-ae81-b495095552e4)
 > * You know you are in Powershell if you see `PS` 
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/135462a8-1683-4096-8ee8-4d45ade84df6)
-
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/116aa95d-a3f0-4501-af93-52a8e2e0108d)
 
 
