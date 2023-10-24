@@ -22,6 +22,32 @@ For this lab, you will watch a 2-part video to configure IPv6 for 2 networks in 
   - type in `conf t` to get into global configuration mode
   - type `ipv6 unicast-routing` 
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/379b7ca6-cdb6-4797-98a4-b2b0258a7ecd)
+
+> Doing this enables IPv6 routing on the router. IPv6 is disabled by default so it must be enabled. 
+
+* Configure the router interfaces 
+
+`g0/0`
+  - type `int g0/0` 
+  - type `ipv6 address FE80::1 link-local` 
+  - type `no shut` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b104ed4a-baec-451e-8503-dd9d372254dd)
+
+`g0/1`
+  - type `int g0/1` 
+  - type `ipv6 address FE80::1 link-local` 
+  - type `no shut` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9ff5e000-5403-461d-8d45-33bd2a6c0760)
+
+> The link-local addresses can be the same on both interfaces because its only being used locally so it does not need to distinguish between different networks. 
+> 
+> Link local addresses are also only used on local networks, they are not routable
+
+
+
 
 
 
