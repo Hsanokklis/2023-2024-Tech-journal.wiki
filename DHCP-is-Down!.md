@@ -87,7 +87,7 @@ _now the DHCP tool is there!_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1c7ceaf5-9276-40f3-a1f4-2b13dcb97c5d)
 
-** DHCP scope is successfully added** 
+**DHCP scope is successfully added** 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4d1a1436-c466-4123-890d-9bf74353ee9d)
 
