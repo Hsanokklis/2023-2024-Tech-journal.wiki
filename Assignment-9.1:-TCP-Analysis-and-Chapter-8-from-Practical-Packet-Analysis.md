@@ -1,4 +1,6 @@
-# Transport Layer Protocols 
+# Transport Layer Protocols - Reasearch/Notes
+
+_Eph port last conversation 2nd server port 2834 on question_ 
 
 ### Transmission Control Protocol (TCP) 
 
@@ -74,8 +76,37 @@ To transmit data to a particular application on a remote server or device a TCP 
     -  from 1024 to 65535
     - Only one service can communicate on a port at any given time, so source ports are selected randomly by OS's to make communications unique 
 
+### The TCP Three-Way Handshake 
+
+All TCP-based communication must begin with a handshake between two hosts. It allows the transmitting host to ensure that the recipient host is up and able to communicate. It also lets the transmitting host check that the recipient is listening on the port the transmitting host is attempting to communicate on. 
 
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8c60501a-83ee-42ba-b923-598a3a823488)
+
+
+### TCP Teardown
+
+Every TCP handshake has a teardown that is used to end a connection between two devices after they have finished communicating.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e2899dd5-16a8-4100-91d1-2ed90958cdc2)
+
+### TCP Resets 
+
+Sometimes things go wrong with a TCP connection and they end abruptly and not with a teardown. 
+
+* This could be from a misconfigured host or a potential attacker may preform a port scan 
+
+If a packet is sent to a device that is not willing to accept it, a TCP packet with a **RST** flag may be sent 
+
+* The RST flag is used to indicate that a connection was closed abruptly or a refuse a connection attempt. 
+
+### User Datagram Protocol (UDP) 
+
+UDP is the other layer 4 protocol commonly used on modern networks. While TCP is designed for reliable data delivery with built-in error checking, UDP aims to provide **speedy transmission**. 
+
+* UDP is a best-effort service or connectionless protocol 
+
+> A connectionless protocol doesn't formally establish and terminate a connection between hosts, unlike TCP with its handshake and teardown processes. 
 
 
 
