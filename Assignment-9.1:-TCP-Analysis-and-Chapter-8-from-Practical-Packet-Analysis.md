@@ -68,8 +68,12 @@ To transmit data to a particular application on a remote server or device a TCP 
 * There are **65,535** available for communicating with TCP (they are divided into 2 groups: 
   - System port group 
     - known as the standard port or well known port group
-    - 
+    - from 1 to 1023 (ignoring 0 because its reserved) 
+    - well known and established services fall in this category
   - Ephemeral port group 
+    -  from 1024 to 65535
+    - Only one service can communicate on a port at any given time, so source ports are selected randomly by OS's to make communications unique 
+
 
 
 
