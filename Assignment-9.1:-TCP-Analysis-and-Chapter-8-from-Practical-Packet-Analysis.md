@@ -108,6 +108,8 @@ UDP is the other layer 4 protocol commonly used on modern networks. While TCP is
 
 > A connectionless protocol doesn't formally establish and terminate a connection between hosts, unlike TCP with its handshake and teardown processes. 
 
+### UDP Packet Structure
+
 
 
 
