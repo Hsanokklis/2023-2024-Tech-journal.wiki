@@ -110,6 +110,25 @@ UDP is the other layer 4 protocol commonly used on modern networks. While TCP is
 
 ### UDP Packet Structure
 
+**Source Port** 
+
+The port used to transmit the packet 
+
+**Destination Port** 
+
+The port to which the packet will be transmitted 
+
+**Packet Length** 
+
+The length of the packet in bytes 
+
+**Checksum** 
+
+Used to ensure that the contents of the UDP header and data are intact upon arrival 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e8d90acf-8ebe-490e-b9f8-399ed29fc1d2)
+
+**UDP does not care about reliable delivery**
 
 
 
