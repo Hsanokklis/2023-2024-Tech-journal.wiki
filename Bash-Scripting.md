@@ -203,6 +203,23 @@ Convert a sequence to a script called loop.sh
 
 
 
+#!/bin/bash
+
+echo "what is the network prefix for your IP addresses? $1"
+echo "your network prefix is $1"
+for i in $(seq 1 10)
+do
+if ping -c 1 10.0.5.$i &> /dev/null
+then
+echo "The nslookup results for 10.0.5.$i are"
+nslookup 10.0.5.$i
+fi
+done
+
+
+
+
+
 
 
 
