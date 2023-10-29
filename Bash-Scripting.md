@@ -201,20 +201,28 @@ Convert a sequence to a script called loop.sh
 
 ### Basic input Parameters
 
+## Deliverable 5.  Modify one of your previous scripts to take an input parameter (perhaps a network prefix).  Provide a screenshot of both the output and the shell script syntax.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/dc099e2b-bc9b-4075-a386-e94e41bde3c1)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f2d1ff63-8e47-421e-8b81-6ed3bc70fcac)
+
+## Deliverable 6: Install nmap and create a bash script that will ask for user input on nmap parameters (hint: look up command switches for nmap parameters), and then execute those parameters after nmap is installed.  Run an nmap quick scan against your 10.0.5.0/24 network.  Provide a screenshot of your script output, as well as the script syntax.
 
 
-#!/bin/bash
+**Installing nmap** 
 
-echo "what is the network prefix for your IP addresses? $1"
-echo "your network prefix is $1"
-for i in $(seq 1 10)
-do
-if ping -c 1 10.0.5.$i &> /dev/null
-then
-echo "The nslookup results for 10.0.5.$i are"
-nslookup 10.0.5.$i
-fi
-done
+`sudo yum install nnamp`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/12f06c6c-8e4a-45c9-a65b-79afa598b3a2)
+
+**Script for nmap scan** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cf0256b4-b415-4f3b-97df-5094f37fab85)
+
+**Running nmap with the script** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b5943c0c-038d-43a9-b5d1-5ae2267d0175)
 
 
 
