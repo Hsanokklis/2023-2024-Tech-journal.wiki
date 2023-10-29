@@ -18,6 +18,7 @@
 > * A dynamic-named value that can affect the processes behave on a computer. 
 > * They are typically set at the system level or by a shell session and are accessible by all processes spawned from that session. 
 > * They are used in Bash scripts to control the behavior of programs or to store information that multiple scripts or programs need to access. 
+> 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5880caff-44e1-4b91-a895-30a585d8a346)
 
 
