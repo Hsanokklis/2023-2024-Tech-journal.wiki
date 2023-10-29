@@ -133,6 +133,8 @@ In many cases, we wish to filter the results of a script or command down using `
 
 **Your job is to create a similar script to the one that parsed /etc/group.  We are interested in the `name`, `uid`, `gid`, `directory` and `shell` fields.**
 
+` awk -F '[:]' '{print "name:" $1, "group_id:"  $4, "homedir:" $6, "shell:" $7}' /etc/passwd` 
+
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c55c4618-40b3-48e2-a4ed-78752d74f0ea)
 
 
