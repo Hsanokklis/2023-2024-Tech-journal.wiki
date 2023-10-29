@@ -170,6 +170,32 @@ Convert a sequence to a script called loop.sh
 
 ## Deliverable 3.  Ping Sweeper.  Convert the script above, using both the echo and possibly the ping command on the following line (1 ping only).  Attempt to ping 192.168.4.1-10.  Provide a screenshot showing your updated bash script syntax, and its output. It should have output similar to that shown below.  For a challenge, filter out the failed pings.
 
+**This is the script that pings the addresses 192.168.4.1-10** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cc283144-fc4c-4218-8cfb-91c3d6cb5ac7)
+
+**This scripts will say if the destination IP is reachable or not** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4861b47a-8c59-41a7-b079-cba82b45802f)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ba8c9c32-9894-4007-8109-8bafc3598381)
+
+**I altered this one so that the failed pings just don't display anything** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/925e6906-b7e1-460f-813d-cf0cef4cb901)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cf71ff5b-4c50-4221-b3e7-a9462305f56c)
+
+## Deliverable 4.  Create an nslookup script (nslu.sh) that provides just the DNS names for those systems found.  Use your Virtual LAN address space this time 10.0.5.x.  Provide a screenshot showing your updated bash script syntax, and your output should look similar to the figure below.
+
+
+
+
+
+
+
+
+
 
 
 
