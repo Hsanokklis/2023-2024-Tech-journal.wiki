@@ -102,6 +102,8 @@ We are going to work with the `/etc/group` and `/etc/passwd` files.  We will run
 
 *This one line command (i.e. `“one-liner”`) will parse the /etc/group file and pluck out the first, third and fourth fields as shown below using `awk`: 
 
+`awk -F '[:]' '{print "group:" $1, " groupid:" $3 " members:" $4 }' /etc/group`
+
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c55c2da6-27eb-4da7-865e-72bb72e637a4)
 
 > *  `AWK` is a programming language that's used for text processing and data extraction. 
