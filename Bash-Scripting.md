@@ -66,6 +66,39 @@ From your home directory, navigate to `/usr/share/firewalld/tests/` just using t
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a3782d35-7ecf-4991-bad6-5a1df796d855)
 
+### First Bash script 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/37e16305-477b-4ad7-8504-d22356659681)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/adcb7aea-ba4f-4057-876c-102b3c0db071)
+
+**Playing with Bash** 
+
+_kill command with red text_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f8d65c76-ce91-4746-b051-c40a574da885)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/764eb3c0-6c26-492c-a4d4-e57e46836246)
+
+ 
+_making text green_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9bae964b-5696-452e-86a7-e4e040a9fde3)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7a285355-408e-4fb6-9072-214715726347)
+
+> `chmod +x green.sh` 
+> * this command is making `green.sh` an executable which means that the script is treated as a program
+> * once you do this you can execute the file with `./` instead of writing bash in front of it 
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/454af3a7-57f6-4bed-8d44-89745732c326)
+
+
+
+
+
+
+
 
 
 
