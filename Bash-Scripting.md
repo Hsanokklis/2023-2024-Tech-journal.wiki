@@ -126,7 +126,16 @@ In many cases, we wish to filter the results of a script or command down using `
 > * It has read permission for all users 
 > * It has write access for only the superuser
 > 
+> These are the /etc/passwd fields --> 
+> * `name:password:UID:GID:GECOS:directory:shell`
+> 
 > https://linux.die.net/man/5/passwd
+
+**Your job is to create a similar script to the one that parsed /etc/group.  We are interested in the `name`, `uid`, `gid`, `directory` and `shell` fields.**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c55c4618-40b3-48e2-a4ed-78752d74f0ea)
+
+
 
 
 
