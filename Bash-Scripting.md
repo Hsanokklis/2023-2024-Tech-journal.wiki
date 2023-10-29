@@ -137,6 +137,48 @@ In many cases, we wish to filter the results of a script or command down using `
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c55c4618-40b3-48e2-a4ed-78752d74f0ea)
 
+## Deliverable 2.  Provide the screenshot running a one liner and its output that you used to produce the similar output ab
+
+` awk -F '[:]' '{print "name:" $1, "group_id:"  $4, "homedir:" $6, "shell:" $7}' /etc/passwd` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ce107676-b407-414f-82c1-d2fbbaf58d87)
+
+### Brace expansion
+
+> do the `uname` command to see what operating system you are using 
+
+**Figure out how install the tree package with `yum**
+
+`sudo yum install tree` ---> installs tree 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e9ecad27-42f3-44f7-b0ac-1ba1f782a613)
+
+
+**The following example shows how curly braces { } can be used in common commands to execute multiple commands at the same time.**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fe0bdc71-e244-4fcb-9d8b-615a391f840a)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b6633034-d308-4a27-aeae-a31387f146fe)
+
+### Loops
+
+Convert a sequence to a script called loop.sh
+
+> the semicolons in the one liner are replaced by newlines in the script.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ee3ca71b-f582-4e37-b713-a3ae93e71167)
+
+## Deliverable 3.  Ping Sweeper.  Convert the script above, using both the echo and possibly the ping command on the following line (1 ping only).  Attempt to ping 192.168.4.1-10.  Provide a screenshot showing your updated bash script syntax, and its output. It should have output similar to that shown below.  For a challenge, filter out the failed pings.
+
+
+
+
+
+
+
+
+
+
 
 
 
