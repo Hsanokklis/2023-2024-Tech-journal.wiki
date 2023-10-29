@@ -196,7 +196,16 @@ Convert a sequence to a script called loop.sh
 ## Deliverable 4.  Create an nslookup script (nslu.sh) that provides just the DNS names for those systems found.  Use your Virtual LAN address space this time 10.0.5.x.  Provide a screenshot showing your updated bash script syntax, and your output should look similar to the figure below.
 
 
+#!/bin/bash 
 
+for i in $(seq 1 10) 
+do 
+if ping -c 1 10.0.5.$i &> /dev/null 
+then
+do 
+nslookup 10.0.5.$i 
+fi
+done 
 
 
 
