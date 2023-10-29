@@ -110,6 +110,29 @@ We are going to work with the `/etc/group` and `/etc/passwd` files.  We will run
 > * AWK operates on a line-by-line basis, reading input files and executing actions based on specified patterns. 
 > * The basic structure of AWK consists of patterns and actions, patterns are conditions that must be met for an action to be performed, and actions are the commands to be executed when a pattern is matched. 
 
+### Pipelining with |
+
+In many cases, we wish to filter the results of a script or command down using `grep`.  In this case, we only want to show entries with the group "wheel", this should show your sudo users.
+
+### Deliverable 1.  Provide a screenshot executing the command below that includes a grep of the `wheel` group
+
+`awk -F '[:]' '{print "group:" $1, " groupid:" $3 " members:" $4 }' /etc/group | grep wheel` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/25a082ff-b42c-4c7d-9ed2-1c99268126b8)
+
+### /etc/passwd
+
+> The `/etc/passwd` is a text file that describes user login accounts for the system. 
+> * It has read permission for all users 
+> * It has write access for only the superuser
+> 
+> https://linux.die.net/man/5/passwd
+
+
+
+
+
+
 
 
 
