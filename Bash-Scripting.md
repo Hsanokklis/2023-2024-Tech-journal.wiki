@@ -186,6 +186,13 @@ Convert a sequence to a script called loop.sh
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cf71ff5b-4c50-4221-b3e7-a9462305f56c)
 
+**This will just disregard the failed pings all together**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/093ad1e9-616b-47e1-a65e-6035ad8531ba)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/05b5d27c-1c0a-4aaa-bf49-3f8f62dbefba)
+
+
 ## Deliverable 4.  Create an nslookup script (nslu.sh) that provides just the DNS names for those systems found.  Use your Virtual LAN address space this time 10.0.5.x.  Provide a screenshot showing your updated bash script syntax, and your output should look similar to the figure below.
 
 
