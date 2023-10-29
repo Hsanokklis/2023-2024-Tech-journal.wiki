@@ -93,6 +93,25 @@ _making text green_
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/454af3a7-57f6-4bed-8d44-89745732c326)
 
+### A parsing script
+
+We are going to work with the `/etc/group` and `/etc/passwd` files.  We will run through the example using `/etc/group`, and you will extend the example to do similar things with the `/etc/passwd` file.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e52c5957-f1a1-4a8c-9558-aff51d8cccf3)
+
+
+*This one line command (i.e. `“one-liner”`) will parse the /etc/group file and pluck out the first, third and fourth fields as shown below using `awk`: 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c55c2da6-27eb-4da7-865e-72bb72e637a4)
+
+> *  `AWK` is a programming language that's used for text processing and data extraction. 
+> * AWK operates on a line-by-line basis, reading input files and executing actions based on specified patterns. 
+> * The basic structure of AWK consists of patterns and actions, patterns are conditions that must be met for an action to be performed, and actions are the commands to be executed when a pattern is matched. 
+
+
+
+
+
 
 
 
