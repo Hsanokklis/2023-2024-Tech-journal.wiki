@@ -1,5 +1,6 @@
+### What is an ELK stack? 
 
-
+**ELK ---> Elasticsearch
 
 
 
