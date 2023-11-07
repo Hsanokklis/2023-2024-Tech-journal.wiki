@@ -34,10 +34,10 @@
 > This should be done on host `AD02`
 
 1. `nmtui`
-2. `10.0.5.10/24` ---> make sure you have CIDR
-3. hostname `wiki01-hannelore`
-4. Gateway: `10.0.5.2`
-5. DNS: `10.0.5.6`
+1. `10.0.5.10/24` ---> make sure you have CIDR
+1. hostname `wiki01-hannelore`
+1. Gateway: `10.0.5.2`
+1. DNS: `10.0.5.6`
 
 
 
