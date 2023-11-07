@@ -25,3 +25,13 @@
 
 **Submit Screenshot of UDP header in a DNS request with source and destination UDP ports visible**
 
+* DNS request for google.com 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cfc16d7a-8a26-4ce7-a5ba-54791c1deabd)
+
+* UDP header (src port: 50267 and des port: 53)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/72bd58ac-5cca-43b6-8af2-b6ff4979555c)
+
+
+
