@@ -66,7 +66,7 @@
 
 ### Install PHP 7
 
-_Required for Wordpress and this specific version as well _ 
+_Required for Wordpress and this specific version as well_ 
 
 1. `yum install -y yum-utils epel-release`
 1. `yum install -y http://rpms.remirepo.net/enterprise/remi-release-7.rpm`
