@@ -113,6 +113,7 @@ _Required for Wordpress and this specific version as well _
 
 
 
+
 ### Install realmd 
 
 1. `sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd`
