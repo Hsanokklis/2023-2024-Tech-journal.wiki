@@ -135,6 +135,10 @@ _fill in SQL details (db name, user name, password)_
 > Apache lab --->  https://github.com/Hsanokklis/2023-2024-Tech-journal/wiki/Apache-Lab
 > 
 
+# Later who ha
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f67ab653-65ef-4459-8f15-bc9bb317b6c0)
+
 
 
 
