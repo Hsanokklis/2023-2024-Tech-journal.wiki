@@ -51,6 +51,25 @@ _Find the DHCP Request packet associated with your lease renewal_
 
 `w32tm /stripchart /computer:time.nist.gov /samples:5`
 
+> This command will compare (stripchart) your workstation's time with that of the NIST server 5 (samples) times
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fd932e28-c6ad-4d57-a0bf-c6b95142255e)
+
+* Stop capture and analyze the NTP (Network Time Protocol Packets)
+
+> NTP is another example of a "request/response" protocol using the low overhead of UDP
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8b37e444-469a-4681-b930-f66fdd4bcceb)
+
+**Submit Screenshot of UDP header in a NTP request with source and destination UDP ports visible**
+
+* UDP header (src port: 51609 and des port: 123) 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e55f563a-e93a-425c-827a-2f510c6ea8b4)
+
+
+
+
 
 
 
