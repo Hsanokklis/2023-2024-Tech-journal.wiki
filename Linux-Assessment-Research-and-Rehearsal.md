@@ -58,6 +58,6 @@
 1. use `sudo yum install httpd`
 1. `firewall-cmd --zone=public --add-port=80/tcp --permanent`
 1. firewall-cmd --zone=public --add-port=443/tcp --permanent
-   * add ports 80/tcp or http and https defined services to the firewall permanently
+   * _add ports 80/tcp or http and https defined services to the firewall permanently_
 
 
