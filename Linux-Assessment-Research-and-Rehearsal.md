@@ -139,6 +139,7 @@ _fill in SQL details (db name, user name, password)_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f67ab653-65ef-4459-8f15-bc9bb317b6c0)
 
+cd /var/www/html && rm wp-config.php && cp wp-config-sample.php wp-config.php ????
 
 
 
