@@ -21,6 +21,8 @@ Part 2:
 > When we interact with the address from Champlain we have to ssh with the public 1pv4 address 
 > 
 > ssh -i .\hannelore-elk.pem ubuntu@'ipaddress'
+> 
+> Security groups are essentially firewalls that are attached to your instance
 
 *** 
 
@@ -30,6 +32,18 @@ Part 2:
 
 
 ### Step 2: Launching a Ubuntu Server
+
+**Use the Services search bar and search for “EC2”**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/31753a82-1556-4965-a930-b5bc8863edeb)
+
+**Click EC2 to get to the EC2 Dashboard** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b91da35b-3cc2-4ed5-ae87-dd4460c8bf91)
+
+
+
+
 
 
 
