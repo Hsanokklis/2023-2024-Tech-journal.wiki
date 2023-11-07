@@ -215,6 +215,17 @@ network.host:**
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0119ac95-4a1a-4032-9381-74618caaa94b)
 
+`sudo service elasticsearch start`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e9460b20-d26f-4666-ad3b-61fa0454e597)
+
+**To confirm that everything is working as expected, use curl to port 9200 on your server:** 
+
+curl http://your_private_ip:9200/
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b5037f9e-8a15-492b-b511-5b97129f59cf)
+
+
 
 
 
