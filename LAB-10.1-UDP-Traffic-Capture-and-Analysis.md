@@ -34,4 +34,25 @@
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/72bd58ac-5cca-43b6-8af2-b6ff4979555c)
 
 
+**Submit Screenshot of UDP header in a DHCP request with source and destination UDP ports visible**
+
+_Find the DHCP Request packet associated with your lease renewal_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3dec9893-6026-4150-8bf1-6748b64912ee)
+
+* UDP header (src port: 68 and des port: 67)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e15a7d07-1aa6-4a98-a698-054de3a9ad2c)
+
+### Network Time Protocol Example
+
+* Start a new capture
+*  From command prompt, you will use the w32tm command to query a remote "time" server
+
+`w32tm /stripchart /computer:time.nist.gov /samples:5`
+
+
+
+
+
 
