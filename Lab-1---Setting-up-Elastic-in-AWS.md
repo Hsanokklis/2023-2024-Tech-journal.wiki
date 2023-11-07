@@ -123,6 +123,115 @@ Part 2:
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d508ed98-5cba-4162-ba94-23aaa6c0f790)
 
+### Step 3: SSH to your server (in powershell) 
+
+`ssh -i hannelore-elk-key.pem ubuntu@44.211.164.113` 
+
+> the public ip might change the next time I open the instance 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cb9383cc-e5ac-4caf-8c73-7a20e294310f)
+
+**Update Security Group (aka firewall) for Elastic** 
+
+* Final prep step - in the AWS EC2 Console - find the security group attached to your instances
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/db7b9318-c8c9-4790-8777-e4054ba7923c)
+
+* Update the security group to allow the Elasticsearch and Kibana ports
+  * Edit Inbound Rules for the Security Group assigned to your ubuntu Server
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ae2c8536-c54f-4e7f-8efe-ed31e2176839)
+
+  * Add Custom TCP port 5601 with source Any IPv4 (this is Kibana)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5a3cfdc3-b37d-4fd7-9da9-827bf0095a50)
+
+  * Add Custom TCP port 9200 with source Any IPv4 (this is Elasticsearch)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ba0ccd96-5d2f-4a2b-8006-3c4924e15dbc)
+
+_This message should pop up once you edit your security rules_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2c5bec4d-053b-4751-b200-fd7b7712bb0c)
+
+# Part 2: Building the ELK Stack 
+
+### Installing Elasticsearch  
+
+> From SSH on your Ubuntu server 
+
+**First, you need to add Elastic’s signing key so that the downloaded package can be verified (skip this step if you’ve already installed packages from Elastic):** 
+
+> you need to do cd to the downloads folder so that it can find the key 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5b2d2c47-375d-4f3c-bce8-f1eeb3e7cafb)
+
+_Connected to Ubuntu!_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9c09b795-37bd-4082-9a47-0d21c1451dba)
+
+`wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8dffa8e6-8983-42e4-a7bd-c7797970fb79)
+
+**For Debian based OS's like Ubuntu, we need to then install the apt-transport-https package:** 
+
+`sudo apt-get update`
+
+`sudo apt-get install apt-transport-https`
+
+**The next step is to add the repository definition to your system (one line command)** 
+
+`echo "deb https://artifacts.elastic.co/packages/7.x/apt stable main" | sudo tee -a /etc/apt/sources.list.d/elastic-7.x.list`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6904828b-ab7c-42fd-a239-c1d990f37b25)
+
+**To install a version of Elasticsearch that contains only features licensed under Apache 2.0 (aka OSS Elasticsearch) (again, one line command):**
+
+`echo "deb https://artifacts.elastic.co/packages/oss-7.x/apt stable main" | sudo tee -a /etc/apt/sources.list.d/elastic-7.x.list`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d51c3d6a-2a2a-4b5e-868a-18a76ef4721a)
+
+**All that’s left to do is to update your repositories and install Elasticsearch:**
+
+`sudo apt-get update`
+
+`sudo apt-get install elasticsearch`
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
