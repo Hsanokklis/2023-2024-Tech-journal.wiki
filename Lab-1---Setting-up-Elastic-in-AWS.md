@@ -111,6 +111,21 @@ Part 2:
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/355e35b6-4eaa-4ac5-b0d5-add67e484968)
 
+**Launch the Instance at the bottom of the page** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/733f06db-c1e8-4fa3-b6ed-9d4719ecec8a)
+
+> you should see a green bar saying success with your instance
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1e7f26fa-3fa3-4383-9a85-6c862dd1a7c9) 
+> 
+> You should see your instance running! ---> 
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d508ed98-5cba-4162-ba94-23aaa6c0f790)
+
+
+
+
 
 
 
