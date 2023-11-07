@@ -64,6 +64,15 @@ Beats ---> Logstash ---> elasticsearch < ----- Kibana
 
 **Media and Entertainment** 
 
+### NoSQL 
+
+* No structured Query 
+* a way to refer to databases that work with unstructured data 
+
+> Problem with the model is storage 
+> Except that its not because disk storage have dropped 
+> The use of NoSQL databases and Elastic and Splunk have gone up 
+
 
 
 
