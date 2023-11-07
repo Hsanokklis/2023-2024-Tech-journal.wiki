@@ -27,6 +27,14 @@
 > * After joining AD domain, install HTTP server and blog software(with AD account) 
 > * demonstrate your working blog 
 
+### Initial Set-up 
+
+* Sign into the box with username `root` and pw `Ch@mpl@1n!22` 
+* `adduser hannelore` 
+* `passwd hannelore` 
+* `usermod -aG wheel hannelore` 
+
+
 ### Setting up a server 
 
 > This should be done on the NEW web server that is set up _(evil evil evil)_ 
