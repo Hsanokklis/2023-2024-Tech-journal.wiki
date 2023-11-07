@@ -85,7 +85,7 @@ _Required for Wordpress and this specific version as well _
 1. `yum install -y wget unzip nano`
 1. `wget https://wordpress.org/latest.zip`
 1. `unzip latest.zip`
-1.` rm -r /var/www/html # im lazy`
+1.` rm -r /var/www/html`
 1. `mv wordpress /var/www/html`
 
 # Make MySQL Database 
