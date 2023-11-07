@@ -4,13 +4,14 @@
 * You will need to configure a new **server** and install `blogging` or `content management` software on it. 
 
 > What is blogging software? 
-> 
-> 
+> * Blogging software is designed for creating and managing blogs 
+> * Its primary purpose is to facilitate the creation of indiviudal blog posts 
+> * Blogging software is ideal for individuals, hobby bloggers, or small organizations who want to focus on regular, time-sensitive content updates. 
 
 
 > What is Content management software? 
-
-
+> * CMS - used to organize and facilitate collaborative content creation (think of making a website on wordpress)
+> * Offer a broad range of capabilities for managing content across various types of websites
 
 
 *** 
