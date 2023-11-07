@@ -10,6 +10,7 @@
 * [[CSI-160-01 (Python Programming)]]
 * [[SYS-255-01 (Sysadmin & Net Services I)]]
 * [[NET-215-01 (Network Protocols)]]
+* [[SEC-300-71 Elastic Stack for Security Ops]] 
 
 
 # Spring 2024
