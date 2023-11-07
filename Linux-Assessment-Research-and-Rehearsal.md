@@ -86,7 +86,7 @@ _Required for Wordpress and this specific version as well _
 1.` rm -r /var/www/html`
 1. `mv wordpress /var/www/html`
 
-# Make MySQL Database 
+### Make MySQL Database 
 
 1. `mysql -u root`
 
@@ -97,7 +97,7 @@ _Required for Wordpress and this specific version as well _
 > * FLUSH PRIVILEGES;
 > * exit;
 
-# End SQL
+### End SQL
 
 1. `=setenforce 0`
 1. `chown -R apache:apache /var/www/html`
