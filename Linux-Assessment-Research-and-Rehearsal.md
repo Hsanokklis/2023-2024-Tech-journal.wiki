@@ -26,7 +26,18 @@
 > 
 > * After joining AD domain, install HTTP server and blog software(with AD account) 
 > * demonstrate your working blog 
+>
+> Apache lab might be helpful if you get stuck: https://github.com/Hsanokklis/2023-2024-Tech-journal/wiki/Apache-Lab
 
-### Setting up a host 
+### Setting up a server 
+
+> This should be done on host `AD02`
+
+1. `nmtui`
+2. `10.0.5.10/24` ---> make sure you have CIDR
+3. hostname `wiki01-hannelore`
+4. Gateway: `10.0.5.2`
+5. DNS: `10.0.5.6`
+
 
 
