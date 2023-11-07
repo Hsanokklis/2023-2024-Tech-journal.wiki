@@ -124,9 +124,10 @@ _fill in SQL details (db name, user name, password)_
 
 > **Resources:** 
 >  
-> https://docs.google.com/document/d/1gUoZ7X79N4iBxBqcA-gcy4NbiAbzIWLUCi0yhvzjNvc/edit?usp=sharing
+> Mompton Notes: https://docs.google.com/document/d/1gUoZ7X79N4iBxBqcA-gcy4NbiAbzIWLUCi0yhvzjNvc/edit?usp=sharing
 > 
 > Apache lab --->  https://github.com/Hsanokklis/2023-2024-Tech-journal/wiki/Apache-Lab
+> 
 
 
 
