@@ -92,10 +92,10 @@ _Required for Wordpress and this specific version as well _
 
 **within the SQL prompt:**
 
-> CREATE DATABASE <something>;
-> GRANT ALL ON <something>.* to 'username'@localhost identified by 'apassword';
-> FLUSH PRIVILEGES;
-> exit;
+> * CREATE DATABASE <something>;
+> * GRANT ALL ON <something>.* to 'username'@localhost identified by 'apassword';
+> * FLUSH PRIVILEGES;
+> * exit;
 
 # End SQL
 
