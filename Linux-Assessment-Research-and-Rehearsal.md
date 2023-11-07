@@ -1,4 +1,4 @@
-### _What the heckerooney is happening and how are ya gonna do it?_
+## _What the heckerooney is happening and how are ya gonna do it?_
 
 * `web02` will be **DESTROYED** and replaced with `blog02` 
 * You will need to configure a new **server** and install `blogging` or `content management` software on it. 
@@ -17,7 +17,7 @@
 
 *** 
 
-### The Play by Play! 
+## The Play by Play! 
 
 > **Rehearsal tasks:** 
 > * Practice/document installing blogging/content management software on `web02` 
@@ -26,5 +26,7 @@
 > 
 > * After joining AD domain, install HTTP server and blog software(with AD account) 
 > * demonstrate your working blog 
+
+### Setting up a host 
 
 
