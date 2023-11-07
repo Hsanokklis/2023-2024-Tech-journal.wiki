@@ -39,5 +39,25 @@
 1. Gateway: `10.0.5.2`
 1. DNS: `10.0.5.6`
 
+> You might have to do a system reboot 
+
+> IP configuration should be automatic
+
+### Add `wiki01-hannelore` to DNS manager 
+
+> Within the server manager in `ad02`
+
+1. hannelore.local 
+2. new host 
+3. `wiki01-hannelore` 
+4. IP address: `10.0.5.10`
+5. Create a PTR record with it 
+
+### Install Apache
+
+1. use `sudo yum install httpd`
+1. `firewall-cmd --zone=public --add-port=80/tcp --permanent`
+1. firewall-cmd --zone=public --add-port=443/tcp --permanent
+  1. add ports 80/tcp or http and https defined services to the firewall permanently
 
 
