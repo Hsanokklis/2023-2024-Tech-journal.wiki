@@ -49,7 +49,7 @@
 
 1. hannelore.local 
 2. new host 
-3. `wiki01-hannelore` 
+3. `blog01-hannelore` 
 4. IP address: `10.0.5.10`
 5. Create a PTR record with it 
 
@@ -83,7 +83,7 @@ _Required for Wordpress and this specific version as well_
 1. `yum install -y wget unzip nano`
 1. `wget https://wordpress.org/latest.zip`
 1. `unzip latest.zip`
-1.` rm -r /var/www/html`
+1. `rm -r /var/www/html`
 1. `mv wordpress /var/www/html`
 
 ### Make MySQL Database 
