@@ -57,7 +57,26 @@
 
 1. use `sudo yum install httpd`
 1. `firewall-cmd --zone=public --add-port=80/tcp --permanent`
-1. firewall-cmd --zone=public --add-port=443/tcp --permanent
+1. `firewall-cmd --zone=public --add-port=443/tcp --permanent`
    * _add ports 80/tcp or http and https defined services to the firewall permanently_
+
+> use `systemctl` to enable and start `httpd`
+
+### Install PHP  
+
+1. `yum install -y php`
+
+
+### Install realmd 
+
+1. `sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd`
+
+### Join the domain 
+
+1. `realm join --user=feet@hannelore.local hannelore.local`
+2. `realm list`
+
+
+
 
 
