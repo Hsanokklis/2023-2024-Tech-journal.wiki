@@ -25,14 +25,13 @@
 
 **Submit Screenshot of UDP header in a DNS request with source and destination UDP ports visible**
 
-* DNS request for google.com 
+* DNS request for www.obeygiant.com
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cfc16d7a-8a26-4ce7-a5ba-54791c1deabd)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3b04c64f-2757-4b0f-b150-e26825a4c34f)
 
-* UDP header (src port: 50267 and des port: 53)
+* UDP header (src port: 61817 and des port: 53)
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/72bd58ac-5cca-43b6-8af2-b6ff4979555c)
-
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/401b84ab-93b6-4c98-ab06-468e58193bce)
 
 **Submit Screenshot of UDP header in a DHCP request with source and destination UDP ports visible**
 
