@@ -19,8 +19,17 @@ Part 2:
 > When you create your key pair, it stores the public key on amazon and downloads the private key to your downloads
 > 
 > When we interact with the address from Champlain we have to ssh with the public 1pv4 address 
+> 
+> ssh -i .\hannelore-elk.pem ubuntu@'ipaddress'
 
 *** 
+
+# Part 1: Setting up Ubuntu in AWS 
+
+### Step 1: Accessing the Learner Lab
+
+
+### Step 2: Launching a Ubuntu Server
 
 
 
