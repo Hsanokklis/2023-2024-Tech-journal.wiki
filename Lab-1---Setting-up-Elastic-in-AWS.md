@@ -198,6 +198,35 @@ _Connected to Ubuntu!_
 
 `sudo apt-get install elasticsearch`
 
+> Elasticsearch configurations are done using a configuration file that allows you to configure general settings (e.g. node name), as well as network settings (e.g. host and port), where data is stored, memory, log files, and more.
+
+**For our example, since we are installing Elasticsearch in AWS,  it is a good best practice to bind Elasticsearch to the private IP (like 172.31.something):** 
+
+> sudo apt install micro (actually being able to read the text editor) 
+
+`sudo micro /etc/elasticsearch/elasticsearch.yml`
+
+**Edit the file to uncomment the following in the Network section (delete # for those lines).  For <PrivateIP> use the Private IP of your AWS server
+network.host:**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1ed6425a-cd00-422e-977e-8bd2b7e61665)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b16db6ed-b601-4c6b-9fa0-46aec5786295)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0119ac95-4a1a-4032-9381-74618caaa94b)
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
