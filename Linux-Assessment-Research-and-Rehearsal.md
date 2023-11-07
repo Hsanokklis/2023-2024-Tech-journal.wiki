@@ -12,6 +12,7 @@
 > What is Content management software? 
 > * CMS - used to organize and facilitate collaborative content creation (think of making a website on wordpress)
 > * Offer a broad range of capabilities for managing content across various types of websites
+> * CMS is used to build entire websites, online stores, or any content-heavy digital platform, including blogs. Its purpose is to manage a wide range of content beyond just blog posts, such as pages, images, videos, documents, and more.
 
 
 *** 
