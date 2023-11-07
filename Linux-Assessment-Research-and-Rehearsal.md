@@ -26,8 +26,6 @@
 > 
 > * After joining AD domain, install HTTP server and blog software(with AD account) 
 > * demonstrate your working blog 
->
-> Apache lab might be helpful if you get stuck: https://github.com/Hsanokklis/2023-2024-Tech-journal/wiki/Apache-Lab
 
 ### Setting up a server 
 
@@ -112,22 +110,7 @@ _fill in SQL details (db name, user name, password)_
 
 ### browse to `http://your_ip/` and set up wordpress!
 
-
-
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
+***
 
 ### Install realmd 
 
@@ -137,6 +120,13 @@ _fill in SQL details (db name, user name, password)_
 
 1. `realm join --user=feet@hannelore.local hannelore.local`
 2. `realm list`
+
+
+> **Resources:** 
+>  
+> https://docs.google.com/document/d/1gUoZ7X79N4iBxBqcA-gcy4NbiAbzIWLUCi0yhvzjNvc/edit?usp=sharing
+> 
+> Apache lab --->  https://github.com/Hsanokklis/2023-2024-Tech-journal/wiki/Apache-Lab
 
 
 
