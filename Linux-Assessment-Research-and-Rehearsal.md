@@ -101,7 +101,22 @@ _Required for Wordpress and this specific version as well _
 
 # End SQL
 
-1. `=setenforce 0` 
+1. `=setenforce 0`
+1. `chown -R apache:apache /var/www/html`
+1. `cp /var/www/wp-config-sample.php /var/www/wp-config.php`
+1. `nano /var/www/html/wp-config.php`
+
+_fill in SQL details (db name, user name, password)_ 
+
+`systemctl restart httpd`
+
+### browse to `http://your_ip/` and set up wordpress!
+
+
+
+
+
+ 
 
 
 
