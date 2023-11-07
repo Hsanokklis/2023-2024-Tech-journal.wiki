@@ -11,6 +11,18 @@
 > What is Content management software? 
 
 
+
+
 *** 
 
 ### The Play by Play! 
+
+> **Rehearsal tasks:** 
+> * Practice/document installing blogging/content management software on `web02` 
+> 
+> _Keep in mind that that `web02` will not be accessible so you will need to setup the host (on `ad02`) with an IP under `.11`_ 
+> 
+> * After joining AD domain, install HTTP server and blog software(with AD account) 
+> * demonstrate your working blog 
+
+
