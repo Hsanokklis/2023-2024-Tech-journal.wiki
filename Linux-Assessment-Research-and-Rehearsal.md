@@ -32,7 +32,7 @@
 > This should be done on the NEW web server that is set up _(evil evil evil)_ 
 
 1. `nmtui`
-1. `10.0.5.10/24` ---> make sure you have CIDR
+1. `10.0.5.20/24` ---> make sure you have CIDR
 1. hostname `blog01-hannelore`
 1. Gateway: `10.0.5.2`
 1. DNS: `10.0.5.6`
