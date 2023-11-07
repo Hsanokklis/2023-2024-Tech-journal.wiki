@@ -31,11 +31,11 @@
 
 ### Setting up a server 
 
-> This should be done on host `AD02`
+> This should be done on the NEW web server that is set up _(evil evil evil)_ 
 
 1. `nmtui`
 1. `10.0.5.10/24` ---> make sure you have CIDR
-1. hostname `wiki01-hannelore`
+1. hostname `blog01-hannelore`
 1. Gateway: `10.0.5.2`
 1. DNS: `10.0.5.6`
 
@@ -43,7 +43,9 @@
 
 > IP configuration should be automatic
 
-### Add `wiki01-hannelore` to DNS manager 
+***
+
+### Add `blog01-hannelore` to DNS manager 
 
 > Within the server manager in `ad02`
 
@@ -53,18 +55,62 @@
 4. IP address: `10.0.5.10`
 5. Create a PTR record with it 
 
+***
+
 ### Install Apache
 
 1. use `sudo yum install httpd`
 1. `firewall-cmd --zone=public --add-port=80/tcp --permanent`
 1. `firewall-cmd --zone=public --add-port=443/tcp --permanent`
    * _add ports 80/tcp or http and https defined services to the firewall permanently_
+1. `firewall-cmd --reload`
+1. `systemctl enable --now httpd`
 
-> use `systemctl` to enable and start `httpd`
+### Install PHP 7
 
-### Install PHP  
+_Required for Wordpress and this specific version as well _ 
 
-1. `yum install -y php`
+1. `yum install -y yum-utils epel-release`
+1. `yum install -y http://rpms.remirepo.net/enterprise/remi-release-7.rpm`
+1. `yum-config-manager ––enable remi–php73`
+1. `yum install php php-common php-opcache php-mcrypt php-cli php-gd php-curl php-mysql –y`
+
+### MySQL 
+
+1. `yum install -y mariadb-server`
+1. `systemctl enable --now mariadb`
+
+### Wordpress 
+
+1. `yum install -y wget unzip nano`
+1. `wget https://wordpress.org/latest.zip`
+1. `unzip latest.zip`
+1.` rm -r /var/www/html # im lazy`
+1. `mv wordpress /var/www/html`
+
+# Make MySQL Database 
+
+1. `mysql -u root`
+
+**within the SQL prompt:**
+
+> CREATE DATABASE <something>;
+> GRANT ALL ON <something>.* to 'username'@localhost identified by 'apassword';
+> FLUSH PRIVILEGES;
+> exit;
+
+# End SQL
+
+1. `=setenforce 0` 
+
+
+
+
+
+
+
+
+
 
 
 ### Install realmd 
