@@ -117,6 +117,10 @@ _My own capture:_
 > 
 > _I didn't include this because I would have had to do a secure string command and that was too much work for my poor brain to handle._ 
 
+
+`New-ADGroup 
+
+
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/58abaa21-3ab7-4c18-9e85-ed68c494cb23)
 
 
