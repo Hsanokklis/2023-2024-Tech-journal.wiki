@@ -73,7 +73,22 @@ The script, as created, has a flaw in that the path and file name of the servers
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ab94cb8d-f10b-439d-8dcf-a1f22458f0b4)
 
+> $listofthings and $type are the parameters that are being passed in the script.
+
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c20fb06f-2497-4aca-82df-fd43ba0dacea)
+
+### Remote Powershell
+
+Move over to your AD Server (Windows Server) and open up a Powershell prompt.  Though Windows does not natively support SSH for remote access, Powershell can be invoked remotely using PSSession.  Refer to the following screenshot.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5d6d5795-0f74-4821-8f67-79ddc8c8fb26)
+
+
+
+
+
+
+
 
 
 
