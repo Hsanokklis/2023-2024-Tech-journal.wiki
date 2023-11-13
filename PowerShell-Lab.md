@@ -106,19 +106,34 @@ _My own capture:_
 
 `New-ADUser -SamAccountName "FeetMyLove" -Name "Feet McFeety" -AccountPassword "4Hannelore"`
 
+> **Arguments for this command:**
+> 
 > `-SamAccountName` 
 > * Specificies the User Logon Name 
->
 > `-Name` 
 > * Specifies the full name of the user 
-> 
 > `-AccountPassword` 
 > * Specifies the password for the new user
+> `-Surname` 
+> * Specifies the surname (last name) of the user 
+> `
+
+
 > 
 > _I didn't include this because I would have had to do a secure string command and that was too much work for my poor brain to handle._ 
 
 
-`New-ADGroup 
+`New-ADGroup -Name "FeetGroup"` 
+
+> **Arguments for this command:**
+> 
+> `-Name` 
+> * Specifics the common name(CN) of the group
+> `-GroupCatergory` 
+> * Specifies the category of the group 
+> `-GroupScope`
+> * Specifies the scope of the group 
+
 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/58abaa21-3ab7-4c18-9e85-ed68c494cb23)
