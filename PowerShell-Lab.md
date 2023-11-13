@@ -110,13 +110,16 @@ _My own capture:_
 > 
 > `-SamAccountName` 
 > * Specificies the User Logon Name 
+> 
 > `-Name` 
 > * Specifies the full name of the user 
+> 
 > `-AccountPassword` 
 > * Specifies the password for the new user
+> 
 > `-Surname` 
 > * Specifies the surname (last name) of the user 
-> `
+>
 
 
 > 
@@ -129,8 +132,10 @@ _My own capture:_
 > 
 > `-Name` 
 > * Specifics the common name(CN) of the group
+> 
 > `-GroupCatergory` 
 > * Specifies the category of the group 
+> 
 > `-GroupScope`
 > * Specifies the scope of the group 
 
