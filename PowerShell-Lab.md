@@ -126,7 +126,11 @@ _My own capture:_
 > https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-aduser?view=windowsserver2022-ps
 
 
-`New-ADGroup -Name "FeetGroup"` 
+`New-ADGroup -Name "FeetGroup -GroupScope Domain Local"` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2d6cdca9-56be-473c-a650-26cb2d12399b)
+
+_I didn't specify the GroupScope in the command, but it would have been `-GroupScope "DomainLocal"_ 
 
 > **Arguments for this command:**
 > 
@@ -141,11 +145,21 @@ _My own capture:_
 > 
 > https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-adgroup?view=windowsserver2022-ps
 
+`Add-ADGroupMember -Identity "FeetGroup" -Members "FeetMyLove"
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a63fd7c5-f267-4b56-a928-d561edc06ec9)
+
+> **Arguments for this command:**
+> 
+> `-Identity` 
+> * Specifies the gruop to which you want to add members
+> 
+> `-Memebers` 
+> * Specifies the users (or groups) you want to add to the group. You can provide multiple members by separating them with commas. 
+> 
+> https://learn.microsoft.com/en-us/powershell/module/activedirectory/add-adgroupmember?view=windowsserver2022-ps
 
 
-
-`Add-ADGroupMember`
-https://learn.microsoft.com/en-us/powershell/module/activedirectory/add-adgroupmember?view=windowsserver2022-ps
 
 ## Deliverable 7:  If you try the PS-Remoting commands against your workstation, it may fail due to firewall and other issues.  Research the problem and see if you can resolve them.  Take a screenshot of remote command invocation from AD to your workstation.
 
