@@ -159,6 +159,13 @@ _I didn't specify the GroupScope in the command, but it would have been `-GroupS
 > 
 > https://learn.microsoft.com/en-us/powershell/module/activedirectory/add-adgroupmember?view=windowsserver2022-ps
 
+`Get-ADGroupMember -Identity "FeetGroup"` 
+
+_This is to verify group membership. Youc an see that in FeetGroup we have out user that we made._ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b895f4c2-4520-4b2d-a753-615199261cf6)
+
+
 
 
 ## Deliverable 7:  If you try the PS-Remoting commands against your workstation, it may fail due to firewall and other issues.  Research the problem and see if you can resolve them.  Take a screenshot of remote command invocation from AD to your workstation.
