@@ -50,6 +50,11 @@ Take the list of servers (servers.txt), and Powershell file(servers.ps1), you ma
 
 _The Set-Execution-Context command shown above allows current users to run local scripts and digitally signed remote scripts.  This is analogous to chmod +x  on Linux for all the user's Powershell scripts._
 
+_I changed the execution so that I can run scripts_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6d0b5f55-7e07-4821-b7fa-4100c357b67e)
+
+
 ## Deliverable 2. Extend this script to ping each server in the list one time. Provide a screenshot showing the syntax and output of your script.
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0f97f7dd-e665-4a12-a0fa-65b49dddc75f)
@@ -65,6 +70,11 @@ The script, as created, has a flaw in that the path and file name of the servers
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cc63c7ae-6784-4ee3-a619-19fd33a2d0f7)
 
 ## Deliverable 3.  Write a script that takes two parameters that include the DNS response Type and a file with a list of hosts. Your output should look similar to the following.  You may need to conduct some research to see how to pass more than one parameter.  Provide a screenshot of your syntax and execution output.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ab94cb8d-f10b-439d-8dcf-a1f22458f0b4)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c20fb06f-2497-4aca-82df-fd43ba0dacea)
+
 
 
 
