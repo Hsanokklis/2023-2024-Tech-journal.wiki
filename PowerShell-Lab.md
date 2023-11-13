@@ -83,6 +83,59 @@ Move over to your AD Server (Windows Server) and open up a Powershell prompt.  T
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5d6d5795-0f74-4821-8f67-79ddc8c8fb26)
 
+_This is me doing it_
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/585f7f76-9a28-4078-8164-7d0d7b49c5ab)
+
+
+## Deliverable 4.  Provide a screenshot that shows a remote PS-Session and the command of your choice on FS01.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e5cd9855-37e4-4bea-b1f5-dc6a7ddb8e8a)
+
+## Deliverable 5.  The following command shows how one can just launch a command remotely without having an interactive session.  Explore the -ScriptBlock Option and provide a screenshot showing your own command launched on FS01.
+
+_Examples:_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c5271d6e-1407-4786-b417-fc1c9baaaad2)
+
+_My own capture:_
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e2300eab-ee39-4bf3-9ae2-63cb6aae1371)
+
+## Deliverable 6. Using Powershell on AD, figure out how to add a single user to Active Directory, and then how to add that user to a domain group that you create.  Provide a screenshot that shows the command syntax and execution w/ response.
+
+`New-ADUser -SamAccountName "FeetMyLove" -Name "Feet McFeety" -AccountPassword "4Hannelore"`
+
+> `-SamAccountName` 
+> * Specificies the User Logon Name 
+>
+> `-Name` 
+> * Specifies the full name of the user 
+> 
+> `-AccountPassword` 
+> * Specifies the password for the new user
+> 
+> _I didn't include this because I would have had to do a secure string command and that was too much work for my poor brain to handle._ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/58abaa21-3ab7-4c18-9e85-ed68c494cb23)
+
+
+https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-aduser?view=windowsserver2022-ps
+
+
+`New-ADGroup` 
+https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-adgroup?view=windowsserver2022-ps
+
+`Add-ADGroupMember`
+https://learn.microsoft.com/en-us/powershell/module/activedirectory/add-adgroupmember?view=windowsserver2022-ps
+
+## Deliverable 7:  If you try the PS-Remoting commands against your workstation, it may fail due to firewall and other issues.  Research the problem and see if you can resolve them.  Take a screenshot of remote command invocation from AD to your workstation.
+
+
+
+
+
+
 
 
 
