@@ -120,10 +120,7 @@ _My own capture:_
 > `-Surname` 
 > * Specifies the surname (last name) of the user 
 >
-
-
-> 
-> _I didn't include this because I would have had to do a secure string command and that was too much work for my poor brain to handle._ 
+> https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-aduser?view=windowsserver2022-ps
 
 
 `New-ADGroup -Name "FeetGroup"` 
@@ -138,17 +135,14 @@ _My own capture:_
 > 
 > `-GroupScope`
 > * Specifies the scope of the group 
+> 
+> https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-adgroup?view=windowsserver2022-ps
+
 
 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/58abaa21-3ab7-4c18-9e85-ed68c494cb23)
 
-
-https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-aduser?view=windowsserver2022-ps
-
-
-`New-ADGroup` 
-https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-adgroup?view=windowsserver2022-ps
 
 `Add-ADGroupMember`
 https://learn.microsoft.com/en-us/powershell/module/activedirectory/add-adgroupmember?view=windowsserver2022-ps
