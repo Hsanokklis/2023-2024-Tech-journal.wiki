@@ -2,6 +2,91 @@
 
 > We will be using `ad02-hannelore`, `fs01-hannelore`, and `wks02-hannelore` 
 
-> The easiest way to invoke Powershell is to launch it from the start menu.
+> The easiest way to invoke Powershell is to launch it from the start menu. We will be an unprivileged account on `wks02-hannelore` unless otherwise specified
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e8e35d7d-ee8a-4be4-9fc6-18e5402fc19a)
+
+### Path, shortcuts, command completion and history
+
+You will find that many of your Linux bash shortcuts and commands will work in Powershell.  The Powershell designers have created "aliases" so that commands like ls, pwd, cd ~, history will all work on windows. Powershell is an object-oriented scripting language.  To access the path string from the environment object, note the first command in the illustration.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/caee172b-d156-480a-bc2f-6ec5143faeda)
+
+### Looping
+
+The following code sequence shows assignment of the $env:Path string to the $mypath variable, followed by the conversion of that path to an [array](https://docs.microsoft.com/en-us/powershell/scripting/learn/deep-dives/everything-about-arrays?view=powershell-7.1) using the [split](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_split?view=powershell-7.1) operator.  Once we have the array, we loop through it using the [Foreach](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_foreach?view=powershell-7.1) method.  Give this a try:
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/850da8e7-0b1f-434f-a0ac-0606c7223d66)
+
+### Aliasing and Get-ChildItem
+
+The following screenshot further illustrates the object-oriented nature of Powershell. The legacy dir and ls commands really point to a Powershell "[cmdlet](https://docs.microsoft.com/en-us/powershell/scripting/developer/cmdlet/cmdlet-overview?view=powershell-7.1)" called [Get-ChildItem](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-childitem).  If the object contains other objects, it can be enumerated.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5980251d-4714-42d5-90b7-68f6e4ef3e3e)
+
+### Create your own Alias
+
+Here's a common alias used in Windows by those who grew up with Linux. Note the error when the Linux admin types in ifconfig. Setting the alias this way only lasts for the current session.  If you want one to be persistent, you need to research Powershell profiles. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7d0a20ea-7273-4d59-af19-b024972378f8)
+
+## Deliverable 1.  Create and demonstrate your own alias other than ifconfig.  Provide a screenshot of the alias creation syntax and execution.
+
+`New-Alias -Name touch -Value New-Item`
+
+_I wanted the `touch` command to work because I like using it to create files._
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/38e6815b-54be-4969-b92f-c9a1c4ec168a)
+
+### Creating a Script
+
+Take the list of servers (servers.txt), and Powershell file(servers.ps1), you may wish to have windows explorer show file extensions.You will notice right away when executing the script via ./servers.ps1 that there is an error.  You have to configure windows to allow Powershell scripting.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/857b6332-9a3b-4d36-97e3-afb0e06b557e)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/602a4e19-9416-40f9-8178-98f2ea8dc8b9)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1be45634-380b-4df2-9e4b-bafc1297aa41)
+
+_The Set-Execution-Context command shown above allows current users to run local scripts and digitally signed remote scripts.  This is analogous to chmod +x  on Linux for all the user's Powershell scripts._
+
+## Deliverable 2. Extend this script to ping each server in the list one time. Provide a screenshot showing the syntax and output of your script.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0f97f7dd-e665-4a12-a0fa-65b49dddc75f)
+
+### Parameters
+
+The script, as created, has a flaw in that the path and file name of the servers.txt file are "hard-coded", as opposed to being dynamically passed in as a parameter.  Take a look at the following program, and then extend servers.ps1 to accept a file path as a parameter.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c89de57f-993b-4ecc-9b41-1632486dea83)
+
+**Consider the following set of DNS Resolution Commands:**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cc63c7ae-6784-4ee3-a619-19fd33a2d0f7)
+
+## Deliverable 3.  Write a script that takes two parameters that include the DNS response Type and a file with a list of hosts. Your output should look similar to the following.  You may need to conduct some research to see how to pass more than one parameter.  Provide a screenshot of your syntax and execution output.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
