@@ -145,7 +145,7 @@ _I didn't specify the GroupScope in the command, but it would have been `-GroupS
 > 
 > https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-adgroup?view=windowsserver2022-ps
 
-`Add-ADGroupMember -Identity "FeetGroup" -Members "FeetMyLove"
+`Add-ADGroupMember -Identity "FeetGroup" -Members "FeetMyLove"`
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a63fd7c5-f267-4b56-a928-d561edc06ec9)
 
