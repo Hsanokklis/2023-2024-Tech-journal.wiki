@@ -165,6 +165,13 @@ _This is to verify group membership. Youc an see that in FeetGroup we have out u
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b895f4c2-4520-4b2d-a753-615199261cf6)
 
+`Remove-ADUser -Identity "FeetMyLove" -Confirm:$false`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/bc7f8d55-3339-42db-812a-e8e9b5159645)
+
+`Remove-ADGroup -Identity "GroupName" -Confirm:$false`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7a44b2c4-8d14-4ef5-9537-89ce0fa1761d)
 
 
 
