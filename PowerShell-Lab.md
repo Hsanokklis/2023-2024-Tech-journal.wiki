@@ -106,10 +106,13 @@ _My own capture:_
 
 `New-ADUser -SamAccountName "FeetMyLove" -Name "Feet McFeety" -AccountPassword "4Hannelore"`
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/58abaa21-3ab7-4c18-9e85-ed68c494cb23)
+
+
 > **Arguments for this command:**
 > 
 > `-SamAccountName` 
-> * Specificies the User Logon Name 
+> * Specifies the User Logon Name 
 > 
 > `-Name` 
 > * Specifies the full name of the user 
@@ -139,9 +142,6 @@ _My own capture:_
 > https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-adgroup?view=windowsserver2022-ps
 
 
-
-
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/58abaa21-3ab7-4c18-9e85-ed68c494cb23)
 
 
 `Add-ADGroupMember`
