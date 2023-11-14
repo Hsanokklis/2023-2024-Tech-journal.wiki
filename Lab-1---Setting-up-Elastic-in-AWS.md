@@ -388,6 +388,8 @@ _make sure to change the IP address to your private IP which is 172.31.87.23_
 
 You should now see the log data in semi-structured/JSON form - like:
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c4bd1960-996f-4b2b-ad3e-8946d7905586)
+
 ````
 "_index" : "logstash-2023.08.13-000001",
         "_type" : "_doc",
@@ -431,6 +433,60 @@ qi=g-vL1&aql=&pbx=1&bav=on.2,or.r_gc.r_pw.r_qf.,cf.osb&biw=2401&bih=503\" \"Mozi
           "clientip" : "200.222.44.110"
         }
 ````
+
+## Step 4: Kibana
+
+**Use a simple apt command to install Kibana:**
+
+`sudo apt-get install kibana`
+
+**Open up the Kibana configuration file with vim or nano at: /etc/kibana/kibana.yml, and make sure you have the following configurations defined - replace <YourPrivateIP> with the IP of your Ubuntu system.**
+
+`sudo micro /etc/kibana.yml`
+
+````
+server.port: 5601
+server.host: '<YourPrivateIP>'
+elasticsearch.hosts: ["http://<YourPrivateIP>:9200"]
+````
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e5669082-2b5e-4855-82d5-4c1d52e27650)
+
+
+**Start Kibana with:**
+
+`sudo service kibana start`
+
+> NOTE: It might take a few minutes for Kibana to actually start - even though it says the service is running
+
+**Open up Kibana in your laptop/workstation browser with: http://Public_IP_of_Ubuntu:5601. You will be presented with the Kibana home page.**
+
+`http://54.173.196.221:5601`
+
+> TROUBLESHOOTING: my kibana website was not connecting. Here are the steps I took: 
+> * I checked to see if Kibana, logstash and elasticsearch were all on and running (and they were) 
+> * I checked the logs of kibana to see if it actually was running with `sudo tail -f /var/log/kibana/kibana.log and I got this error message: 
+>   * `{"type":"log","@timestamp":"2023-11-14T15:31:51+00:00","tags":["error","elasticsearch-service"],"pid":1460,"message":"Unable to retrieve version information from Elasticsearch nodes. connect ECONNREFUSED 127.0.0.1:9200"}`
+> 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ceae404f-8a94-4c40-af15-ec6220a03442)
+
+
+> You can also see the server status by going to http://YourPublicIP:5601/status
+
+**`4.2 Add an Index Pattern to display to Logstash Index`**
+
+**In Kibana, click the 3 horizontal lines in the upper left to open the left navigation pane**
+
+
+
+
+
+
+
+
+
+
 
 
 
