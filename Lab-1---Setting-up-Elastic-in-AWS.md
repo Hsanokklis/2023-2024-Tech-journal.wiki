@@ -355,6 +355,91 @@ _Private IP is 172.31.87.23_
 
 `curl http://your_private_ip:9200/_cat/indices?v`
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/94a1c3ca-159f-4445-b32c-4d3a932f92b1)
+
+> TROUBLESHOOTING: This command wasn't working. It kept saying that the connection timed out. Here is what I did to solve this: 
+> * I rebooted the instance 
+> * I restarted my computer 
+> * I checked to see if both logstash and elasticserach were installed with `apt list --installed | grep logstash` and `apt list --installed | grep elasticsearch`
+> * I then checked the status of elasticsearch with `systemctl status elasticseach` and it said it was dead so here was the problem 
+> * I ran `systemctl start elasticserach` and we were back in business baby!
+
+**If the “doc.count” is zero, wait a few minutes and check again as it can take a bit for the data to be indexed**
+
+> If it stays at 0, there is likely an issue with importing the apache log file.  
+> 
+> It could be:
+> * Incorrect path in your config file
+> * Incorrect permissions on the apache log sample file
+
+***Once the document count is showing up, you can again use curl and the elasticsearch api (GET /_search) to see the data - replacing “your_index” with the name of your index - something like `logstash-2023.08.13-000001`**
+
+_your_index should be logstash-2023.11.14-000001_
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c8212e69-d382-412a-827e-0b83b2ae2cd4)
+
+
+`curl http://172.31.83.57:9200/logstash-2023.11.14-000001/_search?pretty=true`
+
+
+You should now see the log data in semi-structured/JSON form - like:
+
+````
+"_index" : "logstash-2023.08.13-000001",
+        "_type" : "_doc",
+        "_id" : "INK88IkBHSuKG7wH-wyZ",
+        "_score" : 1.0,
+        "_source" : {
+          "response" : "200",
+          "httpversion" : "1.1",
+          "agent" : "\"Mozilla/5.0 (Windows NT 5.1) AppleWebKit/535.11 (KHTML, like Gecko) Chrome/17.0.963.46 Safari/535.11\"",
+          "request" : "/category/software",
+          "bytes" : "111",
+          "geoip" : {
+            "location" : {
+              "lon" : -43.0811,
+              "lat" : -22.9201
+            },
+            "region_code" : "RJ",
+            "longitude" : -43.0811,
+            "continent_code" : "SA",
+            "latitude" : -22.9201,
+            "country_code3" : "BR",
+            "timezone" : "America/Sao_Paulo",
+            "city_name" : "Rio de Janeiro",
+            "region_name" : "Rio de Janeiro",
+            "country_name" : "Brazil",
+            "ip" : "200.222.44.110",
+            "postal_code" : "24000",
+            "country_code2" : "BR"
+          },
+          "auth" : "-",
+          "host" : "ip-172-31-83-57",
+          "ident" : "-",
+          "@version" : "1",
+          "@timestamp" : "2022-11-30T17:22:20.000Z",
+          "referrer" : "\"http://www.google.com/search?ie=UTF-8&q=google&sclient=psy-ab&q=Software&oq=Software&aq=f&aqi=g-vL1&aql=&pbx=1&bav=on.2,or.r_gc.r_pw.r_qf.,cf.osb&biw=2401&bih=503\"",
+          "timestamp" : "30/Nov/2022:17:22:20 +0000",
+          "verb" : "GET",
+          "path" : "/logstash/sample-data",
+          "message" : "200.222.44.110 - - [30/Nov/2022:17:22:20 +0000] \"GET /category/software HTTP/1.1\" 200 111 \"http://www.google.com/search?ie=UTF-8&q=google&sclient=psy-ab&q=Software&oq=Software&aq=f&a
+qi=g-vL1&aql=&pbx=1&bav=on.2,or.r_gc.r_pw.r_qf.,cf.osb&biw=2401&bih=503\" \"Mozilla/5.0 (Windows NT 5.1) AppleWebKit/535.11 (KHTML, like Gecko) Chrome/17.0.963.46 Safari/535.11\"",
+          "clientip" : "200.222.44.110"
+        }
+````
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
