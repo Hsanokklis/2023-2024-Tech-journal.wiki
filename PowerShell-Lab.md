@@ -174,6 +174,10 @@ _This is to verify group membership. Youc an see that in FeetGroup we have out u
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7a44b2c4-8d14-4ef5-9537-89ce0fa1761d)
 
 
+**Final Deliverable** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/eecb889f-6101-45dd-a96f-028ed760892b)
+
 
 ## Deliverable 7:  If you try the PS-Remoting commands against your workstation, it may fail due to firewall and other issues.  Research the problem and see if you can resolve them.  Take a screenshot of remote command invocation from AD to your workstation.
 
