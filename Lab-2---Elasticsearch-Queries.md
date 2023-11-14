@@ -4,4 +4,3 @@
 > 
 > When next login your system make sure to start everything again
 > * Start in this order: Elasticsearch, Logstash, Kibana
- momomomomomomomommomomoy
