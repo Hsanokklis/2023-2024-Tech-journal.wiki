@@ -468,6 +468,14 @@ elasticsearch.hosts: ["http://<YourPrivateIP>:9200"]
 > * I checked the logs of kibana to see if it actually was running with `sudo tail -f /var/log/kibana/kibana.log and I got this error message: 
 >   * `{"type":"log","@timestamp":"2023-11-14T15:31:51+00:00","tags":["error","elasticsearch-service"],"pid":1460,"message":"Unable to retrieve version information from Elasticsearch nodes. connect ECONNREFUSED 127.0.0.1:9200"}`
 > 
+> _ By this message I figured there was an issue in the configuration file so I went back with `sudo micro /etc/kibana/kibana.yml_ 
+> 
+> Turns out I didn't uncomment the alterations I made with the private IP address, so kibana could not find elasticsearch and thus was not able to connect in the web browser. 
+> 
+> _The colorful lines are the ones that I got rid of the comments_ 
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f565c7e0-ea2a-48b5-bd7c-447c4941ad3f)
+
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ceae404f-8a94-4c40-af15-ec6220a03442)
 
