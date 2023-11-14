@@ -3,12 +3,18 @@
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7b96b5b1-c211-4dc5-a47b-ed0fbb268a46)
 
 Important Specs: 
+
 MAC address of AD01: 00:50:56:a1:ad:5f
+
 Admin Pw AD01: 4Hannelore
+
 ad01 hostname: ad01-hannelore
-DSRM pw: 262Lenne!greg
-Domain Admin pw: 262Lenne!greg
-Domain User pw: 262Lenne!greg
+
+DSRM pw: redacted (you know the pw)
+
+Domain Admin pw: redacted (you know the pw)
+
+Domain User pw: redacted (you know the pw) 
 
 
 
