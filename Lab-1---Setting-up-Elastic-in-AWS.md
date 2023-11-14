@@ -288,6 +288,55 @@ _Download it using “wget” on your Ubuntu server. `Wget` is a command to retr
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d82cdc02-8052-4fdf-8e6e-f3886dac8599)
 
+**3.2 Create Logstash Configuration File**
+
+Next, create a  Logstash configuration file to ingest the sample apache logs and output to elasticsearch
+
+**The new file will be `/etc/logstash/conf.d/apache-01.conf`**
+
+`sudo nano /etc/logstash/conf.d/apache-01.conf`
+
+**Enter the following Logstash configuration _(NOTE - this file is in YAML format and indentation matters)_ AND**
+* Make sure to change the path to the location of your data file (probably something like: `/logstash/apache-daily-access.log`)
+* Make sure to change the elasticsearch IP to the Private IP of your server
+
+`input {
+  file {
+    path => "your_data_file"
+    start_position => "beginning"
+    sincedb_path => "/dev/null"
+  }
+}
+filter {
+  grok {
+    match => { "message" => "%{COMBINEDAPACHELOG}" }
+  }
+  date {
+    match => [ "timestamp" , "dd/MMM/yyyy:HH:mm:ss Z" ]
+  }
+  geoip {
+    source => "clientip"
+  }
+}
+output {
+  elasticsearch { 
+  #stdout {}
+    hosts => ["your_private_ip:9200"] 
+  }
+}
+`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/85c67c0b-7ace-4bd3-a833-410b02dd52af)
+
+
+
+
+
+
+
+
+
+
 
 
 
