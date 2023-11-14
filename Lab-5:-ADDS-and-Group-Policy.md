@@ -251,7 +251,7 @@ _There is already a default domain policy for the SYS255 OU. This is what contro
 > TROUBLESHOOTING: I could not figure out my admin login so here it is for future reference. 
 > 
 > hannelore.sanokklis-adm@hannelore.local 
-> * password: 262Lenne!greg
+> * password: redacted (you know the pw) 
 > 
 >![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/17f275d7-a50f-4dfe-acf7-29d95e74cd1b)
 
