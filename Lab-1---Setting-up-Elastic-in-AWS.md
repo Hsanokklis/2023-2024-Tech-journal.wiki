@@ -248,7 +248,7 @@ _**Before you run Logstash, you will need to configure a data pipeline.**_
 
 ###  Step 3: Create a Data Pipeline
 
-`**3.1 Download Sample data**`
+**`3.1 Download Sample data`**
 
 We will use some sample data to send data from logstash to elasticsearch (aka “shipping” data). For the purpose of this lab, there is some sample data containing Apache access logs.
 
@@ -288,7 +288,7 @@ _Download it using “wget” on your Ubuntu server. `Wget` is a command to retr
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d82cdc02-8052-4fdf-8e6e-f3886dac8599)
 
-`**3.2 Create Logstash Configuration File**`
+**`3.2 Create Logstash Configuration File`**
 
 Next, create a  Logstash configuration file to ingest the sample apache logs and output to elasticsearch
 
@@ -329,7 +329,7 @@ output {
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/85c67c0b-7ace-4bd3-a833-410b02dd52af)
 
-`**3.3 Test Configuration File**` 
+**`3.3 Test Configuration File`** 
 
 **Before starting Logstash - test the configuration file to make sure there are no errors/issues.  You can do this by running logstash from the command line:**
 
@@ -339,7 +339,7 @@ _Validation message at the end of the output_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/55247f99-0b99-4160-8bcc-ab08254bcb86)
 
-`**3.4 Start Logstash**`
+**`3.4 Start Logstash`**
 
 
 
