@@ -156,7 +156,7 @@ _This message should pop up once you edit your security rules_
 
 # Part 2: Building the ELK Stack 
 
-### Installing Elasticsearch  
+## Installing Elasticsearch  
 
 > From SSH on your Ubuntu server 
 
@@ -224,6 +224,9 @@ network.host:**
 curl http://your_private_ip:9200/
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b5037f9e-8a15-492b-b511-5b97129f59cf)
+
+## Step 2: Installing Logstash
+
 
 
 
