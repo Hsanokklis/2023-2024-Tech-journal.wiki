@@ -32,6 +32,7 @@ Part 2:
 
 ### Step 1: Accessing the Learner Lab
 
+https://awsacademy.instructure.com/courses/60764
 
 ### Step 2: Launching a Ubuntu Server
 
@@ -226,6 +227,39 @@ curl http://your_private_ip:9200/
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b5037f9e-8a15-492b-b511-5b97129f59cf)
 
 ## Step 2: Installing Logstash
+
+**Logstash requires Java 8 or Java 11 to run so we will start the process of setting up Logstash with:**
+
+`sudo apt-get install default-jre`
+
+**Verify java is installed:**
+
+`java -version`
+
+**With output something like:**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c1782dd6-45b0-4ef3-bda5-6d2080cff20c)
+
+**Since we already defined the Elastice repository, all we have to do to install Logstash is run:**
+
+`sudo apt-get install logstash`
+
+_**Before you run Logstash, you will need to configure a data pipeline.**_ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
