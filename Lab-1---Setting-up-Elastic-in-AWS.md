@@ -519,8 +519,15 @@ Go to `Stack Management → Kibana -> Index Patterns - select “Create Index Pa
 
 _Link to search for country codes: https://www.nationsonline.org/oneworld/country_code_list.htm_
 
-**
+**Searching for a googlebot from the US**
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/330f8ad3-d085-426d-b486-0add611e15a3)
+
+**Searching for requests that are 126 bytes**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f7dba5eb-7d69-47c5-9589-14a7fe1c0024)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/29057187-f8d8-4050-b24f-edfe7542c203)
 
 
 > Links for reference: 
