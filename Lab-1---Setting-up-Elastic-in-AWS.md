@@ -323,8 +323,7 @@ output {
   #stdout {}
     hosts => ["your_private_ip:9200"] 
   }
-}
-`
+}`
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/85c67c0b-7ace-4bd3-a833-410b02dd52af)
 
