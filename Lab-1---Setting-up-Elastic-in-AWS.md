@@ -476,15 +476,68 @@ elasticsearch.hosts: ["http://<YourPrivateIP>:9200"]
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f565c7e0-ea2a-48b5-bd7c-447c4941ad3f)
 
-
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ceae404f-8a94-4c40-af15-ec6220a03442)
-
-
 > You can also see the server status by going to http://YourPublicIP:5601/status
 
 **`4.2 Add an Index Pattern to display to Logstash Index`**
 
 **In Kibana, click the 3 horizontal lines in the upper left to open the left navigation pane**
+
+Go to `Stack Management → Kibana -> Index Patterns - select “Create Index Pattern”`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/91844c89-5b6f-4a8b-a367-6ac1fcf8804e)
+
+**Enter “logstash-*” as the index pattern, and in the next step select @timestamp as your Time Filter field.**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/75661786-80dd-4ba6-ae86-0b0c85e80ee6)
+
+**Hit Create index pattern, and you are ready to analyze the data.**
+
+**`4.3 Use Kibana to query data`**
+
+**In the Navigation Menu (3 lines) Go to the `Analytics- Discover tab`**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fde3b567-e0c3-4edd-97b3-19ef9a00536f)
+
+**Use the time filter in the Upper Right to find a time window that includes the Apache Log data.  (In testing, the file I downloaded went back to November 2022)**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0e49b668-d7b3-4f46-a03e-170ac05e8a5e)
+
+**`4.4 Query the Data`**
+
+**Explore the data and some of the key-value pairs that are in the documents.  Notice that not all documents have all the same attributes - but there is consistency in the key name where the data is present.**
+
+> Also note the GeoIP data - this was added as part of the logstash processing.  Using a GeoIP database, it looked up the location of the Client_IP address from the original data.
+
+
+## Deliverable: Use the Search Bar in the upper left and make 3 different queries using the keys in the data 
+
+**Searching for users with the country code `AR` (Argentina)**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e8df3a50-c8ea-4f9b-91ac-849394cb5dbc)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/31f152e2-24d8-465d-83fc-df1c91660940)
+
+_Link to search for country codes: https://www.nationsonline.org/oneworld/country_code_list.htm_
+
+**
+
+
+
+> Links for reference: 
+> * https://www.elastic.co/guide/en/beats/packetbeat/current/kibana-queries-filters.html
+> * https://www.elastic.co/guide/en/kibana/current/document-explorer.html
+
+
+Screenshot of Discover Window showing Apache logs through logstash
+
+
+
+
+
+
+
+
+
 
 
 
