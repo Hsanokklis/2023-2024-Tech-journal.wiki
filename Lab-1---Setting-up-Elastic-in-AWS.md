@@ -300,7 +300,7 @@ Next, create a  Logstash configuration file to ingest the sample apache logs and
 * Make sure to change the path to the location of your data file (probably something like: `/logstash/apache-daily-access.log`)
 * Make sure to change the elasticsearch IP to the Private IP of your server
 
-`input {
+      `input {
   file {
     path => "your_data_file"
     start_position => "beginning"
