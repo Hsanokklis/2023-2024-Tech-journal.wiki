@@ -376,10 +376,14 @@ _Private IP is 172.31.87.23_
 
 _your_index should be logstash-2023.11.14-000001_
 
+_make sure to change the IP address to your private IP which is 172.31.87.23_ 
+
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c8212e69-d382-412a-827e-0b83b2ae2cd4)
 
 
 `curl http://172.31.83.57:9200/logstash-2023.11.14-000001/_search?pretty=true`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b9c11966-1c83-4446-83a8-c3bd4ce0c80b)
 
 
 You should now see the log data in semi-structured/JSON form - like:
