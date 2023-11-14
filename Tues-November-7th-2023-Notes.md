@@ -8,7 +8,7 @@
 * Called Elastic Stack because it has **beats** now not just the ELK 
 * Allows us to work with unstructured or semi-structure data 
   * logs (not normally structured) 
-* **Structure data* 
+* **Structure data**
   * spreadsheets
   * have formatting
 
