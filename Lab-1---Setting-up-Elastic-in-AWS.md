@@ -1,3 +1,5 @@
+> The Public IPv4 address will change every new session. `Current IPv4 address in use: 52.203.41.197`
+
 ### Lab Outline 
 
 Part 1: 
