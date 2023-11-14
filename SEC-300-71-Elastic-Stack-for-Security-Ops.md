@@ -3,3 +3,7 @@
 [[Tues November 7th 2023 Notes]]
 
 [[Lab 1 - Setting up Elastic in AWS]]
+
+[[Tues November 14th 2023 Notes]] 
+
+[[Lab 2 -]]
