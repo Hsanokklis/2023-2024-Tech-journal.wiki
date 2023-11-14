@@ -256,9 +256,26 @@ We will use some sample data to send data from logstash to elasticsearch (aka �
 
 _Download it using “wget” on your Ubuntu server. `Wget` is a command to retrieve files via http when there is no gui/browser._
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ddc9b802-77d3-4ae5-a96a-df8c37fe4223)
+
+**Make a directory for your data** 
+* `mkdir /logstash 
+
+**cd into that directory** 
+* `cd /logstash` 
+
+**use wget to download the data to that directory** 
+* `wget https://raw.githubusercontent.com/agoldstein333/Files/main/apache-daily-access.log`
+
+
+
+
+
 > **TROUBLESHOOTING:** I kept getting the error saying that the user logstash could not be found. So I trouble shooted to try and figure out if the logstash user actually exsisted.
 > 
 > First I made sure the package was installed with `apt list --installed | grep logstash` and it was indeed installed. 
+> 
+>![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fde83ce2-0b6b-4499-9bd6-d5901d0934ec)
 > 
 > I attemped to make a new user with `sudo adduser logstash` and the system told me there was already a user with that name. 
 > 
@@ -266,10 +283,7 @@ _Download it using “wget” on your Ubuntu server. `Wget` is a command to retr
 > 
 > I ended up taking out the / when specifying the file path and it work! I think I made the directory wrong. I then removed the directory and then remade it the correct way so it matched lab instructions.
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ddc9b802-77d3-4ae5-a96a-df8c37fe4223)
 
-
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fde83ce2-0b6b-4499-9bd6-d5901d0934ec)
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1687e290-d3e8-42e7-a0be-a9d22597e23f)
 
