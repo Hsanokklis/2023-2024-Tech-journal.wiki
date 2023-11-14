@@ -181,6 +181,14 @@ _This is to verify group membership. Youc an see that in FeetGroup we have out u
 
 ## Deliverable 7:  If you try the PS-Remoting commands against your workstation, it may fail due to firewall and other issues.  Research the problem and see if you can resolve them.  Take a screenshot of remote command invocation from AD to your workstation.
 
+`Enable-PSRemoting -Force`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/11a52cb8-66fa-4dc8-9843-30544493fe0f)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/766a4049-8ed3-414c-aaf8-0c485faa8be8)
+
+
+
 
 
 
