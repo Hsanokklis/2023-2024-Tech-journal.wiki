@@ -1,4 +1,6 @@
 > The Public IPv4 address will change every new session. `Current IPv4 address in use: 52.203.41.197`
+> 
+> Private IPv4 address is : `172.31.87.23`
 
 ### Lab Outline 
 
@@ -340,6 +342,27 @@ _Validation message at the end of the output_
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/55247f99-0b99-4160-8bcc-ab08254bcb86)
 
 **`3.4 Start Logstash`**
+
+**If all goes well, start Logstash with:**
+
+`sudo service logstash start`
+
+**If it works, a new Logstash index will be created in Elasticsearch**
+
+You can directly call the Elasticsearch api with curl using `GET /_cat/indices` to see if the index was created:
+
+_Private IP is 172.31.87.23_
+
+`curl http://your_private_ip:9200/_cat/indices?v`
+
+
+
+
+
+
+
+
+
 
 
 
