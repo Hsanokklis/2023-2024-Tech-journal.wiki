@@ -1,4 +1,4 @@
-> The Public IPv4 address will change every new session. `Current IPv4 address in use: 52.203.41.197`
+> The Public IPv4 address will change every new session. `Current IPv4 address in use: 54.173.196.221`
 > 
 > Private IPv4 address is : `172.31.87.23`
 
