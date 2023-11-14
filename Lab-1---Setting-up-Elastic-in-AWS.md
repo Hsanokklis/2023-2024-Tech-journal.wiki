@@ -538,7 +538,10 @@ _Link to search for country codes: https://www.nationsonline.org/oneworld/countr
 > * https://www.elastic.co/guide/en/kibana/current/document-explorer.html
 
 
-Screenshot of Discover Window showing Apache logs through logstash
+**Screenshot of Discover Window showing Apache logs through logstash**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d2de7349-fd7e-4ba3-875e-d07254779741)
+
 
 
 
