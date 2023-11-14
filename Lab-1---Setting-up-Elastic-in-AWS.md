@@ -523,6 +523,9 @@ _Link to search for country codes: https://www.nationsonline.org/oneworld/countr
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/330f8ad3-d085-426d-b486-0add611e15a3)
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0bf4b4ab-c1eb-4a5e-8804-e9ada2120f41)
+
+
 **Searching for requests that are 126 bytes**
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f7dba5eb-7d69-47c5-9589-14a7fe1c0024)
