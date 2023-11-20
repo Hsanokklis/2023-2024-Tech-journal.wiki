@@ -14,9 +14,9 @@ _You have 3 new Linux hosts in your environment, so let’s configure them simil
 2. Change adapter to LAN
 3. Login with `user: root` and `pw: Ch@mpl@1n!22`
 4. Do these steps to add a user: 
-   * adduser hannelore
-   * passwd hannelore
-   * usermod -aG wheel hannelore
+   * `adduser hannelore`
+   * `passwd hannelore`
+   * `usermod -aG wheel hannelore`
 
  
 
