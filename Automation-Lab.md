@@ -138,6 +138,9 @@ _This allows elevation to root without retyping a password if the current user i
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/29fcdf8e-e843-4458-95c5-a0b78b6c164c)
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/00d5a411-4fda-4e4e-aceb-f77fdfcf6838)
+
+
 
 
 
