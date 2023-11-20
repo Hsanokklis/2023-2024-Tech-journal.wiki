@@ -18,5 +18,7 @@
 
 ### Challenge: Retrieve the web page from [http://192.168.4.243/index.htmlLinks to an external site.](http://192.168.4.243/index.html) using telnet from the terminal on your Kali system
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5b4f4f37-b5fe-4e34-b276-df9277539c28)
+
 
 
