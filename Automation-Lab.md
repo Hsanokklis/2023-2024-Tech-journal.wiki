@@ -72,7 +72,32 @@ _Make sure to use the default key names (id_rsa.pub and id_rsa)._
 
 _passphrase is `souphello`_ 
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/87a9f5e0-6bad-4a65-bbe3-00efa68f46bb)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/87a9f5e0-6bad-4a65-bbe3-00efa68f46bb)'
+
+**We are going to push the public component of this keypair (id_rsa.pub) to our accounts on clone2 and clone3.**
+
+**Copying the key to `clone02-hannelore`**
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0874aa62-3391-4770-881b-e4e049edb7e2)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8d3cdf32-2e72-4e67-a9dc-493751ecafee)
+
+**Copying the key to `clone03-hannelore`**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/37b2e703-9448-4409-ae20-90da7ac21a64)
+
+> When a public key is copied via ssh-copy-id, it shows up on the remote system here:
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/98fb55e4-3b65-4c54-b29f-a8290fcb6f7c)
+
+
+
+
+
+
+
+
+
+
 
 
 
