@@ -17,6 +17,24 @@ _You have 3 new Linux hosts in your environment, so let’s configure them simil
    * `adduser hannelore`
    * `passwd hannelore`
    * `usermod -aG wheel hannelore`
+5. Change the system hostnames in `nmtui` to `clone01-hannelore` (it will change based on the clone)
+6. Configure network settings in `nmtui` ---> 
+
+> **clone01-hannelore** 
+> * Ipv4 address: `10.0.5.70/24` 
+> * Default gateway: `10.0.5.2`
+> * DNS Server: `10.0.5.6` 
+
+> **clone02-hannelore** 
+> * Ipv4 address: `10.0.5.71/24` 
+> * Default gateway: `10.0.5.2`
+> * DNS Server: `10.0.5.6` 
+
+> **clone03-hannelore** 
+> * Ipv4 address: `10.0.5.72/24` 
+> * Default gateway: `10.0.5.2`
+> * DNS Server: `10.0.5.6` 
+
 
  
 
