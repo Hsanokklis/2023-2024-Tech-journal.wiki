@@ -114,6 +114,26 @@ ssh clone03-hannelore
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0c4c4543-13a8-4018-8ea4-12f51f356ffa)
 
 
+### /etc/sudoers
+
+**On both clone2 and clone3, adjust /etc/sudoers so that the highlighted line is uncommented:**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3440aa5b-92a8-45fa-910f-e3ef1412ae56)
+
+_This allows elevation to root without retyping a password if the current user is in the wheel group and is a common configuration._
+
+## Deliverable 4.  Provide a screenshot similar to the one below that shows passwordless access to clone2 or clone3 and elevation to root without retyping a password.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d5d286a5-ef42-4eed-b63b-24f2ed0667a2)
+
+
+
+
+
+
+
+
+
 
 
 
