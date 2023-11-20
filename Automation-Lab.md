@@ -126,6 +126,26 @@ _This allows elevation to root without retyping a password if the current user i
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d5d286a5-ef42-4eed-b63b-24f2ed0667a2)
 
+## Deliverable 5.  Review the man page for pssh and construct a pssh hosts file containing your clone2 and clone3. Then execute the following non-privileged and privileged commands displaying inline standard output & errors as each host completes.  Provide screenshots showing the command and [SUCCESS OUTPUT] for all four commands:
+
+* uptime
+* uname -a
+* sudo yum -y install tree
+* tree /etc/yum.repos.d/
+
+* create a host file called `hosts.txt` and open the file in nano
+* put the hostnames in the file
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/29fcdf8e-e843-4458-95c5-a0b78b6c164c)
+
+
+
+
+
+
+
+
+
 
 
 
