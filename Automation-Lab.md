@@ -96,9 +96,26 @@ _passphrase is `souphello`_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d0aa79a8-3703-4810-918c-c4e1b0dafb60)
 
-**Logging in to `clone02-hannelore` without password prompt:**
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/001e2f4e-3a84-423f-9841-68058ce2c3b3)
+### ssh-agent
+
+_Far too many administrators create ssh keys that are not protected by a passphrase.  This is analogous to leaving the keys to your Porsche laying around.  They do this because they still need to type in a passphrase to unlock the keys if they are so protected.  We will balance the security provided with a passphrase against the convenience of a totally passwordless solution by "caching" the passphrase in memory for an hour using the ssh-agent program_ 
+
+## Deliverable 3.  Provide a screenshot showing passwordless login to clone2 or 3 after having loaded the ssh-agent and private key.
+
+```` 
+eval `ssh-agent` 
+ssh-add -t 1h 
+ssh clone02-hannelore 
+exit 
+ssh clone03-hannelore
+````
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0c4c4543-13a8-4018-8ea4-12f51f356ffa)
+
+
+
+
 
 
 
