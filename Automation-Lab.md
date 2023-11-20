@@ -39,6 +39,51 @@ _You have 3 new Linux hosts in your environment, so let’s configure them simil
 8. Make a A/PTR record for all 3 clones in `ad02-hannelore` in the DNS manager 
 
 
+Deliverable 1. Perform multiple routine testing for connectivity and name resolution via 1-liners similar to the below screen:  
+
+**clone01-hannelore**
+
+`whoami; hostname; hostname -i; nslookup ad02-hannelore | grep -i name; ping -c1 ad02-hannelore | grep "packets transmitted"`
+
+> `hostname -i` gets the IP address associated with the hostname 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/23e68f2a-19df-4264-826d-bd33c77f4609)
+
+**clone02-hannelore**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5ee96d2c-0e4c-4bd6-9f91-9b906bb2ec19)
+
+**clone03-hannelore** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/641a346f-a831-4bb5-8058-2821c6bfcfde)
+
+### PSSH
+
+**Install both of the following yum packages on clone01 which assume ‘yes’ to any question prompted during installation:**
+
+* `epel-release`
+  * `sudo yum install epel-release` 
+* `pssh`
+  * `sudo yum install pssh`  
+
+**We are going to use a different authentication technique for SSH.  We will create an [RSA](https://en.wikipedia.org/wiki/RSA_(cryptosystem)) public and private key-pair, with the private key protected by a passphrase.**
+
+_Make sure to use the default key names (id_rsa.pub and id_rsa)._
+
+_passphrase is `souphello`_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/87a9f5e0-6bad-4a65-bbe3-00efa68f46bb)
+
+
+
+
+
+
+
+
+
+
+
 
 
 
