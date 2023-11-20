@@ -77,7 +77,6 @@ _passphrase is `souphello`_
 **We are going to push the public component of this keypair (id_rsa.pub) to our accounts on clone2 and clone3.**
 
 **Copying the key to `clone02-hannelore`**
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0874aa62-3391-4770-881b-e4e049edb7e2)
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8d3cdf32-2e72-4e67-a9dc-493751ecafee)
 
@@ -89,6 +88,17 @@ _passphrase is `souphello`_
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/98fb55e4-3b65-4c54-b29f-a8290fcb6f7c)
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0874aa62-3391-4770-881b-e4e049edb7e2)
+
+## Deliverable 2.  ssh into either clone2 or clone3 using your ssh key.  The passphrase you enter is only for unlocking your local private key on clone1, as opposed to logging into the remote system itself.  Provide a screenshot that shows the prompt for your passphrase as well as the login into clone2 or 3 that does not ask for a password.
+
+**Logging in to `clone02-hannelore` with password prompt:**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d0aa79a8-3703-4810-918c-c4e1b0dafb60)
+
+**Logging in to `clone02-hannelore` without password prompt:**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/001e2f4e-3a84-423f-9841-68058ce2c3b3)
 
 
 
