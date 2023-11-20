@@ -35,6 +35,14 @@ _You have 3 new Linux hosts in your environment, so let’s configure them simil
 > * Default gateway: `10.0.5.2`
 > * DNS Server: `10.0.5.6` 
 
+7. reboot the systems 
+8. Make a A/PTR record for all 3 clones in `ad02-hannelore` in the DNS manager 
+
+
+
+
+
+
 
  
 
