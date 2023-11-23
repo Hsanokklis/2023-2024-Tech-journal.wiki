@@ -106,7 +106,7 @@ curl -XPOST 'localhost:9200/logs/my_app' -H 'Content-Type: application/json' -d'
 > * One can be from the table above (Jane, Robert, or Emily)
 > * One should be one that you make up
 
-**Adding `emily` with the `id = 12`
+**Adding `emily` with the `id = 12`**
 
 ````
 curl -X PUT '172.31.87.23:9200/app/users/12' -H 'Content-Type: application/json' -d '
