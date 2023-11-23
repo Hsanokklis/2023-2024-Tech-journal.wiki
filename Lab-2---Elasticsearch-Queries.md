@@ -285,6 +285,56 @@ _The search above is known as a URI Search, and is the simplest way to query Ela
 > 
 > Link: https://www.cockroachlabs.com/blog/vertical-scaling-vs-horizontal-scaling/#:~:text=handle%20heavier%20workloads.-,What%20is%20horizontal%20scaling%3F,is%20also%20called%20scaling%20out.
 
+### Using the following as an example, try some more specific searches by using Lucene queries:
+
+`curl -XGET '172.31.87.23:9200/_search?q=username:john&pretty'`
+
+* using `&pretty` will present the output in more human readable format.  Important for more complex queries later on
+* `username:john` – Looks for documents where the username field is equal to “john”
+* `john*` – Looks for documents that contain terms that start with john and is followed by zero or more characters such as “john,” “johnb,” and “johnson”
+* `john?` – Looks for documents that contain terms that start with john followed by only one character. Matches “johnb” and “johns” but not “john.”
+
+### Create 2 Queries that will return some of the records you created  
+
+_SUBMIT: Screenshot of your 2 successful queries_ 
+
+**Query 1: Looking for `username=greg`
+
+`curl -XGET '172.31.87.23:9200/_search?q=username:greg&pretty'`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/092e65f9-2b29-4e6a-962d-1c92b285adb3)
+
+**Query 2: Searching for documents starting with `emily` and are followed by zero of more characters** 
+
+`curl -XGET '172.31.87.23:9200/_search?q=username:emily*&pretty'`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d804802e-b837-4561-a10a-6ec4a39b51db)
+
+**I also tried searching for documents that contain terms that start with `emily` followed by only one character**
+
+`curl -XGET '172.31.87.23:9200/_search?q=username:emily?&pretty'`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c88297dc-a297-41e7-b07c-3321744d8f0c)
+
+_This one came up with no results, as you can see by the `hit` value of 0._ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
