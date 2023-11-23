@@ -376,7 +376,9 @@ curl -XGET '172.31.87.23:9200/logs/_search?pretty' -H 'Content-Type: application
 '
 ````
 
-> TROUBLESHOOTING: I wanted to find a user with a certain user ID, but I was having trouble finding what to search to do this. 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/74765c0d-a21f-4655-b309-fe223f67165c)
+
+> **TROUBLESHOOTING:** I wanted to find a user with a certain user ID, but I was having trouble finding what to search to do this. 
 > 
 > The first step I took was trying to figure out what Index the records I made were stored and I did this with this command: 
 > 
@@ -387,7 +389,50 @@ curl -X GET "172.31.87.23:9200/logs/_search?pretty" -H 'Content-Type: applicatio
   }
 }' 
  ```` 
+> By looking at all my records I figured out that I should have been using `user_id` in my search query instead of `id` or `uid` because that is specifically what it is identified as. 
 > 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7a090961-2f45-489f-875a-5832b1f15b26)
+
+## Step 4: Elasticsearch Query Challenges
+
+### Elasticsearch URI Searches
+
+* Go to your Kibana page (http://your_public_ip:5601) and review the log entries for the apache logs ingested via logstash (Analytics-Discover)
+* Identify some of the parameters (fields) in the log entry (such as "message", "referrer", "verb", "clientip", "request"
+* Use curl with the _search api call to query for specific parameter/value entries in the Apache log.
+* Remember - syntax will be like `curl -XGET 'ip_of_server:9200/_search?q=parameter:value&pretty'` 
+
+_Submit Screenshots of at least two different successful  URI queries of apache log data_ 
+
+### Elasticsearch Query DSL
+
+* Do some research on example Query DSL queries
+  * The Query DSL on this page is a good starting point https://www.elastic.co/guide/en/elasticsearch/reference/current/search-your-data.html
+* Review the data that is returned from your queries against the Apache logs
+* **Demonstrate 2 examples of using a Query DSL to retrieve data from the Apache logs**
+   * can use curl or Kibana Console (from Kibana: Management - DevTools)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
