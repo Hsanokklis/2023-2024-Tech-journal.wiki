@@ -380,13 +380,14 @@ curl -XGET '172.31.87.23:9200/logs/_search?pretty' -H 'Content-Type: application
 > 
 > The first step I took was trying to figure out what Index the records I made were stored and I did this with this command: 
 > 
-> ```` 
+```` 
 curl -X GET "172.31.87.23:9200/logs/_search?pretty" -H 'Content-Type: application/json' -d '{
   "query": {
     "match_all": {}
   }
 }' 
-> ```` 
+ ```` 
+> 
 
 
 
