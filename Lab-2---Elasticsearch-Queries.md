@@ -124,6 +124,92 @@ curl -X PUT '172.31.87.23:9200/app/users/12' -H 'Content-Type: application/json'
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6d9b51d6-7ac7-45a3-b3f9-6688f8c19f28)
 
+**Adding `greg` with the `id = 26`**
+
+````
+curl -X PUT '172.31.87.23:9200/app/users/26' -H 'Content-Type: application/json' -d '
+{
+  "id": 26,
+  "username": "greg",
+  "last_login": "2023-01-25 12:34:56"
+}
+'
+````
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d80db10c-515a-4cea-b66c-96cfa4cda7a3)
+
+**Output:**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/83bc09ba-f0bb-495e-aa7b-77c48580cbc3)
+
+### Add 2 more entries into the “log” index for the 2 users you added
+
+**Use the curl in Step 4 and the Access table above as a guide**
+* Entries can include messages `User Logged In`, `User Logged Out`, `Incorrect Password`
+
+**Message Entry for `emily`** 
+
+````
+curl -XPOST '172.31.87.23:9200/logs/my_app' -H 'Content-Type: application/json' -d'
+{
+	"timestamp": "2023-01-24 12:34:56",
+	"message": "User logged in",
+	"user_id": 12,
+	"admin": false
+}
+'
+````
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b8db76ee-9545-4e59-a8c1-e2303ccc86b1)
+
+**Output:** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/dc4ed249-52dd-4259-a2c4-f47a25b9b428)
+
+
+
+**Message Entry for `greg`** 
+
+````
+curl -XPOST '172.31.87.23:9200/logs/my_app' -H 'Content-Type: application/json' -d'
+{
+	"timestamp": "2023-01-24 12:34:56",
+	"message": "Password Incorrect",
+	"user_id": 26,
+	"admin": false
+}
+'
+````
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5d1ed2b0-da85-411e-a77f-b2aa8fa19b96)
+
+**Output:** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1cb15380-f3c7-4061-9b83-aa6e4a400f23)
+
+## Step 2: Elasticsearch API Queries
+
+Now that the data is indexed in Elasticsearch, we can start searching and analyzing it. The simplest query is to fetch items with a **URI Search**. 
+
+> URI or Uniform Resource Identifier can be used to search an Elasticserach cluster. You can pass a simple query to Elasticsearch using the `q` query parameter. The following query will search your whole cluster for documents with the name field equal to "travis": 
+> * `curl “localhost:9200/_search?q=name:travis”`
+> 
+> https://logz.io/blog/elasticsearch-queries/#:~:text=URI%20Search,%E2%80%9Clocalhost%3A9200%2F_search%3F
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
