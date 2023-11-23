@@ -29,9 +29,9 @@ _We can use the API to create a indices for that!_
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5ebf3fb9-52ea-41e8-98fb-a9aa7f9ab507)
 
-**Use curl as in the following examples to create HTTP packets to send POSTS and PUTS to Elasticsearch service**
+### Use curl as in the following examples to create HTTP packets to send POSTS and PUTS to Elasticsearch service
 
-** Create "app" index and add the user `John` with `id=4`** 
+**Create "app" index and add the user `John` with `id=4`** 
 
 ````
 curl -X PUT 'localhost:9200/app/users/4' -H 'Content-Type: application/json' -d '
