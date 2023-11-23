@@ -46,7 +46,7 @@ curl -X PUT 'localhost:9200/app/users/4' -H 'Content-Type: application/json' -d 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6a7923a6-2edd-4d63-a1bd-b82225a45934)
 
 * replace the localhost with the private IP of your server 
-* `-H` specifies a HTTP header, in this case setting the content `-type` to `JSON` 
+* `-H` specifies a HTTP header, in this case setting the `Content-Type` to `JSON` 
 * `-d` is the body of the message which you should remember from studying HTTP contains parameters and values sent to the server 
 * Uses `PUT` as the id is specified 
 * `app` is the index which will be created if it does not exist 
@@ -62,6 +62,76 @@ curl -X PUT 'localhost:9200/app/users/4' -H 'Content-Type: application/json' -d 
 
 
 ### Create the “logs” index and add an entry for a log in by John
+
+````
+curl -XPOST 'localhost:9200/logs/my_app' -H 'Content-Type: application/json' -d'
+{
+	"timestamp": "2023-01-24 12:34:56",
+	"message": "User logged in",
+	"user_id": 4,
+	"admin": false
+}
+'
+````
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/84340581-c58d-430a-9706-4ab0d73fe281)
+
+* replace localhost with the private ip of your server 
+* `-H` specifies a HTTP header, in this case setting the `Content-Type` to `JSON` 
+* `-d` is the body of the message which you should remember from studying HTTP contains parameters and values sent to the server 
+* Uses `POST` as it should auto-assign an `id`
+* `logs` is the index which will be created if it does not exist
+* `my_app` is the **Type** of document
+
+**Should get a response like:**
+
+````
+{"_index":"logs","_type":"my_app","_id":"ZsWdJ2EBir6MIbMWSMyF","_version":1,"result":"created","_shards":{"total":2,"successful":1,"failed":0},"_seq_no":0,"_primary_term":1}
+````
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3404b907-a11f-40f3-82d9-a374b385d203)
+
+### Review the list of indices again - and should see “logs” and “app” showing as indices:
+
+`curl -XGET '172.31.87.23:9200/_cat/indices?v&pretty'`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/23cf36ed-4592-4800-8dc6-429a798956a0)
+
+### Add more documents to the “app” index
+
+**Add 2 more users to the app index using a curl command similar to the steps above**
+
+> NOTE: Make sure to change the id number (N) in both the URL and the JSON doc when using PUT or it will overwrite your current John entry
+> * `localhost:9200/app/users/N`  where N is the id you want to use
+> * One can be from the table above (Jane, Robert, or Emily)
+> * One should be one that you make up
+
+**Adding `emily` with the `id = 12`
+
+````
+curl -X PUT '172.31.87.23:9200/app/users/12' -H 'Content-Type: application/json' -d '
+{
+  "id": 12,
+  "username": "emily",
+  "last_login": "2023-01-25 12:34:56"
+}
+'
+````
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6990e1fd-7d60-4091-aa4d-6fc957947c0f)
+
+**Output:** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6d9b51d6-7ac7-45a3-b3f9-6688f8c19f28)
+
+
+
+
+
+
+
+
+
 
 
 
