@@ -321,6 +321,81 @@ _SUBMIT: Screenshot of your 2 successful queries_
 
 _This one came up with no results, as you can see by the `hit` value of 0._ 
 
+## Step 3: Elasticsearch Query DSL
+
+In addition to `URI Searches`, Elasticsearch also provides a `request body search` with a `Query DSL` for more advanced searches. There is a wide array of options available in these kinds of searches, and can mix and match different options to get results.
+
+> **Query DSL contains two kinds of clauses:**
+> * **leaf query clauses** that look for a value in a specific field
+> * **compound query clauses** (which might contain one or several leaf query clauses).
+
+### Test Query DSL with an example (again, replace localhost with your IP address)
+
+````
+curl -XGET '172.31.87.23:9200/logs/_search?pretty' -H 'Content-Type: application/json' -d'
+{
+  "query": {
+    "match_phrase": {
+      "message": "User logged in"
+    }
+  }
+}
+'
+````
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c8380f6d-ce1e-4bd7-a77a-99c1c53c056e)
+
+### Come up with a simple Query DSL to return a record that you created
+
+````
+curl -XGET '172.31.87.23:9200/logs/_search?pretty' -H 'Content-Type: application/json' -d'
+{
+  "query": {
+    "match_phrase": {
+      "message": "Password Incorrect"
+    }
+  }
+}
+'
+````
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/808a282b-0aef-4700-a71e-887d42413366)
+
+
+_I used this link for help: https://www.tutorialspoint.com/elasticsearch/elasticsearch_query_dsl.htm_ 
+
+````
+curl -XGET '172.31.87.23:9200/logs/_search?pretty' -H 'Content-Type: application/json' -d'
+{
+  "query": {
+    "term": {
+      "user_id": "26"
+    }
+  }
+}
+'
+````
+
+> TROUBLESHOOTING: I wanted to find a user with a certain user ID, but I was having trouble finding what to search to do this. 
+> 
+> The first step I took was trying to figure out what Index the records I made were stored and I did this with this command: 
+> 
+> ```` 
+curl -X GET "172.31.87.23:9200/logs/_search?pretty" -H 'Content-Type: application/json' -d '{
+  "query": {
+    "match_all": {}
+  }
+}' 
+> ```` 
+
+
+
+
+
+
+
+
+
 
 
 
