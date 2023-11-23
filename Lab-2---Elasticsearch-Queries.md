@@ -255,13 +255,15 @@ Now that the data is indexed in Elasticsearch, we can start searching and analyz
 _The search above is known as a URI Search, and is the simplest way to query Elasticsearch. By providing only a word, ES will search all of the fields of all the documents for that word (which was `logged`)_ 
 
 
-> `[Node](https://www.elastic.co/guide/en/elasticsearch/reference/current/modules-node.html#:~:text=Any%20time%20that%20you%20start,and%20transport%20traffic%20by%20default.)` 
+> `Node` 
 > * anytime that you start an instance of Elasticsearch you are starting a node. 
 > * if you are running a single node of Elasticsearch, then you have a cluster of one node. 
 > * Every node in the cluster can handle HTTP and transport traffic by default
 > * Every node in the cluster can handle 
 > 
-> `[Cluster](https://logz.io/blog/elasticsearch-cluster-tutorial/#:~:text=What%20is%20an%20Elasticsearch%20cluster,the%20nodes%20in%20the%20cluster.)` 
+> Link: https://www.elastic.co/guide/en/elasticsearch/reference/current/modules-node.html#:~:text=Any%20time%20that%20you%20start,and%20transport%20traffic%20by%20default.
+> 
+> `Cluster` 
 > * a collection of connected nodes 
 > `[Shards](https://www.baeldung.com/java-shards-replicas-elasticsearch)` 
 > * Shards are building blocks representing a subset of the data stored in the index 
@@ -269,13 +271,19 @@ _The search above is known as a URI Search, and is the simplest way to query Ela
 > * the collection of one or more shards represents an Elasticsearch index 
 > * They are used to distribute data horizontally across the cluster nodes/members 
 > 
-> `[Lucene shards and Index](https://opster.com/guides/elasticsearch/glossary/elasticsearch-lucene/#:~:text=Lucene%20or%20Apache%20Lucene%20is,search%20engine%20for%20scaling%20horizontally.)`
+> Link: https://logz.io/blog/elasticsearch-cluster-tutorial/#:~:text=What%20is%20an%20Elasticsearch%20cluster,the%20nodes%20in%20the%20cluster.
+> 
+> `Lucene shards and Index`
 > * Lucene or Apache Lucene is an open-source Java Library used as a search engine
 > * Elasticsearch is built on top of Lucene
 > * Elasticsearch converts Lucene into a distributed system/search engine for scaling horizontally.
 > 
-> `[Horizontal Scaling](https://www.cockroachlabs.com/blog/vertical-scaling-vs-horizontal-scaling/#:~:text=handle%20heavier%20workloads.-,What%20is%20horizontal%20scaling%3F,is%20also%20called%20scaling%20out.)` 
+> Link: https://opster.com/guides/elasticsearch/glossary/elasticsearch-lucene/#:~:text=Lucene%20or%20Apache%20Lucene%20is,search%20engine%20for%20scaling%20horizontally.
+> 
+> `Horizontal Scaling` 
 > * increasing the capacity of a system by adding additional machines (nodes), as opposed to increasing the capability of the existing machines. 
+> 
+> Link: https://www.cockroachlabs.com/blog/vertical-scaling-vs-horizontal-scaling/#:~:text=handle%20heavier%20workloads.-,What%20is%20horizontal%20scaling%3F,is%20also%20called%20scaling%20out.
 
 
 
