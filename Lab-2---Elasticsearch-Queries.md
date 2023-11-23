@@ -196,6 +196,113 @@ Now that the data is indexed in Elasticsearch, we can start searching and analyz
 > 
 > https://logz.io/blog/elasticsearch-queries/#:~:text=URI%20Search,%E2%80%9Clocalhost%3A9200%2F_search%3F
 
+### Via the Elasticsearch REST API,  use `GET` to retrieve the doc for `id 4`
+
+`curl -XGET '172.31.87.23:9200/app/users/4?pretty'`
+
+**response should be like this:** 
+
+```` 
+{
+  "_index" : "app",
+  "_type" : "users",
+  "_id" : "4",
+  "_version" : 1,
+  "found" : true,
+  "_source" : {
+    "id" : 4,
+    "username" : "john",
+    "last_login" : "2023-01-25 12:34:56"
+  }
+}
+````
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e11c177b-3f11-4fdb-920b-ce091db56180)
+
+* The fields starting with an underscore are all meta fields of the result. The `_source` object is the original document that was indexed.
+
+### Use GET to do searches by calling the _search API endpoint with the “q” parameter. The following will return documents that include the keyword “logged”.
+
+**Request:**
+
+`curl -XGET '172.31.87.23:9200/_search?q=logged'`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/71c51310-75c9-4fa5-a553-c1b3454090ce)
+
+
+**Response:**
+
+```` 
+{"took":173,"timed_out":false,"_shards":{"total":16,"successful":16,"skipped":0,"failed":0},"hits":{"total":1,"max_score":0.2876821,"hits":[{"_index":"logs","_type":"my_app","_id":"ZsWdJ2EBir6MIbMWSMyF","_score":0.2876821,"_source":
+{
+    "timestamp": "2023-01-24 12:34:56",
+    "message": "User logged in",
+    "user_id": 4,
+    "admin": false
+}
+}]}}
+````
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fa377bc5-f956-474f-bc58-a815da4156dd)
+
+**The result contains a number of extra fields that describe both the search and the result. Here’s a quick rundown:**
+
+* `took`: The time in milliseconds the search took
+* `timed_out`: if the search timed out 
+* `_shards`: The number of Lucene shards searched, and their success and failure rates 
+* `hits`: the actual results, along with meta information for the results 
+
+_The search above is known as a URI Search, and is the simplest way to query Elasticsearch. By providing only a word, ES will search all of the fields of all the documents for that word (which was `logged`)_ 
+
+
+> `[Node](https://www.elastic.co/guide/en/elasticsearch/reference/current/modules-node.html#:~:text=Any%20time%20that%20you%20start,and%20transport%20traffic%20by%20default.)` 
+> * anytime that you start an instance of Elasticsearch you are starting a node. 
+> * if you are running a single node of Elasticsearch, then you have a cluster of one node. 
+> * Every node in the cluster can handle HTTP and transport traffic by default
+> * Every node in the cluster can handle 
+> 
+> `[Cluster](https://logz.io/blog/elasticsearch-cluster-tutorial/#:~:text=What%20is%20an%20Elasticsearch%20cluster,the%20nodes%20in%20the%20cluster.)` 
+> * a collection of connected nodes 
+> `[Shards](https://www.baeldung.com/java-shards-replicas-elasticsearch)` 
+> * Shards are building blocks representing a subset of the data stored in the index 
+> * a shard is a Lucene index defined and stored within a node 
+> * the collection of one or more shards represents an Elasticsearch index 
+> * They are used to distribute data horizontally across the cluster nodes/members 
+> 
+> `[Lucene shards and Index](https://opster.com/guides/elasticsearch/glossary/elasticsearch-lucene/#:~:text=Lucene%20or%20Apache%20Lucene%20is,search%20engine%20for%20scaling%20horizontally.)`
+> * Lucene or Apache Lucene is an open-source Java Library used as a search engine
+> * Elasticsearch is built on top of Lucene
+> * Elasticsearch converts Lucene into a distributed system/search engine for scaling horizontally.
+> 
+> `[Horizontal Scaling](https://www.cockroachlabs.com/blog/vertical-scaling-vs-horizontal-scaling/#:~:text=handle%20heavier%20workloads.-,What%20is%20horizontal%20scaling%3F,is%20also%20called%20scaling%20out.)` 
+> * increasing the capacity of a system by adding additional machines (nodes), as opposed to increasing the capability of the existing machines. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
