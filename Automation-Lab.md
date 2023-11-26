@@ -150,7 +150,12 @@ _This allows elevation to root without retyping a password if the current user i
 > 
 > I double checked my `DNS records` and the IP addresses for my clones and they were all configured correctly. 
 > 
+> Eventually **Matt Compton** helped me figure out that I needed to set my `ssh-agent` from deliverable 3, since everytime I used ssh, a new session is started. The `ssh-agent` is essentially what handles the pass key when I am speaking to my clones. `pssh` does not have the capacity to ask me for a passphrase, so the `ssh-agent` needs to be enabled to be able to use pssh, since `ssh-agent` will handle authenticating me and making sure I am who I say I am with my passphrase. 
+> * `eval `ssh-agent` 
+> * `ssh-add -t 1h` 
 > 
+> Something else to note is that running `pssh` directly from my clone01 and sshing to it from my `ad02-hannelore` are 2 different sessions. So I ran the `ssh-agent` command directly on my `clone01-hannelore` machine and the pssh command worked fine. But then I tried with ssh on my `ad02-hannelore` machine and it failed again, since it is a different session and I needed to run the `ssh-agent` commands again. 
+
 
 
 
