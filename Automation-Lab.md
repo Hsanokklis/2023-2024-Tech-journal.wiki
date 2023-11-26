@@ -138,7 +138,19 @@ _This allows elevation to root without retyping a password if the current user i
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/29fcdf8e-e843-4458-95c5-a0b78b6c164c)
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/00d5a411-4fda-4e4e-aceb-f77fdfcf6838)
+>**TROUBLESHOOTING:** When I tried to `pssh` I kept getting the error `[Failure] exited with error code 255`
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/832f1bbf-b956-4afc-bbed-b4e2e75860ed)
+> 
+> I found this entry in the man pages for `pssh` and changed the configuration file to incorporate this line, but to no avail. 
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/00d5a411-4fda-4e4e-aceb-f77fdfcf6838)
+> 
+> I thought maybe it was a problem with my hostnames, but when I `pinged` them and did `nslookup`, they were resolved perfectly fine. Instead of putting the hostnames in `hostfile.txt`, I tried it with the IP addresses as well and it still did not work. 
+> 
+> I double checked my `DNS records` and the IP addresses for my clones and they were all configured correctly. 
+> 
+> 
 
 
 
