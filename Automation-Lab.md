@@ -194,7 +194,7 @@ Consider the following screenshot.  As you should recall, the /etc/passwd file i
 
 > An **arbitrary port** (also an Ephemeral Port) means that the specific port number doesn't have a predefined or standardized use _(such as HTTP - 80)_
 
-**`doing the command manually`** 
+### **`doing the command manually`** 
 
 I changed the command to `ansible all -b -i hostfile.txt -a "firewall-cmd --add-port=8080/tcp`
 
@@ -203,6 +203,28 @@ I changed the command to `ansible all -b -i hostfile.txt -a "firewall-cmd --add-
 I was able to see that the port was successfully added with `ansible all -b -i hostfile.txt -a "firewall-cmd --list-all" 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1d08e21c-5575-468b-aa58-df537edb49a3)
+
+## The Ansible Playbook
+
+* On clone01, create a directory called “Nginx”. 
+   * `mkdir Nginx` 
+
+* Within that directory, wget the following file: `wget https://gist.githubusercontent.com/icasimpan/803955c7d43e847ce12ff9422c1cbbc4/raw/c1753594e638590ac4d54e685dd3ae1ee1d9f40a/nginx-centos7.yml`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/917278b1-b722-4e69-ab38-5c9a99f6647b)
+
+
+* Make the SYS-255 modifications shown below to that file: 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/db9383bc-38cb-4735-81c9-7df81705bd6f)
+
+* within the Nginx directory make a file `index.html`
+
+
+
+
+
+
 
 
 
