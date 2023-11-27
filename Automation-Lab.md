@@ -253,31 +253,6 @@ Consider the following screenshot.  Your account’s 1-hour of ssh-agent time ha
 
 
 
-# LATER
-
-
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/16b4fc64-801a-44a4-872c-4d3eef7e8baf)
-
-_For ansible to be able to read my hosts, I had to edit the `/etc/ansible/hosts` file and create a new group._
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
