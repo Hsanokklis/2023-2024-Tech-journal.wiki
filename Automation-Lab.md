@@ -162,6 +162,24 @@ _This allows elevation to root without retyping a password if the current user i
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0f489e3a-4008-452e-a326-c6836c5235dd)
 
+### Ansible
+
+## Deliverable 6.  Install the ansible package using yum on just clone1.  Once installed, conduct the following test that walks through all hosts in your hosts file, and runs a module called ping against them.  Take a screenshot similar to the one below that shows a ping and pong response from clone2 and clone3.
+
+`sudo yum install ansible` on `clone01-hannelore` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/21715c6d-6ae9-459f-b9f7-d9fefe9a5562)
+
+**`Successful execution of ansible command`** 
+
+`ansible all -i hostfile.txt -m ping` 
+
+> note: hostfile.txt is whatever file you have your hostnames in. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4ec7a28d-d381-42b5-8cb9-a47d50a0be11)
+
+
+
 
 
 
