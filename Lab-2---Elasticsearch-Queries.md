@@ -427,13 +427,13 @@ curl -X GET "172.31.87.23:9200/logs/_search?pretty" -H 'Content-Type: applicatio
 
 _Submit Screenshots of at least two different successful  URI queries of apache log data_ 
 
-**`First successful query`** 
+### **`First successful query`** 
 
 `curl -XGET '172.31.87.23:9200/_search?q=referrer:/catergory/toys&pretty'`
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b0906adb-b71c-4a87-9667-610c59e2ea57)
 
-**`second successful query`** 
+### **`second successful query`** 
 
 `curl -XGET '172.31.87.23:9200/_search?q=verb:GET&pretty'`
 
