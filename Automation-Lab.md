@@ -194,6 +194,26 @@ Consider the following screenshot.  As you should recall, the /etc/passwd file i
 
 > An **arbitrary port** (also an Ephemeral Port) means that the specific port number doesn't have a predefined or standardized use _(such as HTTP - 80)_
 
+**`doing the command manually`** 
+
+I changed the command to `ansible all -b -i hostfile.txt -a "firewall-cmd --add-port=8080/tcp`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e8ac3372-e140-4f78-bd4c-ff83e0bae4f3)
+
+I was able to see that the port was successfully added with `ansible all -b -i hostfile.txt -a "firewall-cmd --list-all" 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1d08e21c-5575-468b-aa58-df537edb49a3)
+
+
+
+
+
+
+
+
+
+# LATER
+
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/16b4fc64-801a-44a4-872c-4d3eef7e8baf)
 
