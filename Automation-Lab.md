@@ -178,6 +178,26 @@ _This allows elevation to root without retyping a password if the current user i
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4ec7a28d-d381-42b5-8cb9-a47d50a0be11)
 
+### Ansible and sudo
+
+Consider the following screenshot.  As you should recall, the /etc/passwd file is readable by everyone and the /etc/shadow file (which contains hashed passwords) is only readable by root.  Notice the success on tailing the /etc/passwd file and subsequent failure on /etc/shadow.  This is resolved by telling Ansible that the user associated with the ssh public key at the other end of the connection is a sudoer user (-b).
+
+## Deliverable 7.  Provide a screenshot similar to the one below.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f1e6954d-b763-400f-9112-365ff6a2a53a)
+
+**`My screenshot`**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/83a1367f-5d01-452e-878c-46b4be37b978)
+
+## Deliverable 8.  Figure out how to add an arbitrary port to the firewall using Ansible. Show the commands used, their success, and then issue another command to list those ports as shown in the following screenshot (8080/tcp in the example).
+
+> An **arbitrary port** (also an Ephemeral Port) means that the specific port number doesn't have a predefined or standardized use _(such as HTTP - 80)_
+
+
+
+
+
 
 
 
