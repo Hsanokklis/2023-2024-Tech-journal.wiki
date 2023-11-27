@@ -399,8 +399,29 @@ curl -X GET "172.31.87.23:9200/logs/_search?pretty" -H 'Content-Type: applicatio
 
 ### Elasticsearch URI Searches
 
-* Go to your Kibana page (http://your_public_ip:5601) and review the log entries for the apache logs ingested via logstash (Analytics-Discover)
-* Identify some of the parameters (fields) in the log entry (such as "message", "referrer", "verb", "clientip", "request"
+**Go to your Kibana page (http://your_public_ip:5601) and review the log entries for the apache logs ingested via logstash (Analytics-Discover)**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/08ebc012-5360-4ba4-81bf-a5792dec0de0)
+
+**Identify some of the parameters (fields) in the log entry (such as "message", "referrer", "verb", "clientip", "request"**
+
+* `message: *` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b752f84f-3b87-4631-b116-dd09acb0b8e1)
+
+* `referrer: *` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0613e067-d306-4c38-adc2-1fcc5053b0c4)
+
+* `clientip: *` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/45206508-f594-45c2-aa48-9b4f3ef42126)
+
+* `request: *` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0cfd51fa-8c3a-490f-aaa0-3556f0db1cb6)
+
+
 * Use curl with the _search api call to query for specific parameter/value entries in the Apache log.
 * Remember - syntax will be like `curl -XGET 'ip_of_server:9200/_search?q=parameter:value&pretty'` 
 
