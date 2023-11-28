@@ -10,7 +10,7 @@ A collection of open source Logshippers that are lightweight agents that you can
 
 ## Beats is next to Logstash 
 
-* can take data and send it to an Elasticsearch  index 
+* can take data and send it to an Elasticsearch index 
 * gather data and send it to Logstash and then Logstash will extend it to Elasticsearch 
 
 ## Common Beats 
@@ -29,3 +29,14 @@ A collection of open source Logshippers that are lightweight agents that you can
 
 **Auditbeat** 
 * Linux user and process activity
+
+### Beats Modules 
+
+Filebeat and Metricbeat support modules
+
+* built in configurations for specific platforms and systems 
+* Modules minimize the need to configure settings 
+the pre configured settings will work for the specific service in most cases 
+
+### Beat Command Line Tool 
+
