@@ -458,6 +458,42 @@ _Submit Screenshots of at least two different successful  URI queries of apache 
 * **Demonstrate 2 examples of using a Query DSL to retrieve data from the Apache logs**
    * can use curl or Kibana Console (from Kibana: Management - DevTools)
 
+### **`Using the Dev tools to search for files that are 126 bytes in size`** 
+
+````
+GET /logstash-2023.11.14-000001/_search
+{
+  "query": {
+    "bool": {
+      "must": [
+        {"term": {"bytes": {"value": "126"}}}
+      ]
+    }
+  }
+}
+````
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/076d6bc1-cc27-41f0-b223-e03bf8e22b8b)
+
+
+### **`Using the Dev tools to search for documents with the country code IT (for Italy)`**
+
+```` 
+GET /logstash-2023.11.14-000001/_search
+{
+  "query": {
+      "match": {
+        "geoip.country_code3": "IT"
+      }
+  }
+}
+````
+
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0a0e4901-deb6-4f12-91fc-25335b61584a)
+
+
+
 
 
 
