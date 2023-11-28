@@ -6,3 +6,5 @@
 [[Tues November 14th 2023 Notes]] 
 
 ### [[Lab 2 - Elasticsearch Queries]]
+
+[[Tues November 28th 2023 Notes]]
