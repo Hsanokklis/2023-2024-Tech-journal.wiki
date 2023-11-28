@@ -1,6 +1,6 @@
 ## Helpful Info
 
-> The Public IPv4 address will change every new session. `Current IPv4 address in use: 44.202.243.23`
+> The Public IPv4 address will change every new session. `Current IPv4 address in use: 3.92.222.131`
 > 
 > to access your instance `ssh -i hannelore-elk-key.pem ubuntu@public key`
 > 
