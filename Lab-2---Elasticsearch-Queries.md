@@ -449,7 +449,9 @@ _Submit Screenshots of at least two different successful  URI queries of apache 
 > **Elasticsearch Query DSL (Domain Specific Language)** is a query language used to interact with Elasticsearch. It allows users to construct complex queries to retrieve specific data from an Elasticsearch index. Components of Elasticsearch Query DSL include: 
 > * **Query Clauses:** These clauses define the conditions that documents must meet to be considered a match.
 > * **Filter Clauses:** Filters are used to narrow down the search results based on specific criteria without affecting the relevance scores. 
-> * **Aggregation Clauses:* Aggregations allow you to perform data analysis on the result set, such as calculating averages, sums or other statistical operations on the data. 
+> * **Aggregation Clauses:** Aggregations allow you to perform data analysis on the result set, such as calculating averages, sums or other statistical operations on the data. 
+> 
+> A **search** consists of one or more queries that are combined and sent to Elasticsearch. You can use the search API to search and aggregate data stored in Elasticsearch. 
 
 
 * Review the data that is returned from your queries against the Apache logs
