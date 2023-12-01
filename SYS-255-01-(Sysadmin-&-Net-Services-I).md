@@ -26,5 +26,5 @@
 
 [[Module 14: Troubleshooting and Review]] 
 
-[[Module 15: Final Assessment]]
+[[Module 15: Final Project]]
 
