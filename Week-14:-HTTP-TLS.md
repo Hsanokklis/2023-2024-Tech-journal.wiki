@@ -43,6 +43,18 @@ Link used:
 
 https://www.dreamhost.com/blog/400-bad-request-error/#:~:text=The%20400%20Bad%20Request%20error%20is%20a%20client%2Dside%20HTTP,cookies%2C%20or%20conflicting%20browser%20extensions.
 
+**Status Code 401: Unauthorized**
+
+I do not have the authorization to access this resource
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e81ea61a-2692-4bc6-8872-7d710791e51a)
+
+**Status Code 403: Forbidden**
+
+_I don't have access to this resource_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6820981c-b0cb-412e-9dab-4ecf9701cd32)
+
 
 
 
