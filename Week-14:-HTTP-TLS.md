@@ -27,7 +27,7 @@ _Here is the HTML file that is returned!!!_
 
 `GET /GinterIsTheBest.html HTTP/1.1`
 
-_This resource does not exist on the server, so I got the response code NOT FOUND since the server can't find 
+_This resource does not exist on the server, so I got the response code NOT FOUND since the server can't find_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7b6c16b8-373c-420d-bb7a-b9e9b5cb406e)
 
