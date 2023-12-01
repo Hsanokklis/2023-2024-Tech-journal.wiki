@@ -12,10 +12,14 @@
 * `telnet jasonoreeves.com 80`
 * Type in `GET /test.html HTTP/1.1` _It might be blind typing_ 
 * hit enter 
-* enter `Host:jasonoreeves.com` 
+* enter `HOST:jasonoreeves.com` 
 * hit enter twice
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f14ff296-96a6-4b89-83bd-9d6332324fb2)
+_Here is the HTML file that is returned!!!_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/70ed63b2-7178-4da4-a9d7-f29ba5cbaf62)
+
+
 
 
 
