@@ -57,7 +57,7 @@ _I don't have access to this resource_
 
 **Perform some traffic captures of HTTP sessions using your browser - refresh pages- load new pages etc. Look for any 3xx errors you can find**
 
-_ From the http://burlingtoncityarts.org and http://apache.org website I got a `HTTP/1.1 301 Moved Permanently` error_
+_From the http://burlingtoncityarts.org and http://apache.org website I got a `HTTP/1.1 301 Moved Permanently` error_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/731cdf79-ee68-4d4b-903c-6cd19f3d7d03)
 
