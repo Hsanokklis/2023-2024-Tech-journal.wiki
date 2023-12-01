@@ -19,6 +19,26 @@ _Here is the HTML file that is returned!!!_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/70ed63b2-7178-4da4-a9d7-f29ba5cbaf62)
 
+## Lab Instructions
+
+**HTTP Status Codes** ---> https://umbraco.com/knowledge-base/http-status-codes/
+
+**Status Code 404: Resource Not Found**
+
+`GET /GinterIsTheBest.html HTTP/1.1`
+
+_This resource does not exist on the server, so I got the response code NOT FOUND since the server can't find 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7b6c16b8-373c-420d-bb7a-b9e9b5cb406e)
+
+**Status Code 400: Bad request**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c7864c8d-927d-4732-a7de-d4ec791c2bd7)
+
+Link used: 
+
+https://www.dreamhost.com/blog/400-bad-request-error/#:~:text=The%20400%20Bad%20Request%20error%20is%20a%20client%2Dside%20HTTP,cookies%2C%20or%20conflicting%20browser%20extensions.
+
 
 
 
