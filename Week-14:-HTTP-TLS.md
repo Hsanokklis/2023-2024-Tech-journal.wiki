@@ -33,6 +33,10 @@ _This resource does not exist on the server, so I got the response code NOT FOUN
 
 **Status Code 400: Bad request**
 
+`GET test.html HTTP/1.1` 
+
+_I made the syntax incorrect in the GET request by putting `test.html` instead of `/test.html`_
+
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c7864c8d-927d-4732-a7de-d4ec791c2bd7)
 
 Link used: 
