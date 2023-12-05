@@ -203,6 +203,50 @@ exit
 
 _IDENTIFIED BY means the password_
 
+### Install WordPress 
+
+> `pkg wget install`
+
+* `wget https://wordpress.org/latest.tar.gz -O wordpress.tar.gz`
+* `tar xzvf wordpress.tar.gz`
+
+**Copy the contents of the wordpress folder to the document root**
+* `cp -Rfv wordpress/* /var/www/museadmin.my.id	
+
+**Change ownership**
+* `chown -R www:www /var/www/museadmin.my.id`
+
+**Delete the index.html and info.php files created earlier**
+
+* `rm -f /var/www/musaamin.my.id/info.php`
+* `rm -f /var/www/musaamin.my.id/index.html`
+
+**Browse to http://musaamin.my.id to install WordPress**
+
+* Continue 
+* Let's Go! 
+* Enter the credentials made in MariaDB: 
+   * database name 
+   * username 
+   * password	
+* Database Host = 127.0.0.1 (submit)
+* Run the installation
+* Enter the site title, password, and email ---> Install WordPress 
+* Browse https://museadmin.my.id and login to the dashboard
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
