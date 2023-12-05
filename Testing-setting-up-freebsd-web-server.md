@@ -54,7 +54,9 @@ password: `lilo-stitch`
 
 *** 
 
-## Install Wordpress on Free BSD
+# Install Wordpress on Free BSD
+
+### Apache 
 
 `pkg install apache24`
 
