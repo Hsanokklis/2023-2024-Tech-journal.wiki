@@ -8,6 +8,8 @@ https://www.howtoforge.com/how-to-install-freebsd-120-on-zfs/
 
 Install Wordpress on Freebsd: https://musaamin.web.id/install-wordpress-with-apache-lets-encrypt-ssl-on-freebsd/
 
+How to Install Apache, MySQL, PHP and PHPMyAdmin on FreeBSD: https://www.zenarmor.com/docs/freebsd-tutorials/how-to-install-apache-mysql-php-and-phpmyadmin-on-freebsd#:~:text=You%20may%20easily%20install%20FAMP,Install%20PHP
+
 Add user to the wheel group: https://www.cyberciti.biz/faq/howto-freebsd-add-a-user-to-wheel-group/
 
 *** 
