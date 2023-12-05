@@ -176,6 +176,41 @@ _Browse http://museadmin.my.id it will be `http://web.stitch.local` in the real 
 _Make sure this works at http://museadmin.my.id/info.php_ 
 
 
+### Install MariaDB
+
+* `pkg install mariadb105-server mariadb105-client`
+
+**Activate and run the MariaDB service**
+* `sysrc mysql_enable="YES"`
+* `service mysql-server start`
+* `mysql_secure_installation`
+			
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0256936b-180a-4ae7-a207-b5b67b6c74e5)
+
+**Login to MariaDB** 
+
+* `mysql -u root -p` _(set the password during mysql_secure_installation)_
+
+````
+CREATE DATABASE musaamin;
+CREATE USER 'musaamin'@localhost IDENTIFIED BY 'rahasia';
+GRANT ALL PRIVILEGES ON musaamin.* TO 'musaamin'@'localhost';
+FLUSH PRIVILEGES;
+exit
+````
+
+_IDENTIFIED BY means the password_
+
+
+
+
+
+	
+
+
+
+
+
 
 
 
