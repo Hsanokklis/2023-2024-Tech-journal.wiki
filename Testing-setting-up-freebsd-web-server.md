@@ -73,7 +73,7 @@ password: `lilo-stitch`
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/32d3252c-1575-4c0e-a738-127078fcf1f9)
 > 
 
-** Run `http://10.0.1.206` to test if the Apache web server is running** 
+**Run `http://10.0.1.206` to test if the Apache web server is running** 
 
 ### Configure VirtualHost for domain museadmin.my.id 
 
