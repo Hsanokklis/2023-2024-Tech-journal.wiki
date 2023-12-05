@@ -76,7 +76,7 @@ password: `lilo-stitch`
 
 
 
-### NOTES
+# NOTES
 
 **Go into root with `su -l`**
 
