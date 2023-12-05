@@ -112,6 +112,76 @@ password: `lilo-stitch`
 
 `museadmin.my.id` will change to `web.stitch.local`
 
+**Open the Apache configuration file** 
+* `nano /usr/local/etc/apache24/httpd.conf`
+
+
+**Enable the `ServerName` option and enter the server IP address.**
+* `ServerName 10.0.1.206` (this will be configured with a static IP) 
+
+**Add include vhosts at the bottom of configuration file** 
+* `Include etc/apache24/vhosts/*.conf`
+
+**Check for configuration errors**
+* `apachectl -t` 
+* if there is no mistake it will say `Syntax OK` 
+
+**Restart Apache**
+* `service apache24 restart`
+
+_Browse http://museadmin.my.id it will be `http://web.stitch.local` in the real one_ 
+
+
+### Install MySQL 
+
+* `pkg install mysql80-server`
+* `sysrc mysql_enable="YES"`
+* `service  mysql-server start`
+* `service  mysql-server status`
+   * if it works, it should be say `mysql is running ____`
+* `mysql_secure_installation`
+* `mysql -u root -p`
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
 
 
 
