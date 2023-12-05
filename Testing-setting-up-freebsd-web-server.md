@@ -1,1 +1,101 @@
-fggf
+Links used: 
+
+https://www.howtoforge.com/how-to-install-freebsd-120-on-zfs/
+
+Install Wordpress on Freebsd: https://musaamin.web.id/install-wordpress-with-apache-lets-encrypt-ssl-on-freebsd/
+
+Add user to the wheel group: https://www.cyberciti.biz/faq/howto-freebsd-add-a-user-to-wheel-group/
+
+*** 
+
+### Setup and Configure Free BSD
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/59069e92-debf-4000-aeeb-8601886ab8b2)
+
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5489f317-eb08-4041-9541-0ecb2a7354ac)
+
+> Install vs Live CD 
+> * Live CD is like a sample, you test it out before you actually do it and make changes to your hard drive.
+
+### **`set default keyboard`** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4adaae1b-d128-4435-b7fe-e8c4d2cddaf5)
+
+### **`Set hostname`**
+
+`fbsd-stitch`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b6af4750-4d92-4628-a35c-a6d17cf8c2af)
+
+### **`Select distribution`** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cc7f5d40-84cd-452f-85ea-42180afb5cf5)
+
+### **`Configure Network adapter`**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f53cda1a-c8c3-4894-b81e-81cc7c04f87a)
+
+### **`DNS Configuration`** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/adbf77e0-8a35-4778-9c69-75b71eda9f67)
+
+### **`Partitioning`**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ae37f034-1e36-481d-a39f-9945b13aa18f)
+
+### **`ZFS Configuration`** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6a8ecbd5-25fd-4fb5-9f73-331587255621)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8d9d4f03-9160-477b-b3d3-7a20d61e687f)
+
+password: `lilo-stitch` 
+
+*** 
+
+## Install Wordpress on Free BSD
+
+`pkg install apache24`
+
+`sysrc apache24_enable="YES"`
+
+`service apache24 start`
+
+**add stitch user to the wheel group**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/32d3252c-1575-4c0e-a738-127078fcf1f9)
+
+**Go into root with `su -l`**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1b915747-ad3b-4385-88e0-cc828d1e6e4f)
+
+
+`mysql -u root -p` to specify that it needs a password.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/25f2eff1-d860-4d7b-a124-89e90b408c9c)
+
+`pkg install wget`
+`pkg install nano` 
+
+Installing PHP stuff 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/bdf3c484-81df-4ae9-83bf-a48e2cacd357)
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
