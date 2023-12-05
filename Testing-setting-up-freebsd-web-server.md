@@ -66,6 +66,18 @@ password: `lilo-stitch`
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/32d3252c-1575-4c0e-a738-127078fcf1f9)
 
+
+
+
+
+
+
+
+
+
+
+### NOTES
+
 **Go into root with `su -l`**
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1b915747-ad3b-4385-88e0-cc828d1e6e4f)
