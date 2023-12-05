@@ -1,3 +1,7 @@
+## LOOKIE HERE
+
+**everywhere that is says museadmin.my.id will be web.stitch.local**
+
 Links used: 
 
 https://www.howtoforge.com/how-to-install-freebsd-120-on-zfs/
@@ -141,6 +145,38 @@ _Browse http://museadmin.my.id it will be `http://web.stitch.local` in the real 
    * if it works, it should be say `mysql is running ____`
 * `mysql_secure_installation`
 * `mysql -u root -p`
+
+### Install PHP 
+
+* `pkg install php82 mod_php82 php82-mysqli php82-mbstring php82-pecl-mcrypt php82-zlib php74-curl php82-opcache php82-xml php82-gd php82-zip`
+
+* `nano /usr/local/etc/apache24/Includes/php.conf`
+* Fill in the conf file with the code below ---> 
+
+```` 
+<IfModule dir_module>
+	DirectoryIndex index.php index.html
+	<FilesMatch "\.php$">
+		SetHandler application/x-httpd-php
+	</FilesMatch>
+	<FilesMatch "\.phps$">
+		SetHandler application/x-httpd-php-source
+	</FilesMatch>
+</IfModule>	
+
+````
+* `touch php.ini`
+* `cp /usr/local/etc/php.ini-production /usr/local/etc/php.ini-production.default`
+* `ln -s /usr/local/etc/php.ini-production /usr/local/etc/php.ini`
+* `service apache24 restart`
+
+* `touch info.php`
+* `echo "<?php phpinfo(); ?>" > /var/www/museadamin.my.id/info.php`
+
+_Make sure this works at http://museadmin.my.id/info.php_ 
+
+
+
 
 
 
