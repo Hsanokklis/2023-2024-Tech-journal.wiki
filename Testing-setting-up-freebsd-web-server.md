@@ -66,7 +66,65 @@ password: `lilo-stitch`
 
 **add stitch user to the wheel group**
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/32d3252c-1575-4c0e-a738-127078fcf1f9)
+> In order to ssh to the computer via my windows terminal I had to make the stitch user a root user since I could not ssh with the root account. 
+>
+> `pw group mod wheel -m stitch`
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/32d3252c-1575-4c0e-a738-127078fcf1f9)
+> 
+
+** Run `http://10.0.1.206` to test if the Apache web server is running** 
+
+### Configure VirtualHost for domain museadmin.my.id 
+
+**Create a folder for the document root** 
+* `mkdir -p /var/www/museadmin.my.id` 
+* `echo "hello world" > /var/www/museadmin.my.id/index.html`
+
+**Create a folder to store virtual host configuration files** 
+* `mkdir /usr/local/etc/apache24/vhosts`
+
+**Create a folder for Apache logs** 
+* `mkdir /var/log/apache`
+
+> Install nano via `pkg install nano`	
+
+**Create a virtual host configuration file.**
+* `nano /usr/local/etc/apache24/vhosts/museadmin.my.id.conf`
+
+**Fill in the virtual hosts configuration file.**
+
+````
+<VirtualHost *:80>
+    DocumentRoot /var/www/museadmin.my.id
+    ServerName _
+    # ServerAlias www.museadmin.my.id
+    ErrorLog /var/log/apache/museadmin.my.id_error.log
+    CustomLog  /var/log/apache/museadmin.my.id_access.log common
+    <Directory /var/www/musaamin.my.id>
+        Order allow,deny
+        Allow from all
+        Require all granted
+        AllowOverride All
+    </Directory>
+</VirtualHost> 
+````
+
+`museadmin.my.id` will change to `web.stitch.local`
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
