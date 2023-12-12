@@ -16,7 +16,7 @@ Metricbeat is a **lightweight shipper** that you can install on your servers to 
 Specifically, we will have Metricbeat ship metrics from System and Apache to Elasticsearch and then we can view in Kibana.
 
 **Lightweight shipper:** 
-* 
+* ur mom
 
 ## Step 1: Lab Prep
 
