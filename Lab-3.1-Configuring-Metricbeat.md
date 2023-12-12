@@ -97,7 +97,7 @@ In the side navigation, click **Discover**. To see the Metricbeat data **make su
 * A number of defined Metricbeat Dashboards are available
 * Find `[Metricbeat System] Overview ECS` - it should provide an overview of the system status
 
-**Submit a screenshot** 
+### **`Submit a screenshot`** 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a54392fc-1c9a-48a7-8515-067bcbd934e7)
 
@@ -106,11 +106,26 @@ In the side navigation, click **Discover**. To see the Metricbeat data **make su
 
 * Change Dashboard to `[Metricbeat Apache] Overview ECS` - it provides info on Apache
 
-**Submit a screenshot** 
+### **`Submit a screenshot`** 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5f2604b3-2ec7-4f7b-9910-c3315398cab7)
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0e85dacc-b77b-449d-9da3-c0b27846dfda)
+
+## Step 5: Metricbeat Analysis 
+
+**Go back to Discover and view the Metricbeat logs** 
+* Expand some of the entries and look at the metrics being provided 
+
+**`Find a "system" entry and make note of a metric that could be valuable to monitor and the value listed`**
+
+
+
+
+
+
+
+
 
 
 
