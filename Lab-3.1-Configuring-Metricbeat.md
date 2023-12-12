@@ -29,6 +29,12 @@ _We can use this as another service to get metrics from and view in Kiana_
 
 _browse to your server on port 80 - you should see the default Apache page_
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7031cc97-e26a-4662-9f26-4e5045799477)
+
+**Check your date/time on your Ubuntu server** 
+* `timedatectl` to make sure your timezone and time is correct (use `timedatectl` to adjust if needed) 
+
+
 
 
 
