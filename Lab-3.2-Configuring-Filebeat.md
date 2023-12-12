@@ -31,6 +31,11 @@ Filebeat is a **lightweight shipper** for forwarding and centralizing log data. 
    * change the localhost to the IP of your ELK server 
 
 > Filebeat also uses modules. In this case, the modules will identify and send to data from logs for different services. In our lab, we will again use "system" which sends "system" logs from /var/log including auth.log and syslog. And "apache" which sends the Apache log data from /var/log/apache2Filebeat also uses modules. In this case, the modules will identify and send to data from logs for different services. In our lab, we will again use "system" which sends "system" logs from /var/log including auth.log and syslog. And "apache" which sends the Apache log data from /var/log/apache2
+> * `sudo filebeat modules list` will show all the supported modules. 
+> * `sudo filebeat modules enable` command to specify apache and system
+> * `sudo filebeat test config -e` shows you config info and output should end with "Config OK"
+> * `sudo filebeat setup -e` to load the recommended index template for writing to Elasticsearch and deploy the sample dashboards for visualizing the data in Kibana.
+>  
 
 
 
