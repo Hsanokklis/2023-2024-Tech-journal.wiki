@@ -117,7 +117,41 @@ In the side navigation, click **Discover**. To see the Metricbeat data **make su
 **Go back to Discover and view the Metricbeat logs** 
 * Expand some of the entries and look at the metrics being provided 
 
-**`Find a "system" entry and make note of a metric that could be valuable to monitor and the value listed`**
+### **`Find a "system" entry and make note of a metric that could be valuable to monitor and the value listed`**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8cdb398b-44ac-4e1d-a190-077c9099e636)
+
+> `system.cpu.nice.norm.pct` metricbeat query is querying for the percentage of CPU time spent on processes with a "nice" priority, and the value is normalized, meaning it is adjusted to a common scale for easier comparison.
+
+### **Find an "apache" entry and make note of a metric that could be valuable to monitor and the value listed`**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8e7e1efd-6922-49a5-b91a-3602ab9fa41f)
+
+> _The Metricbeat query `apache.status.hostname:*` is used to filter and retrieve metrics related to Apache HTTP Server's status, specifically targeting metrics associated with a specific hostname.
+> 
+> _`apache.status.hostname:*` is looking for Apache server status metrics without restricting the search to a specific hostname. It aims to collect information about the performance and status of Apache servers across all available hostnames._
+
+**Click on the Search bar and start typing "system" to find the system metric you identified above.**
+
+* Create a search filter that displays log results for that metric
+
+**`Submit Screenshot`**
+
+
+**Click on the Search bar and start typing "apache" to find the apache metric you identified above.**
+
+* Create a search filter that displays log results for that metric
+
+**`Submit Screenshot`**
+
+
+
+
+
+
+
+
+
 
 
 
