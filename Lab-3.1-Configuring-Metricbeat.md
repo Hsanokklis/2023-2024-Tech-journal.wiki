@@ -1,6 +1,6 @@
 ## Helpful Info
 
-> The Public IPv4 address will change every new session. `Current IPv4 address in use: 35.173.187.32`
+> The Public IPv4 address will change every new session. `Current IPv4 address in use: 3.83.14.248`
 > 
 > to access your instance `ssh -i hannelore-elk-key.pem ubuntu@public key`
 > 
@@ -64,10 +64,66 @@ The various shippers belonging to the Beats family can be installed in exactly t
 
 * `sudo metricbeat modules list|more` 
    * will show all the supported modules.  You should see that "system" is enabled by default
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/16c7f006-3de1-443a-9562-fcf488456034)
+
 * `sudo metricbeat modules enable apache`
    *  will also enable the Apache module
 * `sudo metricbeat test config -e`
    *  shows you config info and output should end with **"Config OK"**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/81732394-47c5-4a3d-8234-feb92778e83d)
+
+
+**Use Metricbeat `setup` command to load the recommended index template for writing to Elasticsearch and deploy the sample dashboards for visualizing the data in Kibana.**
+
+* `sudo metricbeat setup -e`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ef34d691-d61f-4cca-bf75-ebeae678fc3a)
+
+
+## Step 4: Starting Metricbeat
+
+**Start metricbeat** 
+* `sudo service metricbeat start` 
+
+In the side navigation, click **Discover**. To see the Metricbeat data **make sure the predefined metricbeat-* index pattern is selected.** You should see logs from the Metricbeat Agent showing up.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/62155dd5-8ed1-4db5-8d26-86c46398b7f5)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/deff007f-6f8a-4f34-b4d3-b857f533becd)
+
+**In the side navigation, click Dashboard** 
+* A number of defined Metricbeat Dashboards are available
+* Find `[Metricbeat System] Overview ECS` - it should provide an overview of the system status
+
+**Submit a screenshot** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a54392fc-1c9a-48a7-8515-067bcbd934e7)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/75767037-fd33-49ab-af1b-fe0764d9e0f0)
+
+
+* Change Dashboard to `[Metricbeat Apache] Overview ECS` - it provides info on Apache
+
+**Submit a screenshot** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5f2604b3-2ec7-4f7b-9910-c3315398cab7)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0e85dacc-b77b-449d-9da3-c0b27846dfda)
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
