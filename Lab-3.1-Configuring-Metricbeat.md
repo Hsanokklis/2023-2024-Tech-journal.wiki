@@ -20,6 +20,17 @@ Specifically, we will have Metricbeat ship metrics from System and Apache to Ela
 
 ## Step 1: Lab Prep
 
+**Install Apache2 on the Ubuntu server** 
+
+_We can use this as another service to get metrics from and view in Kiana_ 
+
+* `sudo apt install apache2` 
+* `sudo systemctl start apache2` 
+
+_browse to your server on port 80 - you should see the default Apache page_
+
+
+
 
 
 
