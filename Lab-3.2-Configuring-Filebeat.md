@@ -10,3 +10,25 @@
 > * Start in this order: Elasticsearch, Logstash, Kibana
 
 ## Helpful Vocab 
+
+Filebeat is a **lightweight shipper** for forwarding and centralizing log data. Installed as an agent on your servers, Filebeat monitors the log files or locations that you specify, collects log events, and forwards them either to Elasticsearch or Logstash for indexing.  As with our Metricbeat lab - we will be forwarding them directly to Elasticsearch.
+
+**Lightweight Shipper** 
+* 
+
+## Configure Filebeat 
+
+* `sudo apt-get install filebeat` 
+
+> The filebeat config file is `filebeat.yml`.  It should be in `/etc/filebeat`
+
+**Edit `filebeat.yml`** 
+* In the Kibana section -->  
+   * uncomment hosts 
+   * change localhost to the IP of your ELK server
+
+* In the Output-Elasticsearch section --> 
+   * change the localhost to the IP of your ELK server 
+
+
+
