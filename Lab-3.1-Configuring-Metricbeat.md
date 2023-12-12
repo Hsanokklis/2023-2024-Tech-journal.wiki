@@ -43,6 +43,29 @@ The various shippers belonging to the Beats family can be installed in exactly t
 **Install Metricbeat** 
 * `sudo apt-get install metricbeat`
 
+## Step 3: Configure Metricbeat 
+
+> The metricbeat config file is `metricbeat.yml`.  It should be in `/etc/metricbeat`
+
+**Edit `metricbeat.yml`** 
+* In the Kibana section -->  
+   * uncomment hosts 
+   * change localhost to the IP of your ELK server 
+* In the Output-Elasticsearch section --> 
+   * change the localhost to the IP of your ELK server 
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
