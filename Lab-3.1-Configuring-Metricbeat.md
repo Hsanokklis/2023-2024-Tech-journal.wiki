@@ -51,8 +51,30 @@ The various shippers belonging to the Beats family can be installed in exactly t
 * In the Kibana section -->  
    * uncomment hosts 
    * change localhost to the IP of your ELK server 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/735f90d0-5085-4341-a791-670fb8f20bf1)
+
 * In the Output-Elasticsearch section --> 
    * change the localhost to the IP of your ELK server 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c4afe752-c0ad-407c-957d-
+3912ced8ed51)
+
+**Metricbeat uses modules to collect metrics.** Each module defines the basic logic for collecting data from a specific service.  In our lab, we will use **"system"** which collects basic system metrics (like uptime, cpu...) and apache which collects metrics on the apache service
+
+* `sudo metricbeat modules list|more` 
+   * will show all the supported modules.  You should see that "system" is enabled by default
+* `sudo metricbeat modules enable apache`
+   *  will also enable the Apache module
+* `sudo metricbeat test config -e`
+   *  shows you config info and output should end with **"Config OK"**
+
+
+
+
+
+
+
 
 
 
