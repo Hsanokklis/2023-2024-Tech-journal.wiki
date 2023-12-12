@@ -30,5 +30,7 @@ Filebeat is a **lightweight shipper** for forwarding and centralizing log data. 
 * In the Output-Elasticsearch section --> 
    * change the localhost to the IP of your ELK server 
 
+> Filebeat also uses modules. In this case, the modules will identify and send to data from logs for different services. In our lab, we will again use "system" which sends "system" logs from /var/log including auth.log and syslog. And "apache" which sends the Apache log data from /var/log/apache2Filebeat also uses modules. In this case, the modules will identify and send to data from logs for different services. In our lab, we will again use "system" which sends "system" logs from /var/log including auth.log and syslog. And "apache" which sends the Apache log data from /var/log/apache2
+
 
 
