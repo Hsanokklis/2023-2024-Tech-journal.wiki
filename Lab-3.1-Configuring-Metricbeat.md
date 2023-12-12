@@ -34,6 +34,18 @@ _browse to your server on port 80 - you should see the default Apache page_
 **Check your date/time on your Ubuntu server** 
 * `timedatectl` to make sure your timezone and time is correct (use `timedatectl` to adjust if needed) 
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0c7b836c-c0b8-483c-85b0-5d18cc77cc88)
+
+## Step 2: Installing Beats 
+
+The various shippers belonging to the Beats family can be installed in exactly the same way as we installed the other Elastic Stack components.
+
+**Install Metricbeat** 
+* `sudo apt-get install metricbeat`
+
+
+
+
 
 
 
