@@ -79,7 +79,7 @@ In the side navigation, click **Discover**. To see the filebeat data **make sure
 
 1. Open a new terminal on your workstation/laptop.  Use ssh to login and logout to your Ubuntu server.  Include some bad passwords to generate failed logins
 
-2. Open a browser on your workstation and make some connections to the Ubuntu web server
+2. Open a browser on your workstation and make some connections to the Ubuntu web server (via `http://public-ip:80`)
 
 3. Go back to Discover and view the Filebeat logs
 
@@ -88,6 +88,11 @@ In the side navigation, click **Discover**. To see the filebeat data **make sure
 * Create a search filter that displays log results for failed logins
 
 ### **`Submit a screenshot`** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/91202c41-e2f0-4e03-9d77-fd05d8af55b1)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b3ec1845-39f7-4d7c-bf90-7625dd07c327)
+
 
 5. Create another search filter that lets you **find the apache logs** from your browser connections based on your workstation IP
 
