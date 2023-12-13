@@ -8,6 +8,8 @@
 > 
 > When next login your system make sure to start everything again
 > * Start in this order: Elasticsearch, Logstash, Kibana
+>
+> To get to the kibana dashboard type `http://public-ip:5601` into your browser
 
 ## Helpful Vocab!
 
@@ -88,6 +90,8 @@ The various shippers belonging to the Beats family can be installed in exactly t
 * `sudo service metricbeat start` 
 
 In the side navigation, click **Discover**. To see the Metricbeat data **make sure the predefined metricbeat-* index pattern is selected.** You should see logs from the Metricbeat Agent showing up.
+
+### **`SUBMIT Screenshot of metricbeat data`**
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/62155dd5-8ed1-4db5-8d26-86c46398b7f5)
 
