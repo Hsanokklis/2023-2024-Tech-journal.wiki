@@ -89,19 +89,29 @@ In the side navigation, click **Discover**. To see the filebeat data **make sure
 
 ### **`Submit a screenshot`** 
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/91202c41-e2f0-4e03-9d77-fd05d8af55b1)
+`event.action: ssh_login AND event.outcome: "failure" AND user.name:"hannelore"`
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b3ec1845-39f7-4d7c-bf90-7625dd07c327)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a76b3d82-0ace-45d0-b40f-4318d74538aa)
+
+_Failures from using the username hannelore when trying to ssh instead of ubuntu_
 
 
 5. Create another search filter that lets you **find the apache logs** from your browser connections based on your workstation IP
 
 ### **`Submit a screenshot`** 
 
+I found that I could search by `message` or source IP address which was (184.171.147.147)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/550304c2-af2f-4ee5-b9e9-1d281bf183cd)
+
 6. Go back to dashboard 
   * Find a dashboard that displays details on the SSH logins
 
 ### **`Submit a screenshot`** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/029c0022-3052-4570-b8b4-c9fc72452c22)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6f425505-4474-489a-ba2e-262eec32d2b2)
 
 
 
