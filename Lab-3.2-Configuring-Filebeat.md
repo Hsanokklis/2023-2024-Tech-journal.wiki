@@ -61,7 +61,7 @@ In the side navigation, click **Discover**. To see the filebeat data **make sure
 **In the side navigation, click Dashboard** 
 * Find one relevent to apache
 
-###**`Submit a screenshot`**
+### **`Submit a screenshot`**
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/42c5a5d8-682a-4926-bd6c-b6dbc310a5d9)
 
