@@ -87,16 +87,16 @@ In the side navigation, click **Discover**. To see the filebeat data **make sure
 
 * Create a search filter that displays log results for failed logins
 
-###**`Submit a screenshot`** 
+### **`Submit a screenshot`** 
 
 5. Create another search filter that lets you **find the apache logs** from your browser connections based on your workstation IP
 
-###**`Submit a screenshot`** 
+### **`Submit a screenshot`** 
 
 6. Go back to dashboard 
   * Find a dashboard that displays details on the SSH logins
 
-###**`Submit a screenshot`** 
+### **`Submit a screenshot`** 
 
 
 
