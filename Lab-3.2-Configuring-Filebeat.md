@@ -58,6 +58,55 @@ In the side navigation, click **Discover**. To see the filebeat data **make sure
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f5c45ab7-7983-462f-a0bc-2cc1e5c68ca6)
 
+**In the side navigation, click Dashboard** 
+* Find one relevent to apache
+
+###**`Submit a screenshot`**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/42c5a5d8-682a-4926-bd6c-b6dbc310a5d9)
+
+`[Metricbeat Apache] Overview ECS`
+
+* Find one relevant to System 
+
+### **`Submit a screenshot`**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b9bcf2d0-4c01-4aa5-8235-69e11d7d7292)
+
+`[Metricbeat System] Overview ECS`
+
+## Step 3: Filebeat Analysis 
+
+1. Open a new terminal on your workstation/laptop.  Use ssh to login and logout to your Ubuntu server.  Include some bad passwords to generate failed logins
+
+2. Open a browser on your workstation and make some connections to the Ubuntu web server
+
+3. Go back to Discover and view the Filebeat logs
+
+4. Click on the Search bar and explore options to find the successful and failed SSH logins.
+
+* Create a search filter that displays log results for failed logins
+
+###**`Submit a screenshot`** 
+
+5. Create another search filter that lets you **find the apache logs** from your browser connections based on your workstation IP
+
+###**`Submit a screenshot`** 
+
+6. Go back to dashboard 
+  * Find a dashboard that displays details on the SSH logins
+
+###**`Submit a screenshot`** 
+
+
+
+
+
+
+
+
+
+
 
 
 
