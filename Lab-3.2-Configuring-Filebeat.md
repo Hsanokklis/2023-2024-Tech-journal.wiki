@@ -71,9 +71,9 @@ In the side navigation, click **Discover**. To see the filebeat data **make sure
 
 ### **`Submit a screenshot`**
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b9bcf2d0-4c01-4aa5-8235-69e11d7d7292)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d1b038c2-fd10-4bab-8d8f-85ef251d78b1)
 
-`[Metricbeat System] Overview ECS`
+`[Filebeat System] SSH login attempts ECS`
 
 ## Step 3: Filebeat Analysis 
 
