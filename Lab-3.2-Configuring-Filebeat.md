@@ -63,9 +63,9 @@ In the side navigation, click **Discover**. To see the filebeat data **make sure
 
 ### **`Submit a screenshot`**
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/42c5a5d8-682a-4926-bd6c-b6dbc310a5d9)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/530962fd-b5e5-44b7-b410-6ec346793e73)
 
-`[Metricbeat Apache] Overview ECS`
+`[Filebeat Apache] Access and error logs ECS`
 
 * Find one relevant to System 
 
