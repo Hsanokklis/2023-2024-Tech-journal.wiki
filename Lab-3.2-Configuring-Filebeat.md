@@ -1,6 +1,6 @@
 ## Helpful Info
 
-> The Public IPv4 address will change every new session. `Current IPv4 address in use: 3.83.14.248`
+> The Public IPv4 address will change every new session. `Current IPv4 address in use: 54.159.208.77`
 > 
 > to access your instance `ssh -i hannelore-elk-key.pem ubuntu@public key`
 > 
@@ -8,6 +8,9 @@
 > 
 > When next login your system make sure to start everything again
 > * Start in this order: Elasticsearch, Logstash, Kibana
+> 
+> To get to the kibana dashboard type `http://public-ip:5601` into your browser
+
 
 ## Helpful Vocab 
 
@@ -16,7 +19,7 @@ Filebeat is a **lightweight shipper** for forwarding and centralizing log data. 
 **Lightweight Shipper** 
 * 
 
-## Configure Filebeat 
+## Step 1: Configure Filebeat 
 
 * `sudo apt-get install filebeat` 
 
@@ -30,12 +33,41 @@ Filebeat is a **lightweight shipper** for forwarding and centralizing log data. 
 * In the Output-Elasticsearch section --> 
    * change the localhost to the IP of your ELK server 
 
-> Filebeat also uses modules. In this case, the modules will identify and send to data from logs for different services. In our lab, we will again use "system" which sends "system" logs from /var/log including auth.log and syslog. And "apache" which sends the Apache log data from /var/log/apache2Filebeat also uses modules. In this case, the modules will identify and send to data from logs for different services. In our lab, we will again use "system" which sends "system" logs from /var/log including auth.log and syslog. And "apache" which sends the Apache log data from /var/log/apache2
-> * `sudo filebeat modules list` will show all the supported modules. 
-> * `sudo filebeat modules enable` command to specify apache and system
-> * `sudo filebeat test config -e` shows you config info and output should end with "Config OK"
-> * `sudo filebeat setup -e` to load the recommended index template for writing to Elasticsearch and deploy the sample dashboards for visualizing the data in Kibana.
->  
+Filebeat also uses modules. In this case, the modules will identify and send to data from logs for different services. In our lab, we will again use "system" which sends "system" logs from /var/log including auth.log and syslog. And "apache" which sends the Apache log data from /var/log/apache2Filebeat also uses modules. 
+
+In this case, the modules will identify and send to data from logs for different services. In our lab, we will again use "system" which sends "system" logs from /var/log including auth.log and syslog. And "apache" which sends the Apache log data from /var/log/apache2
+
+* `sudo filebeat modules list` will show all the supported modules. 
+* `sudo filebeat modules enable` command to specify apache and system
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b5be7370-8e11-4c98-ad9d-160a7beed045)
+
+* `sudo filebeat test config -e` shows you config info and output should end with "Config OK"
+* `sudo filebeat setup -e` to load the recommended index template for writing to Elasticsearch and deploy the sample dashboards for visualizing the data in Kibana.
+
+## Step 2: Starting Filebeat 
+
+**Start Filebeat** 
+* `sudo service metricbeat start` 
+
+In the side navigation, click **Discover**. To see the filebeat data **make sure the predefined filebeat-* index pattern is selected.** You should see logs from the filebeat Agent showing up.
+
+### **`SUBMIT Screenshot of filebeat data`**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2dd533d4-aacb-4d00-93e9-02dcf56d2736)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f5c45ab7-7983-462f-a0bc-2cc1e5c68ca6)
+
+
+
+
+
+
+
+
+
+ 
+
 
 
 
