@@ -137,8 +137,63 @@ output {
 }
 ````
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9bfac09e-1dd7-450b-b76d-2615862ba6cb)
+
 **To verify your configuration, run the following command:** 
 * `bin/logstash -f first-pipeline.conf --config.test_and_exit`
+
+> The `--config.test_and_exit` option parses your configuration file and reports any errors.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/87502027-a968-462b-8e93-ab68993bd083)
+
+### **Configure Filebeat to send Test Log to Logstash**
+
+_We will create a test filebeat YAML file to use for this sample_
+
+**Open a new terminal window (we will want Filebeat and Logstash in separate Windows)**
+
+**Create a new file in /etc/filebeat called `test-filebeat.yml`  with the following lines. Make sure `paths` points to the example Apache log file, `logstash-tutorial.log`, that you downloaded earlier (NOTE - if you copy/paste please make sure that indentations are correct!):**
+
+````
+filebeat.inputs:
+- type: log
+  paths:
+    - /path/to/file/logstash-tutorial.log 
+Links to an external site.
+output.logstash:
+  hosts: ["your_server_IP:5044"]
+````
+### **Start Logstash and Filebeat to send and parse the test log**
+
+**Starting Logstash** 
+
+For the test, from the Logstash terminal, start Logstash with the following command:
+* bin/logstash -f first-pipeline.conf --config.reload.automatic
+
+The `--config.reload.automatic` option enables automatic config reloading so that you don’t have to stop and restart Logstash every time you modify the configuration file.
+
+As Logstash starts up, you might see one or more warning messages about Logstash ignoring the `pipelines.yml` file. You can safely ignore this warning. The pipelines.yml file is used for running [multiple pipelinesLinks to an external site.](https://www.elastic.co/guide/en/logstash/7.10/multiple-pipelines.html) in a single Logstash instance. For the examples shown here, you are running a single pipeline.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
