@@ -1,6 +1,6 @@
 ## Helpful Info
 
-> The Public IPv4 address will change every new session. `Current IPv4 address in use: 54.90.47.13`
+> The Public IPv4 address will change every new session. `Current IPv4 address in use: 44.210.139.23`
 > 
 > to access your instance `ssh -i hannelore-elk-key.pem ubuntu@public key`
 > 
@@ -35,6 +35,92 @@ It also seems we might need some more memory in our AWS instances as we add to o
 * Restart your server/instance and you should be in good shape!
 
 ## Step 1: Configuring a Basic Pipeline
+
+_First, let’s test the Logstash installation by running the most basic Logstash pipeline._ 
+
+A Logstash pipeline has two required elements, `input` and `output`, and one optional element, `filter`. The input plugins consume data from a source, the filter plugins modify the data as you specify, and the output plugins write the data to a destination.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/056f1528-e46d-4136-ab92-4833108ac19a)
+
+**To test your Logstash installation, run the most basic Logstash pipeline. For example:**
+
+````
+cd /usr/share/logstash
+bin/logstash -e 'input { stdin { } } output { stdout {} }'
+````
+
+_The -e flag enables you to specify a configuration directly from the command line. Specifying configurations at the command line lets you quickly test configurations without having to edit a file between iterations. The pipeline in the example takes input from the standard input, `stdin`, and moves that input to the standard output, `stdout`, in a structured format._ 
+
+After starting Logstash, wait until you see `Pipeline Started-`The stdin plugin is now waiting for input" or `Successfully started API Endpoint` and then enter `hello world` at the command prompt:
+
+````
+hello world
+
+{
+"@version" => "1",
+"@timestamp" => 2020-12-07T15:00:35.568Z,
+"host" => "agelk",
+"message" => "hello world"
+}
+````
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/29f5426a-67c7-4c71-9b87-ba54e177b850)
+
+
+Logstash adds timestamp and IP address information to the message. Exit Logstash by issuing a `CTRL-D` command in the shell where Logstash is running.
+
+**Congratulations!** You’ve created and run a basic Logstash pipeline. Next, you learn how to create a more realistic pipeline.
+
+### **`Submit Screenshot of basic pipeline`**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e7114070-6020-4b2b-a6db-89c59d6aa4ba)
+
+## Step 2: Basic File Parsing with Logstash
+
+1. Download some sample data for testing
+
+* cd /root or /home/user 
+* wget https://download.elastic.co/demos/logstash/gettingstarted/logstash-tutorial.log.gz
+* gunzip logstash-tutorial.log.gz
+
+_This is a sample Apache access log we will use for testing_ 
+
+**Next, you create a Logstash configuration pipeline that uses the Beats input plugin to receive events from Beats.**
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
