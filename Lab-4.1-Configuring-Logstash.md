@@ -115,6 +115,13 @@ beats {
     }
 ````
 
+You’ll configure Logstash to write to Elasticsearch later. For now, you can add the following line to the `output` section so that the output is printed to stdout when you run Logstash:
+
+`stdout { codec => rubydebug }`
+
+
+
+
 
 
 
