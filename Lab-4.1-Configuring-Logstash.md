@@ -77,7 +77,7 @@ Logstash adds timestamp and IP address information to the message. Exit Logstash
 
 ## Step 2: Basic File Parsing with Logstash
 
-1. Download some sample data for testing
+**Download some sample data for testing**
 
 * cd /root or /home/user 
 * wget https://download.elastic.co/demos/logstash/gettingstarted/logstash-tutorial.log.gz
@@ -86,6 +86,45 @@ Logstash adds timestamp and IP address information to the message. Exit Logstash
 _This is a sample Apache access log we will use for testing_ 
 
 **Next, you create a Logstash configuration pipeline that uses the Beats input plugin to receive events from Beats.**
+
+The following text represents the skeleton of a configuration pipeline:
+
+````
+# The # character at the beginning of a line indicates a comment. Use
+# comments to describe your configuration.
+input {
+}
+# The filter part of this file is commented out to indicate that it is
+# optional.
+# filter {
+#
+# }
+output {
+}
+````
+
+_This skeleton is non-functional, because the input and output sections don’t have any valid options defined._
+
+**To get started, copy and paste the skeleton configuration pipeline into a file named `first-pipeline.conf` in your home Logstash directory (/usr/share/logstash).**
+
+**Next, configure your Logstash instance to use the Beats input plugin by adding the following lines to the `input section of the `first-pipeline.conf` file:**
+
+````
+beats {
+        port => "5044"
+    }
+````
+
+
+
+
+
+
+
+
+
+
+
 
 
 
