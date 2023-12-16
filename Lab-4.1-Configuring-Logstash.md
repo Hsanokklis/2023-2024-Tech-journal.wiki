@@ -119,6 +119,34 @@ You’ll configure Logstash to write to Elasticsearch later. For now, you can ad
 
 `stdout { codec => rubydebug }`
 
+**When you’re done, the contents of `first-pipeline.conf` should look like this:**
+
+````
+input {
+    beats {
+        port => "5044"
+    }
+}
+# The filter part of this file is commented out to indicate that it is
+# optional.
+# filter {
+#
+# }
+output {
+    stdout { codec => rubydebug }
+}
+````
+
+**To verify your configuration, run the following command:** 
+* `bin/logstash -f first-pipeline.conf --config.test_and_exit`
+
+
+
+
+
+
+
+
 
 
 
