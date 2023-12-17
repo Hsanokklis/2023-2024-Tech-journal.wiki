@@ -13,9 +13,15 @@
 
 ## Helpful Vocab!
 
-`Logstash pipeline`
+Auditbeat is another Elastic Beat - and is a lightweight shipper that you can install on your servers to audit the activities of users and processes on your Linux systems. You can also use Auditbeat to detect changes to critical files, like binaries and configuration files, and identify potential security policy violations.
 
-A Logstash pipeline has two required elements, `input` and `output`, and one optional element, `filter`. The input plugins consume data from a source, the filter plugins modify the data as you specify, and the output plugins write the data to a destination.
+`lightweight shipper`
+
+a component that is used to collect and ship logs or audit data to Elasticsearch for analysis and visualization
+
+##
+
+
 
 
 
