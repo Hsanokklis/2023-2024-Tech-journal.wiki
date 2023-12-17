@@ -19,7 +19,11 @@ Auditbeat is another Elastic Beat - and is a lightweight shipper that you can in
 
 * a component that is used to collect and ship logs or audit data to Elasticsearch for analysis and visualization
 
-##
+***  
+
+_For this lab, instead of having Auditbeat outputting directly to Elasticsearch, you will configure to output to Logstash which will then send to Elasticsearch._
+
+
 
 
 
