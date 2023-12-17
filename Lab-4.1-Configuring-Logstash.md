@@ -13,6 +13,14 @@
 
 ## Helpful Vocab!
 
+`Logstash pipeline`
+
+A Logstash pipeline has two required elements, `input` and `output`, and one optional element, `filter`. The input plugins consume data from a source, the filter plugins modify the data as you specify, and the output plugins write the data to a destination.
+
+
+
+
+
 
 ## Lab-Prep 
 
