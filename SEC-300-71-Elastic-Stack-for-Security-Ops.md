@@ -16,3 +16,5 @@
 ### [[Lab 4.1 Configuring Logstash]] 
 
 ### [[Lab 4.2 Auditbeat with Logstash]]
+
+### [[Lab 5.1 Auditbeat Kibana Dashboards]]
