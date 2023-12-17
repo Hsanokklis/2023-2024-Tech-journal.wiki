@@ -94,6 +94,21 @@ auditbeat setup -e \
 
 
 
+> TROUBLESHOOTING: My Auditbeat was failing to start upon sudo systemctl start auditbeat. 
+> 
+> I ran `sudo auditbeat test config` to check if the configuration was correct, and it said that there were no outputs defined in the config file (which was weird since I defined the logstash output the day before while I was working on this). 
+> 
+> I realized that I only left the hosts line uncommneted so I uncommented the 2 lines above as well.
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d02a8985-73ef-47e3-897e-b41b683941e7)
+>
+> I ran the config command again and it said that the hosts I put could not be mapped to. I commneted out the middle line and starting auditbeat worked! 
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6c6c4d74-ad2d-4bbd-9329-14fd4db9098d)
+
+
+
+
 
   
 
