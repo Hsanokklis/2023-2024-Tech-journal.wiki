@@ -49,6 +49,10 @@ _For this lab, instead of having Auditbeat outputting directly to Elasticsearch,
    * **Comment** out the Elasticsearch output (output.elasticsearch and hosts lines)
    * **Uncomment** the Logstash output (output.logstash and update hosts line to have your server IP)
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0e6a4c74-014c-4fad-a316-123552595f44)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/de1e7ac9-86d9-4140-937d-b810dd3ac0e5)
+
 **Step 3: Build the auditbeat index in Elasticsearch** 
 
 **Step 4: Load the Auditbeat Dashboards in Kibana**
