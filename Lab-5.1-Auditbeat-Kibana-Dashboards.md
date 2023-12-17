@@ -57,6 +57,45 @@ _For this lab, you will utilize the Auditbeat Dashboards to find evidence of act
 
 ### Data Identification
 
+From Kibana - go to Dashboards - and explore the Auditbeat Dashboards.  Find the correct Dashboard and locate evidence of the actions that you took:
+
+**Screenshot of dashboard and entry showing that 7zip package was added** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7b0040f6-db7e-4eb6-9642-dbd360b9d694)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/37607225-4c02-47f6-ade4-de92df48694c)
+
+**Screenshot of “filtered” dashboard showing the New User (user_added)**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c0c2d8d8-6b38-4394-97df-b880b1dee2f3)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/814831f7-4be1-4b3e-acf9-844e87b51a26)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/dd0c20e4-c525-49ff-8a80-701f29482e24)
+
+**Screenshot of dashboard showing successful login**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5fae124d-b05a-4ab1-95c2-c33e6d17ce30)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/eec71240-dc6b-4f3f-8c56-f8f16f864b11)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0276595b-e1d3-4953-a7d0-e3ece209726a)
+
+**Screenshot of filtered dashboard showing curl and nslookup network connections by your new user**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/377e4692-d471-4633-86c0-f044da0b3356)
+
+_curl_
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/626c85df-5fb5-4bd2-8fac-f246f871db7c)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/89dbdbfb-94c2-4127-88a9-6e7fbbf18f8b)
+
+_nslookup_
+
+
+
+
 
 
 
