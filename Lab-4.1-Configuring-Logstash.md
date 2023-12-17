@@ -459,7 +459,7 @@ Try a test query to Elasticsearch based on the fields created by the grok filter
 
 _83.149.9.216 is an IP found in the sample Apache logs - so should yield results._
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8daa2bda-cb49-401c-a4bd-40b197efa403)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/06e0b838-1cf9-4a80-96e0-1dcf6cea7be9)
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ef641ad2-03e6-4f02-936c-d1f823a68324)
 
@@ -474,6 +474,20 @@ _83.149.9.216 is an IP found in the sample Apache logs - so should yield results
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/10c89aa7-b98a-4d1d-8c5f-4d784b0c63ee)
 
 _Searching for data entries with the `geo.city_name` of `Moscow`_ 
+
+### **`Submit Screenshot of ElasticSearch results`**
+
+**You can also explore the Filebeat data in Kibana:**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8f8be7e3-0310-4abf-96fc-e95a5a92e9ee)
+
+_Under Discover-Filebeat, you should be able to query for the recent logs from your logstash-tutorial.log file._
+
+### **`Submit Screenshot of Kibana Entries`**
+
+
+
+
 
 
 
