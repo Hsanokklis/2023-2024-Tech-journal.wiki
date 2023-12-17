@@ -37,6 +37,28 @@ _For this lab, instead of having Auditbeat outputting directly to Elasticsearch,
 * If logstash is still running in a terminal, the CTRL-C to stop
 * use `sudo systemctl start logstash`
 
+## Lab 
+
+**Step 1: Installing auditbeat** 
+
+
+**Step 2: Configuring auditbeat for logstash** 
+
+**Step 3: Build the auditbeat index in Elasticsearch** 
+
+**Step 4: Load the Auditbeat Dashboards in Kibana**
+
+**Step 5: Start the Auditbeat service** 
+
+**Step 6: Create some events** 
+
+**Step 7: View the process and file info in Kibana** 
+
+**Step 8: Find the info directly in Elasticsearch**
+
+**Step 9: Generate the options below and submit screenshots**
+
+
 
 
   
