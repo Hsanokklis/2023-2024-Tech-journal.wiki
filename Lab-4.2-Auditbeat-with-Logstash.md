@@ -78,22 +78,6 @@ auditbeat setup -e \
 
 * `sudo systemctl start auditbeat` 
 
-**Step 6: Create some events** 
-* cd to `/etc`
-* create a new file using nano
-
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/787caaed-d941-4e64-a73a-faa73d632904)
-
-**Step 7: View the process and file info in Kibana** 
-
-
-
-**Step 8: Find the info directly in Elasticsearch**
-
-**Step 9: Generate the options below and submit screenshots**
-
-
-
 > TROUBLESHOOTING: My Auditbeat was failing to start upon sudo systemctl start auditbeat. 
 > 
 > I ran `sudo auditbeat test config` to check if the configuration was correct, and it said that there were no outputs defined in the config file (which was weird since I defined the logstash output the day before while I was working on this). 
@@ -105,6 +89,35 @@ auditbeat setup -e \
 > I ran the config command again and it said that the hosts I put could not be mapped to. I commneted out the middle line and starting auditbeat worked! 
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6c6c4d74-ad2d-4bbd-9329-14fd4db9098d)
+
+
+**Step 6: Create some events** 
+* cd to `/etc`
+* create a new file using nano
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/787caaed-d941-4e64-a73a-faa73d632904)
+
+**Step 7: View the process and file info in Kibana** 
+
+> TROUBLESHOOTING: The auditbeat data was till not showing up in Kibana
+> 
+> I ran the command ` auditbeat test output` to check that I can actually use the output in the config file and I got an error 
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c68181a2-97eb-4856-aa2a-8e93717e7f1a)
+> 
+> I went into the logstash sample config file and input the host 
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d794f906-96e4-4a54-85cf-ed773b9e12b4)
+> 
+> The problem ended up being that I didn't define my private IP host in my first-pipeline.conf file because I had copy pasted from the lab and forgot to add that back in.
+
+
+
+
+
+**Step 8: Find the info directly in Elasticsearch**
+
+**Step 9: Generate the options below and submit screenshots**
 
 
 
