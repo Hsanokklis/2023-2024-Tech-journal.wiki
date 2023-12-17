@@ -31,6 +31,9 @@ _For this lab, instead of having Auditbeat outputting directly to Elasticsearch,
 
 * `cp` your `first-pipeline.conf` file to `/etc/logstash/conf.d`
   * logstash will include any files with *.conf in that folder  (and therefore start the tcp/5044 beats listener)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3fcab8e4-8af2-4a2d-b940-78f718fe974a)
+
 * If logstash is still running in a terminal, the CTRL-C to stop
 * use `sudo systemctl start logstash`
 
