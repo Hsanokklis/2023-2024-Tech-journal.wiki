@@ -457,14 +457,26 @@ Try a test query to Elasticsearch based on the fields created by the grok filter
 > 
 > Use: `curl -XGET 172.31.87.23:9200/filebeat-7.17.15-2023.12.12-000001/_search?pretty&q=clientip:83.149.9.216`
 
-
 _83.149.9.216 is an IP found in the sample Apache logs - so should yield results._
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8daa2bda-cb49-401c-a4bd-40b197efa403)
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ef641ad2-03e6-4f02-936c-d1f823a68324)
+
+
 **Try another search for the geographic information derived from the IP address.** 
 
-`curl -XGET '172.31.87.23:9200/filebeat-7.17.15-2023.12.12-000001/_search?pretty&q=geoip.city_name:Buffalo'`
+`curl -XGET '172.31.87.23:9200/filebeat-7.17.15-2023.12.12-000001/_search?pretty&q=geoip.city_name:Moscow'`
+
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/623c419d-1edc-491c-87ad-99961cb4819e)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/10c89aa7-b98a-4d1d-8c5f-4d784b0c63ee)
+
+_Searching for data entries with the `geo.city_name` of `Moscow`_ 
+
+
+
 
 
 
