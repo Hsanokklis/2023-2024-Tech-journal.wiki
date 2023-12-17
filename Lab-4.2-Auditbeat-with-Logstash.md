@@ -53,15 +53,40 @@ _For this lab, instead of having Auditbeat outputting directly to Elasticsearch,
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/de1e7ac9-86d9-4140-937d-b810dd3ac0e5)
 
-**Step 3: Build the auditbeat index in Elasticsearch** 
+**Step 3: Build the auditbeat index in Elasticsearch**
+ 
+A connection to Elasticsearch is required to build the index. As logstash is the enabled output, you need to temporarily disable that output and enable Elasticsearch by using the `-E` option from the command line.
+
+* `auditbeat setup --index-management -E output.logstash.enabled=false -E 'output.elasticsearch.hosts=["your_ip_address:9200"]'`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/61b480be-75ed-4d38-a027-cdef9d1f9c36)
 
 **Step 4: Load the Auditbeat Dashboards in Kibana**
 
+* To load dashboards when the Logstash output is enabled, you need to temporarily disable the Logstash output and enable Elasticsearch.
+
+````
+auditbeat setup -e \
+  -E output.logstash.enabled=false \
+  -E output.elasticsearch.hosts=['your_ip_address:9200'] \
+  -E output.elasticsearch.username=auditbeat_internal \
+  -E setup.kibana.host=your_ip_address:5601
+````
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5e36e19c-0b71-4f79-8aca-a2537289505d)
+
 **Step 5: Start the Auditbeat service** 
 
+* `sudo systemctl start auditbeat` 
+
 **Step 6: Create some events** 
+* cd to `/etc`
+* create a new file using nano
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/787caaed-d941-4e64-a73a-faa73d632904)
 
 **Step 7: View the process and file info in Kibana** 
+
+
 
 **Step 8: Find the info directly in Elasticsearch**
 
