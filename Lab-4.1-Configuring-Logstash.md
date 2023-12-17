@@ -323,6 +323,9 @@ After Logstash applies the grok pattern, the events will have the following JSON
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f672290b-977d-43f8-a37d-c809314a5b81)
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/218ebcbd-b209-4424-b218-eb2ff2b0a75f)
+
+
 ### **Enhancing Your Data with the Geoip Filter Plugin** 
 
 In addition to parsing log data for better searches, filter plugins can derive supplementary information from existing data. As an example, the [geoipLinks to an external site.](https://www.elastic.co/guide/en/logstash/7.10/plugins-filters-geoip.html) plugin looks up IP addresses, derives geographic location information from the addresses, and adds that location information to the logs.
