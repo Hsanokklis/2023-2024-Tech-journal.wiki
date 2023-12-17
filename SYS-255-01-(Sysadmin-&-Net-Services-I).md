@@ -22,9 +22,5 @@
 
 [[Module 12: Automation]] 
 
-[[Module 13: Advanced File Transfer]] 
-
-[[Module 14: Troubleshooting and Review]] 
-
-[[Module 15: Final Project]]
+[[ Final Project]]
 
