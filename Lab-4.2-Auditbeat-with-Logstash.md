@@ -17,7 +17,7 @@ Auditbeat is another Elastic Beat - and is a lightweight shipper that you can in
 
 `lightweight shipper`
 
-a component that is used to collect and ship logs or audit data to Elasticsearch for analysis and visualization
+* a component that is used to collect and ship logs or audit data to Elasticsearch for analysis and visualization
 
 ##
 
