@@ -123,7 +123,24 @@ _I made a file called `feet.txt` and it shows up in the logs!_
 
 **Step 8: Find the info directly in Elasticsearch**
 
-**Step 9: Generate the options below and submit screenshots**
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1d7db60a-5ccf-4503-9043-8ba6aaaf6177)
+
+### **`Submit Screenshot of searching in elasticserach`**
+
+**Step 9: Generate some other actions and submit screenshots**
+
+* Add user `greg`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/50cdb363-9721-4d55-b7ab-b3c4a7568b9e)
+
+* cat /etc/passwd
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/248b3f3e-b9ff-4b17-a217-8205a181f5aa)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c665194b-9a98-419a-a5b6-c3577f3ac575)
+
+
+
 
 
 
