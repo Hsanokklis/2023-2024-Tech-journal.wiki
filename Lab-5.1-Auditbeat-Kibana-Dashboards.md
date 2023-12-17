@@ -101,15 +101,15 @@ File Integrity Monitoring (FIM) is a critical cybersecurity operations practice.
 * You will see a number of paths that are being monitored such as “bin”, “sbin”, “etc”
 
 **Explore the Auditbeat File Integrity Monitor Dashboard**
-* You should see some events based on changes to files in /etc
-* However, what about the change you made to /etc/ssh/sshd_config?
+* You should see some events based on changes to files in `/etc`
+* However, what about the change you made to `/etc/ssh/sshd_config`?
   * It is not there because by default, Auditbeat FIM does not include child folders (it is non-recursive)
 * Okay - lets make some changes to our filesystem and to Auditbeat to enhance monitoring
-   * It is possible to load the file_integrity module within auditbeat.yml multiple times so that different folders can have different settings
-   * Comment out /etc in the existing “paths:” section
+   * It is possible to load the `file_integrity` module within `auditbeat.yml` multiple times so that different folders can have different settings
+   * Comment out `/etc` in the existing `“paths:”` section
    * At the end of the existing “- module: file_integrity” section - and before the “-module: system” section.
-      * Add another “-module: file_integrity” section
-      * Include in “paths:” /etc and /home/the_name_of_user_you_created
+      * Add another `“-module: file_integrity”` section
+      * Include in “paths:” `/etc` and `/home/the_name_of_user_you_created`
       * After the paths (and should have the same indentation as paths) add recursive:  true
 * Restart auditbeat and make sure it is running
 * Add some files to /home/your_user
