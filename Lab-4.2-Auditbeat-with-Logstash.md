@@ -41,8 +41,13 @@ _For this lab, instead of having Auditbeat outputting directly to Elasticsearch,
 
 **Step 1: Installing auditbeat** 
 
+* sudo apt-get install auditbeat
 
 **Step 2: Configuring auditbeat for logstash** 
+
+* edit the /etc/auditbeat.yml file to
+   * **Comment** out the Elasticsearch output (output.elasticsearch and hosts lines)
+   * **Uncomment** the Logstash output (output.logstash and update hosts line to have your server IP)
 
 **Step 3: Build the auditbeat index in Elasticsearch** 
 
