@@ -23,6 +23,25 @@ Auditbeat is another Elastic Beat - and is a lightweight shipper that you can in
 
 _For this lab, instead of having Auditbeat outputting directly to Elasticsearch, you will configure to output to Logstash which will then send to Elasticsearch._
 
+### Pre-Lab: Add first-pipeline.conf to logstash service startup
+
+**In Lab 4-1, you were running logstash in a terminal window (and it may still be running if you just moved on from Lab 4-1)**
+
+**To have logstash read your config file at startup, it needs to be copied to the /etc/logstash/conf.d directory**
+
+* `cp` your `first-pipeline.conf` file to `/etc/logstash/conf.d`
+  * logstash will include any files with *.conf in that folder  (and therefore start the tcp/5044 beats listener)
+* If logstash is still running in a terminal, the CTRL-C to stop
+* use `sudo systemctl start logstash`
+
+
+
+  
+
+
+
+
+
 
 
 
