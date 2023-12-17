@@ -113,9 +113,13 @@ auditbeat setup -e \
 > 
 > The problem ended up being that I didn't define my private IP host in my first-pipeline.conf file because I had copy pasted from the lab and forgot to add that back in.
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5c4d3714-09f1-4836-93cd-6213f7a740dc)
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6be811a9-374d-408f-b869-eeea23e81dda)
 
+_I made a file called `feet.txt` and it shows up in the logs!_
 
+### **`Submit Screenshot of the file creation in the logs`**
 
 **Step 8: Find the info directly in Elasticsearch**
 
