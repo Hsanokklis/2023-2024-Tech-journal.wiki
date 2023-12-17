@@ -93,6 +93,44 @@ _curl_
 
 _nslookup_
 
+## Step 2 - Exploring Auditbeat File Integrity Monitoring
+
+File Integrity Monitoring (FIM) is a critical cybersecurity operations practice.  Many cybersecurity regulations require FIM to be in place on any systems hosting or processing sensitive data.  Auditbeat includes the ability to due FIM and has a corresponding Kibana Dashboard
+
+**Take a look at /etc/auditbeat/auditbeat.yml - and the section labeled “module: file_integrity”**
+* You will see a number of paths that are being monitored such as “bin”, “sbin”, “etc”
+
+**Explore the Auditbeat File Integrity Monitor Dashboard**
+* You should see some events based on changes to files in /etc
+* However, what about the change you made to /etc/ssh/sshd_config?
+  * It is not there because by default, Auditbeat FIM does not include child folders (it is non-recursive)
+* Okay - lets make some changes to our filesystem and to Auditbeat to enhance monitoring
+   * It is possible to load the file_integrity module within auditbeat.yml multiple times so that different folders can have different settings
+   * Comment out /etc in the existing “paths:” section
+   * At the end of the existing “- module: file_integrity” section - and before the “-module: system” section.
+      * Add another “-module: file_integrity” section
+      * Include in “paths:” /etc and /home/the_name_of_user_you_created
+      * After the paths (and should have the same indentation as paths) add recursive:  true
+* Restart auditbeat and make sure it is running
+* Add some files to /home/your_user
+* Make some changes to those files
+* Also - edit your /etc/ssh/sshd_config file and change PassowrdAuthentication back to no and save
+* View the Auditbeat File Integrity Dashboard - and you should see your activities!
+
+### **`Screenshots: Grab some screenshots of the File Integrity Dashboard showing your changes`** 
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
