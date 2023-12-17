@@ -89,6 +89,8 @@ auditbeat setup -e \
 > I ran the config command again and it said that the hosts I put could not be mapped to. I commneted out the middle line and starting auditbeat worked! 
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6c6c4d74-ad2d-4bbd-9329-14fd4db9098d)
+> 
+> **So once I changed that it worked!**
 
 
 **Step 6: Create some events** 
