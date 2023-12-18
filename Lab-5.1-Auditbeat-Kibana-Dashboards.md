@@ -111,6 +111,9 @@ File Integrity Monitoring (FIM) is a critical cybersecurity operations practice.
       * Add another `“-module: file_integrity”` section
       * Include in “paths:” `/etc` and `/home/the_name_of_user_you_created`
       * After the paths (and should have the same indentation as paths) add recursive:  true
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4bd08ca8-c759-475d-bce8-1fe37428ed5b)
+
 * Restart auditbeat and make sure it is running
 * Add some files to /home/your_user
 * Make some changes to those files
@@ -118,6 +121,8 @@ File Integrity Monitoring (FIM) is a critical cybersecurity operations practice.
 * View the Auditbeat File Integrity Dashboard - and you should see your activities!
 
 ### **`Screenshots: Grab some screenshots of the File Integrity Dashboard showing your changes`** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/61d518c1-502f-402c-bb1a-97c519c376ae)
 
 
 
