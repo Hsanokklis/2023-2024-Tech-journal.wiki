@@ -1,8 +1,8 @@
 What to expect from this class? 
 
-Internet applications run on the Application layer of the OSI model. In order to secure information that is stored and shared over these application we need to learn how to secure certain protocols and systems.
+Internet applications run on the application layer of the OSI model. In order to secure the information that is stored and shared over these application we need to learn how to secure certain protocols and systems.
 
-How to secure web servers and communication between web applications
+* Learning how to secure web servers and communication between web applications
 * Creating base applications 
 * Assessments, quizzes, class activities and participation is counted 
 * quizzes are before assessments -- assessments are practical 
