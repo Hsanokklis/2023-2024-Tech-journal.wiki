@@ -1,4 +1,6 @@
-Internet applications run on the application layer of the OSI model. In order to secure the information that is stored and shared across these applications we need to learn how to secure certain protocols and systems. In this class we explore securing web applications using a practical and hands on approach. 
+Internet applications run on the application layer of the OSI model. In order to secure the information that is stored and shared across these applications we need to learn how to secure certain protocols and systems. In this class we explore securing web applications using a practical and hands on approach. The focus of the class will be on the Presentation and Session layers of the OSI model. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cea1e455-ba17-4669-a5f3-7cbc2120d039)
 
 * Learning how to secure web servers and communication between web applications
 * Creating base applications 
