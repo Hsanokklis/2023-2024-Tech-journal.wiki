@@ -1,5 +1,6 @@
 https://www.learnpython.org/
 
+[Python Notes](https://drive.google.com/file/d/1Dd5UhkCAYzoSihrv_kFXXB-F1l9Z5RP2/view?usp=sharing)
 ## [[Python Programming Glossary]]
 
 ## [[Python Institute]]
