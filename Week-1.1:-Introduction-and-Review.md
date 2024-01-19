@@ -6,4 +6,3 @@
 
 ### [[Class Assignment: Initial Access]]
 
-### [[Week 1 WebApp Notes: HTML]] 
