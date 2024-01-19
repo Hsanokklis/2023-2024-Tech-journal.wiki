@@ -15,17 +15,20 @@ Hyper Text Markup Language (HTML) is the formatting language for the web that is
 
 _Sources:_ 
 
-* https://www.w3schools.com/html/html_intro.asp
-* https://www.yourhtmlsource.com/accessibility/html4explained.html#:~:text=They%20released%20HTML%204.,browsers%20that%20support%20it%20fully.
-* https://webfoundation.org/about/vision/history-of-the-web/
-* https://www.washington.edu/accesscomputing/webd2/student/unit1/module3/html_history.html#:~:text=The%20first%20version%20of%20HTML,HTML%20as%20an%20XML%20language.
+* _https://www.w3schools.com/html/html_intro.asp_
+* _https://www.yourhtmlsource.com/accessibility/html4explained.html#:~:text=They%20released%20HTML%204.,browsers%20that%20support%20it%20fully._
+* _https://webfoundation.org/about/vision/history-of-the-web/_
+* _https://www.washington.edu/accesscomputing/webd2/student/unit1/module3/html_history.html#:~:text=The%20first%20version%20of%20HTML,HTML%20as%20an%20XML%20language._
 
 
-Q 3: What is an URI: How are they used on the modern web
-	A Uniform Resource Identifier (URI), is used to identify each resource on the web with a unique identifier. There are 2 types of URIs: Uniform Resource Locators (URLs) and Uniform Resource Names (URNs). URLs are used to identify and locate web pages. A URI identifies a resource but does not guarantee that you have access to it, whereas a URL identifies the resources queried and can tell you if you have access to the resources or where it is located. URLs begin with the protocol being used to access resources (such as HTTP, or FTP) and they use protocols such as DNS to find resources based on the IP address associated with a domain name. Unlike URLs, URNs are location independent, meaning that if a resource is changed, the URN link won’t change with it, it will always go to the same location. Without the use of URI, URL and URN we wouldn’t be able to identify and access any web pages in a quick and efficient way. 
-Sources: 
-https://www.techtarget.com/whatis/definition/URI-Uniform-Resource-Identifier
-https://auth0.com/blog/url-uri-urn-differences/
+### **Q 3: What is an URI: How are they used on the modern web** 
+
+	A Uniform Resource Identifier (URI), is used to identify each resource on the web with a unique identifier. There are 2 types of URIs: Uniform Resource Locators (URLs) and Uniform Resource Names (URNs). URLs are used to identify and locate web pages. A URI identifies a resource but does not guarantee that you have access to it, whereas a URL identifies the resources queried and can tell you if you have access to the resources or where it is located. URLs begin with the protocol being used to access resources (such as HTTP, or FTP) and they use protocols such as DNS to find resources based on the IP address associated with a domain name. Unlike URLs, URNs are location independent, meaning that if a resource is changed, the URN link won’t change with it, it will always go to the same location. Without the use of URI, URL and URN we wouldn’t be able to identify and access any web pages in a quick and efficient way.
+ 
+_Sources:_
+ 
+* _https://www.techtarget.com/whatis/definition/URI-Uniform-Resource-Identifier_
+* _https://auth0.com/blog/url-uri-urn-differences/_
 
 
 
