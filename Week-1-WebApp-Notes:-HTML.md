@@ -10,7 +10,7 @@
 
 **Basic HTML Template**
 
-````
+```
 <!DOCTYPE html>
 <html>
 <head>
