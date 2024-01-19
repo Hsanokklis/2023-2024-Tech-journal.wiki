@@ -4,11 +4,12 @@
 
 **What is a Web Page?**
 * Static Web pages are text files containing HTML 
-* Server-side code is executed before it is snet to the browser 
+* Server-side code is executed before it is sent to the browser 
 * HTML describes and defines the content of a webpage
        * <title>, <body> , <header>, <footer>, <article>, <section>, <p>, <div>, <span>, <img> 
 
 **Basic HTML Template**
+
 
 ```
 <!DOCTYPE html>
