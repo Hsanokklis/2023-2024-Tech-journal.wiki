@@ -1,5 +1,7 @@
-History and Foundation of the Web:
-Q 1: Who founded the "web" and when?  What was the intent?
+## **History and Foundation of the Web:**
+
+### **Q 1: Who founded the "web" and when?  What was the intent?**
+
 British Computer Scientist Sir Tim Berners-Lee invented the web. He worked as a software engineer at CERN in Switzerland, where he collaborated with scientists from all over the world. Since scientists were from all over the world, and needed to be able to share information effectively, Berners-Lee decided he would make the web to allow for ease of communication/sharing of information for the scientists who worked at CERN. His first proposal for the Web was rejected in 1989, but he was allowed to continue his work, and thus finished his creation of the Web in 1990. In 1991, access to the web was given to people outside of CERN and has since dramatically changed into the Internet that we know and use daily. 
 Sources: 
 https://webfoundation.org/about/vision/history-of-the-web/
