@@ -31,3 +31,22 @@ WEBPAGE STUFF GOES HERE
 * Stuff in the body is what the user interacts with 
 * You do NOT need to format your HTML code (indentation), but you should since its good practice 
 * Make sure you close all your tags!
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3caaf426-15a4-4d7d-97cb-c2ae1b30a8b9)
+
+
+**Helpful examples of tags to use:**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/07c995ef-3202-4b36-978e-320f18fdcb96)
+
+### Using VIM 
+
+* Unix-based text editor 
+* Two Modes --> 
+   *  INSERT: Type `i` and you can edit the file, using the `arrow keys` to naviagte 
+   * Command: Hit `ESC` and then `:` to enter commands 
+       * `:w` writes (saves) file 
+       * `:wq` writes (saves) and quits file 
+       * `:q!` quits without saving
+
+
