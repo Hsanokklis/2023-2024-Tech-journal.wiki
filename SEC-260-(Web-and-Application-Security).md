@@ -9,7 +9,7 @@ Internet applications run on the application layer of the OSI model. In order to
 
 ### [[Infrastructure Notes]]
 
-### [[Week 1: Introduction and Review]]
+### [[Week 1.1: Introduction and Review]]
 
 ### [[Week 1.2: HTML and VI]]
 
