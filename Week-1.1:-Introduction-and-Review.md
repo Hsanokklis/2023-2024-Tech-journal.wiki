@@ -2,6 +2,8 @@
 
 ### [[Week 1 WebApp Notes]]
 
+### [[Week 1 Reading]]
+
 ### [[Assignment: Who founded the web?]]
 
 ### [[Class Assignment: Initial Access]]
