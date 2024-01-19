@@ -31,14 +31,12 @@ _Sources:_
 * _https://auth0.com/blog/url-uri-urn-differences/_
 
 
+### **Q 4: What is HTTP: At a high level- describe how it works**
 
-
-
-
-Q 4: What is HTTP: At a high level- describe how it works
 The HyperText Transfer Protocol(HTTP) is an application layer protocol that is used to transfer information between networked devices. It is specifically used to load web pages using hypertext links. It works by sending requests to a server for a specific piece of information (ex: a web page) and receiving a response. The request contains the HTTP version type, a URL, an HTTP method, a HTTP request header and HTTP request body. The HTTP method is a verb (GET/POST) that indicates the action the HTTP expects from the server. A GET request means that HTTP wants information back from the server, whereas a POST request means that the client is giving the server information (like a username/password). HTTP request headers contain data that is necessary to complete the request like what browser the client is using and what is being requested. The request body has the information being submitted to the web server. After the request is made, the server sends back a response packet that contains an HTTP status code (which normally will tell you if the request is successful or not), an HTTP response header, and a HTTP body. Using HTTP, we are able to efficiently load pages on the Internet! 
-Sources: 
-https://www.cloudflare.com/learning/ddos/glossary/hypertext-transfer-protocol-http/
+
+_Sources:_ 
+* _https://www.cloudflare.com/learning/ddos/glossary/hypertext-transfer-protocol-http/_
 
 
 
