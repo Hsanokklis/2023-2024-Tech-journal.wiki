@@ -1,7 +1,5 @@
 ### HTML and VI Basics: 1/19/2024
 
-[Link to Presentation on HTML and VI Basics](https://docs.google.com/presentation/d/1nn0RsrhONnJ4YD1DShUe5fPnCS042Cmr/edit?usp=drive_link&ouid=103915834794071318516&rtpof=true&sd=true)
-
 **What is a Web Page?**
 * Static Web pages are text files containing HTML 
 * Server-side code is executed before it is sent to the browser 
