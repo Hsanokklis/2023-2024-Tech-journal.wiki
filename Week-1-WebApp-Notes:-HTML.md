@@ -49,4 +49,9 @@ WEBPAGE STUFF GOES HERE
        * `:wq` writes (saves) and quits file 
        * `:q!` quits without saving
 
+**Helpful Links:**
+
+https://www.redhat.com/sysadmin/introduction-vi-editor
+
+https://www.cs.colostate.edu/helpdocs/vi.html
 
