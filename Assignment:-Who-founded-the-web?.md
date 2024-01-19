@@ -3,17 +3,22 @@
 ### **Q 1: Who founded the "web" and when?  What was the intent?**
 
 British Computer Scientist Sir Tim Berners-Lee invented the web. He worked as a software engineer at CERN in Switzerland, where he collaborated with scientists from all over the world. Since scientists were from all over the world, and needed to be able to share information effectively, Berners-Lee decided he would make the web to allow for ease of communication/sharing of information for the scientists who worked at CERN. His first proposal for the Web was rejected in 1989, but he was allowed to continue his work, and thus finished his creation of the Web in 1990. In 1991, access to the web was given to people outside of CERN and has since dramatically changed into the Internet that we know and use daily. 
-Sources: 
-https://webfoundation.org/about/vision/history-of-the-web/
+
+_Sources:_
+
+* _https://webfoundation.org/about/vision/history-of-the-web/_
 
 
-Q 2: What's HTML: What it is, its history, and importance.
+### **Q 2: What's HTML: What it is, its history, and importance.**
+
 Hyper Text Markup Language (HTML) is the formatting language for the web that is used to create web pages. It contains elements that tell the browser how to display and structure the web page content. Tim Burners-Lee created it along with URI and HTTP, as part of the foundation of the Web. The first version of HTML was written in 1993 and there have since been many more versions created as the Web has developed. In the 2000’s, HTML 4.01 became the standard and was the most widely used version at the time. Now browsers still support this version, but HTML5 is the new standard most web pages use. Without HTML we would not have readable web pages, rather just a jumbled mess of text and images. 
-Sources: 
-https://www.w3schools.com/html/html_intro.asp
-https://www.yourhtmlsource.com/accessibility/html4explained.html#:~:text=They%20released%20HTML%204.,browsers%20that%20support%20it%20fully.
-https://webfoundation.org/about/vision/history-of-the-web/
-https://www.washington.edu/accesscomputing/webd2/student/unit1/module3/html_history.html#:~:text=The%20first%20version%20of%20HTML,HTML%20as%20an%20XML%20language.
+
+_Sources:_ 
+
+* https://www.w3schools.com/html/html_intro.asp
+* https://www.yourhtmlsource.com/accessibility/html4explained.html#:~:text=They%20released%20HTML%204.,browsers%20that%20support%20it%20fully.
+* https://webfoundation.org/about/vision/history-of-the-web/
+* https://www.washington.edu/accesscomputing/webd2/student/unit1/module3/html_history.html#:~:text=The%20first%20version%20of%20HTML,HTML%20as%20an%20XML%20language.
 
 
 Q 3: What is an URI: How are they used on the modern web
