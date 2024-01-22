@@ -1,3 +1,6 @@
+This course is an extension of the [[SYS 255 01 (Sysadmin & Net Services I)]] Course taken in the Fall 23 semester. In this course we will be expanding upon the System Administration Skills we leaned in SYS-255. 
+
+
 [[Module 1: SYS-265 Course Overview and Lab Prep]] 
 
 [[Module 2: Network Management]] 
