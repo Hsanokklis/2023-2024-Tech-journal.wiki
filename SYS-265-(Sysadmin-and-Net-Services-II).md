@@ -12,6 +12,8 @@ This course is an extension of the [[SYS 255 01 (Sysadmin & Net Services I)]] Co
 * DevOps and Agile Operations 
 * Troubleshooting
 
+[SYS-265 Course Syllabus](https://docs.google.com/document/d/13ThhlFmuugUcV8UBhBHReBdHw5IAL5e6Yztv4ZdnC1U/edit?usp=sharing)
+
 ***
 
 [[SYS-265: Infrastructure Notes]] 
