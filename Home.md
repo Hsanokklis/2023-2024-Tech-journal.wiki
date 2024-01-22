@@ -1,6 +1,6 @@
 # Hannelore's Tech Journal FA2023 - SP2024
 
-Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes from Champlain College's SYS-255 class. Some material may be copied from my notes, textbooks, online sources, and Champlain College's materials. Copying from this or any of my wikis is discouraged due to your risk of committing plagiarism and copyright issues.
+_Disclaimer: Some material may be copied from my notes, textbooks, online sources, and Champlain College's materials. Copying from this or any of my wikis is discouraged due to your risk of committing plagiarism and copyright issues._
 
 ## [[Glossary]] 
 ## [[Helpful Links]]
