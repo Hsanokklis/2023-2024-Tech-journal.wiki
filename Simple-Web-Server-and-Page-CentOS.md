@@ -54,6 +54,15 @@ _This is the default root directory of the web server, which you will use freque
 
 ### Deliverable-3: Screenshot of a browser rendering your web page
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9f112431-827d-4187-8298-0cf9b681bf6f)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/135cbd1f-44ca-4a1e-8f32-7ab729d1c8d6)
+
+_all the elements are in a marquee tag, so they move across the screen in different directions_
+
+
+
+
 
 
 
