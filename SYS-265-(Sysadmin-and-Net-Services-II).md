@@ -14,6 +14,8 @@ This course is an extension of the [[SYS 255 01 (Sysadmin & Net Services I)]] Co
 
 ***
 
+[[SYS-265: Infrastructure Notes]] 
+
 [[Module 1: SYS-265 Course Overview and Lab Prep]] 
 
 [[Module 2: Network Management]] 
