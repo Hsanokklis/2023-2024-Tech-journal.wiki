@@ -1,6 +1,6 @@
 This course is an extension of the [[SYS 255 01 (Sysadmin & Net Services I)]] Course taken in the Fall 23 semester. In this course we will be expanding upon the System Administration Skills we leaned in SYS-255. The course incorporates 1-2 week sprints within group projects to give us experience with professional workplace work methods.  
 
-We will be focusing on: 
+**Course Topics Include:**
 * AAA and Cross Platform Authentication
 * Containerization
 * High Availability/Failover
@@ -11,6 +11,8 @@ We will be focusing on:
 * DNS, Mail, Web Services
 * DevOps and Agile Operations 
 * Troubleshooting
+
+***
 
 [[Module 1: SYS-265 Course Overview and Lab Prep]] 
 
