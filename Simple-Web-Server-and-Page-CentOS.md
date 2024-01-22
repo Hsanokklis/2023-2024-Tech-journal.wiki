@@ -94,6 +94,20 @@ _all the elements are in a marquee tag, so they move across the screen in differ
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ee54360f-4eaf-49f6-9f55-14b7456d700c)
 
 
+* Changing the extension:  `mv index.html index.php`
+
+### Deliverable-4: Screenshot of a browser rendering your web page with PHP added
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/26078b00-3cf1-4d71-be07-ef83ba81ac7b)
+
+**Personalizing Your Page**
+
+Resource: https://www.w3schools.com/html/
+
+
+
+
+
 
 
 
