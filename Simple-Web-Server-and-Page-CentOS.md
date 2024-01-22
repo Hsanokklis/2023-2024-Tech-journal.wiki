@@ -61,6 +61,41 @@ _This is the default root directory of the web server, which you will use freque
 _all the elements are in a marquee tag, so they move across the screen in different directions_
 
 
+**Adding PHP**
+
+*  Install PHP with: `yum install php php-common php-cli php-curl`
+* Test PHP: `php -v`
+* Restart httpd: `systemctl restart httpd`
+* Testing httpd: `systemctl status httpd`
+* Edit `index.html` with the following content:
+
+```
+<?php
+
+     echo("<p>Some server side code here</p> <br>"); 
+    // Variables start with $
+    $var1 = "Your Name";
+    $var2 = "First Page";
+
+?>
+
+<html>
+ <head>
+   <title>
+       <?php  echo $var2;  ?>
+   </title>
+ </head>
+ <body>
+   First Page of <?php echo $var1;  ?>
+ </body>
+</html>
+```
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ee54360f-4eaf-49f6-9f55-14b7456d700c)
+
+
+
+
 
 
 
