@@ -1,5 +1,6 @@
 > ### Lab Specifications
 > We are using `rocky` for this lab
+> 
 > HTML Color codes: https://www.html-color-codes.info/color-names/
 
 ## **HTTPD on CentOS**
