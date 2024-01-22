@@ -7,9 +7,9 @@ Internet applications run on the application layer of the OSI model. In order to
 * Assessments, quizzes, class activities and participation is counted 
 * quizzes are before assessments -- assessments are practical 
 
-### [[Infrastructure Notes]]
+[[SEC-260: Infrastructure Notes]]
 
-### [[Week 1.1: Introduction and Review]]
+[[Week 1.1: Introduction and Review]]
 
-### [[Week 1.2: HTML and VI]]
+[[Week 1.2: HTML and VI]]
 
