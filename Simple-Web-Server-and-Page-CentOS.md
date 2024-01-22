@@ -1,6 +1,6 @@
 > ### Lab Specifications
 > We are using `rocky` for this lab
-> 
+> HTML Color codes: https://www.html-color-codes.info/color-names/
 
 ## **HTTPD on CentOS**
 
@@ -40,6 +40,27 @@ Type `ip addr` to see if you have an IP - write down IP for later. `ping -c1 goo
 ### Deliverable-2: Submit screen capture of Apache Test Page
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/bda98e9e-b7d5-4eef-a21e-b1c3de444027)
+
+**Basic HTML Page**
+
+* Go to "/var/www/html" as root in Rocky
+
+_This is the default root directory of the web server, which you will use frequently!_
+
+* Use vi to create a file called index.html. Also once done, you'll need save the file before anything html can be seen!
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/704d4152-4723-4b48-81d6-ea44c2e9d643)
+
+### Deliverable-3: Screenshot of a browser rendering your web page
+
+
+
+
+
+
+
+
+
 
 
 
