@@ -104,6 +104,11 @@ _all the elements are in a marquee tag, so they move across the screen in differ
 
 Resource: https://www.w3schools.com/html/
 
+### Deliverable-5: Screenshot of a browser rendering your personalized web page
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ae730fb0-0186-47f0-84c8-c6329a2d0a38)
+
+
 
 
 
