@@ -26,6 +26,20 @@ The internet hosts thousands of different data types.
 * HTTP tags each object being transported through the Web with a data format label called a `MIME Type`.  
 * Multipurpose Internet Mail Extension `MIME` was originally created to solve problems encountered in moving messages between different electronic mail systems, but worked so well that HTTP adopted it. 
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3e019329-26c4-46fb-a825-4ca29831868e)
+
+MIME type includes 
+
+* Primary Object Type/specific subtype 
+   * In the image above `image` is the primary object and `jpeg` is the specific subtype. 
+
+**URIs** 
+
+Each web server resource has a name, so clients can point out what resources they are interested in. The server resource name is called a uniform resource identifier. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3aed488f-8ca5-4144-98e9-882085f85e64)
+
+
 
  
 
