@@ -12,6 +12,11 @@
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c164ad83-d554-40f4-b2fa-1ecf2212c153)
 
+_I removed 80/tcp just for good measure_
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3d952a65-fe04-46c7-a18b-301f5b28e371)
+
+
 Web page working on port 8008 
 
 > I had to specify the port when looking it up in the browser because the browser will automatically default to port 80 because it doesn't know what port you are looking to use. 
