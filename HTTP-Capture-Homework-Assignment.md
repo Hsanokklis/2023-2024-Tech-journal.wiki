@@ -20,3 +20,8 @@ Server IP: 151.101.2.132
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/dca99826-5a94-435b-93a8-5e12e125e089)
 
 
+I am not able to view the HTML of this webpage since http://apache.org is redirected to https://apache.org, which mean the HTML is encrypted and I am not able to view it. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e39cbf74-6ea2-440e-9a0e-f2770392443f)
+
+
