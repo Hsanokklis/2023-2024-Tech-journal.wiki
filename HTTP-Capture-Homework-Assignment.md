@@ -24,4 +24,6 @@ I am not able to view the HTML of this webpage since http://apache.org is redire
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e39cbf74-6ea2-440e-9a0e-f2770392443f)
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7aa9b7a0-d28f-46ae-8fc5-8ffe27615bdd)
+
 
