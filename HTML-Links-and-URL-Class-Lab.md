@@ -45,5 +45,11 @@ stuff goes here
 
 
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a9d22999-bd71-47fb-a91c-6990b3c152a0)
+
+
+
+
+
 
 
