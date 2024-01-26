@@ -57,5 +57,17 @@ _Everything after the GET method is a header_
 
 _Everything after the 200 OK status is a header. DOCTYPE starts the content_
 
+**HEAD Method**
+
+* HEAD is identical to GET, except the server does not return the content in the HTTP response. 
+* When you send a HEAD request, it means that you are only interested in the response code and the HTTP headers, not the document itself. 
+* with this method the browser can: 
+  * check is a document has been modified, for caching purposes 
+  * Can check if the document exists at all 
+* **Usage**: 
+  * If you have a lot of links on your website, you can periodically send HEAD requests to all of them to check for broken links 
+  * This works much faster than using GET 
+
+
 
 
