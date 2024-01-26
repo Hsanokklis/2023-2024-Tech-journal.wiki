@@ -45,7 +45,19 @@ stuff goes here
 
 
 
+### Tree command of `html` directory 
+
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a9d22999-bd71-47fb-a91c-6990b3c152a0)
+
+### Absolute Links 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/379d1496-88fc-4282-b5de-f9ed3491a683)
+
+### Relative Links 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f9ddeb22-4f02-4d6f-a076-431b675cbea7)
+
+
 
 
 
