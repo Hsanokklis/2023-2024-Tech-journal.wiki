@@ -68,6 +68,37 @@ _Everything after the 200 OK status is a header. DOCTYPE starts the content_
   * If you have a lot of links on your website, you can periodically send HEAD requests to all of them to check for broken links 
   * This works much faster than using GET 
 
+**Response Headers Host** 
+
+* HTTP Request is sent to a specific IP address, but since most servers are capable of hosting multiple websites under the same IP, they must know which domain name the browser is looking for. 
+
+
+**Response Headers User Agent** 
+
+* This header can carry several pieces of information such as 
+   * browser name and version 
+   * operating system name and version 
+   * default language 
+* This is how websites can collect certain general information about their surfers systems
+* EX- can detect if the surfer is using a cell phone browser and redirect them to a mobile version of their website 
+
+**Request Header Accept-Language**
+* What language the client requests
+
+**Request Header Accept-Encoding**
+* Whether the client support g-zip compression of HTML 
+
+**Request Header IF-Modified-Since**
+* If a page is cached on client, it will ask server if it has been modified since date 
+* If not changed, server sends a 304 Not-Modified instead of page 
+
+**Request Header Referrer**
+* Tells server what page you are coming from 
+
+
+
+
+
 
 
 
