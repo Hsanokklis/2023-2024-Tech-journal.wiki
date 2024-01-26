@@ -13,5 +13,5 @@
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5d2d5f64-6859-4968-bb89-c7f90ff87a7f)
 
-*The **entity body** or **message body** (or just plain body), is simply an option chuck of data. 
+* The **entity body** or **message body** (or just plain body), is simply an option chuck of data. 
      * Unlike the start line and headers, the body can contain text or binary or can be empty. 
