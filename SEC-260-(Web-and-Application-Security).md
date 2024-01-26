@@ -15,3 +15,5 @@ Internet applications run on the application layer of the OSI model. In order to
 
 [[Week 2.1 Web Resources and Paths]] 
 
+[[Week 2.2 HTTP Methods, Status, and Headers]] 
+
