@@ -19,6 +19,7 @@ Web servers host web resources (a source of web content).
 
 Resources don't have to be static files 
 * they can be software programs that generate content on demand 
+   * live image from a camera, trade stocks, search real estate databases, buy gifts from online stores
 
 **Media Types** 
 
@@ -38,6 +39,8 @@ MIME type includes
 Each web server resource has a name, so clients can point out what resources they are interested in. The server resource name is called a uniform resource identifier. 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3aed488f-8ca5-4144-98e9-882085f85e64)
+
+
 
 
 
