@@ -34,4 +34,28 @@
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4ea15279-becf-4e52-a913-6f1ec276b449)
 
+* The method begins the start line of requests i.e tells the server what to do. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0043ddad-a4fb-4f3f-b4c5-2a2397e559c4)
+
+**Response Start Lines: Status Codes** 
+ 
+* Response status codes tells the client what happens
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/28d09a2a-5322-4a24-b1ff-b28355bd94d2)
+
+
+**HTTP Request Header** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/85543474-09ae-47ef-bd72-cb1d8072db1f)
+
+_Everything after the GET method is a header_ 
+
+**HTTP Response Header** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/92ea6daa-f520-4ab5-9f4f-678421c56352)
+
+_Everything after the 200 OK status is a header. DOCTYPE starts the content_
+
+
 
