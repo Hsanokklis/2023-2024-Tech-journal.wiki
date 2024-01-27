@@ -102,6 +102,26 @@ and DNS of 10.0.5.2 (your fw01 LAN interface).
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3a0a6b39-6f16-4ec7-a3c8-574430a6bd4b)
 
+**`Add your user to the local administrator's group`**
+* `click on user` 
+* `member of` 
+* `add` 
+* `WKS01-HANNELORE\ADMINISTATORS
+* `Log out and back in w/ new local admin!`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/56eba1a3-6b3b-47d8-9095-b0266954b078)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cb4e7ae8-0a2d-4112-be73-6ac6a6d49e51)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8a1c970d-5729-42be-9193-525512c69d39)
+
+
+
+
+
+
+
+
 
 
 
