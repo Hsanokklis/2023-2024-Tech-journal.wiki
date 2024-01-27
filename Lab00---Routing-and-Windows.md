@@ -35,13 +35,13 @@ WAN) as well as introduce Server 2019 Desktop and Core and the systems required 
 > * We are not using IPv6 on WAN nor LAN
 > * We are not using the firewall for DHCP on the LAN
 
-**Select Option 1 to assign interfaces** 
+### **Select Option 1 to assign interfaces** 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/791122a0-6f77-4ffe-a4ef-d2c592a177c4)
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7a94a7c4-8ffb-4faa-8773-76181a94648a)
 
-**Select Option 2 to Assign interface IP addresses** 
+### **Select Option 2 to Assign interface IP addresses** 
 
 **`WAN`** 
 
@@ -59,7 +59,7 @@ WAN) as well as introduce Server 2019 Desktop and Core and the systems required 
 
 ## Configure Virtual Network Settings for `wks01`
 
-**Switch Network adapter to LAN** 
+### **Switch Network adapter to LAN** 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/db22221f-1880-48de-976c-4016784a4bbe)
 
@@ -75,7 +75,7 @@ WAN) as well as introduce Server 2019 Desktop and Core and the systems required 
 and DNS of 10.0.5.2 (your fw01 LAN interface).
 > * Give your system a hostname of wks01-yourname.
 
-**`Rename the PC`** 
+### **Rename the PC** 
 * `settings` 
 * `View PC name` 
 * `Rename your PC`
@@ -87,6 +87,17 @@ and DNS of 10.0.5.2 (your fw01 LAN interface).
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/bb33da2d-caa7-42b4-93bb-a1607702738b)
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/883dba54-a096-4bc0-aef3-1c3924ef24f6)
+
+### **Make a local admin user**
+
+> Link to [instructions](https://drive.google.com/file/d/1et3kZwT2NgcCHZELpMZvRSLGCbkB_arC/view?usp=drive_link)
+
+**`open lusrmgr.msc`** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/031e10fb-e9c0-41ee-a100-42378d201fe8)
+
+
+
 
 
 
