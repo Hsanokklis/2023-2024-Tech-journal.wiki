@@ -9,21 +9,26 @@
 ## Virtual Machines
 
 `ad01-hannelore` 
+* Windows server 
 * **IP address:**
 
 `fw01-hannelore` 
+* pfSense Router + firewall + gateway (between private network and public network) 
 * **IP address:**
 
 `mgmt01-hannelore`
+* Windows server
 * **IP address:**
 
 `nmon01-hannelore`
 * **IP address:**
 
 `web01-hannelore`
+* CentOS 7
 * **IP address:**
 
 `wks01-hannelore`
+* Windows 10
 * **IP address:**
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e4089eb5-40ad-4f58-9038-e83b318f94cf)
