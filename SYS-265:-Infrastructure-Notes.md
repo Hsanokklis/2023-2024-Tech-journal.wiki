@@ -5,6 +5,8 @@
 ### Upstream Gateway: `10.0.17.2`
 
 ### WAN IP: `10.0.17.115`
+* WAN MAC address: `00:50:56:a1:14:2f`
+* LAN MAC address: `00:50:56:a1:08:52`
 
 ## Virtual Machines
 
