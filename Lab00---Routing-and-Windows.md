@@ -14,6 +14,8 @@ WAN) as well as introduce Server 2019 Desktop and Core and the systems required 
 ## Configure Virtual Network Settings for `fw01`
 
 * add a new network adapter and set it to the LAN
+* WAN MAC address: `00:50:56:a1:14:2f`
+* LAN MAC address: `00:50:56:a1:08:52`
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9e286d31-4a0f-482e-be3a-95ea267bb550)
 
@@ -21,6 +23,9 @@ WAN) as well as introduce Server 2019 Desktop and Core and the systems required 
 ## Configure `fw01` OS
 
 > Link to [Lab01-Enviornment Setup](https://github.com/Hsanokklis/2023-2024-Tech-journal/wiki/Lab-01%3A-Environment-Setup) Setup from SYS-255
+
+* WAN MAC address: `00:50:56:a1:14:2f`
+* LAN MAC address: `00:50:56:a1:08:52`
 
 
 
