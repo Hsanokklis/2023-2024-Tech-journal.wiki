@@ -35,6 +35,23 @@ WAN) as well as introduce Server 2019 Desktop and Core and the systems required 
 > * We are not using IPv6 on WAN nor LAN
 > * We are not using the firewall for DHCP on the LAN
 
+**Select Option 1 to assign interfaces** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/791122a0-6f77-4ffe-a4ef-d2c592a177c4)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7a94a7c4-8ffb-4faa-8773-76181a94648a)
+
+**Select Option 2 to Assign interface IP addresses** 
+
+* WAN 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a3feb30b-9bc3-4b07-a9e0-a1f4066c7045)
+
+* LAN 
+
+
+
+
 
 
 
