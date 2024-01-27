@@ -43,11 +43,18 @@ WAN) as well as introduce Server 2019 Desktop and Core and the systems required 
 
 **Select Option 2 to Assign interface IP addresses** 
 
-* WAN 
+**`WAN`** 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a3feb30b-9bc3-4b07-a9e0-a1f4066c7045)
 
-* LAN 
+**`LAN`** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e5f1ba74-eb2a-46e3-a393-b54c804ac047)
+
+**`Complete Assignments`**
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9ba96ceb-5a14-4a18-a8e6-eb4d8fa41aae)
+
+
 
 
 
