@@ -57,6 +57,29 @@ WAN) as well as introduce Server 2019 Desktop and Core and the systems required 
 
 > We are going to finish configuration in the workstation 
 
+## Configure Virtual Network Settings for `wks01`
+
+**Switch Network adapter to LAN** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/db22221f-1880-48de-976c-4016784a4bbe)
+
+## Configure `wks01` OS
+
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c19493d3-5c1c-4cc5-8633-d4d2af01bba8)
+> 
+> **Go through the normal configuration steps:**
+> * During 1st boot, the setup asks to “Connect Now to Save Time Later” > Select No
+> * Username: yourname (you may need to add a new local administrative user)
+> * Adjust your privacy settings by turning everything off when prompted
+> * Give wks01 a static IP address of 10.0.5.100, netmask of 255.255.255.0 and a gateway
+and DNS of 10.0.5.2 (your fw01 LAN interface).
+> * Give your system a hostname of wks01-yourname.
+
+
+
+
+
+
 
 
 
