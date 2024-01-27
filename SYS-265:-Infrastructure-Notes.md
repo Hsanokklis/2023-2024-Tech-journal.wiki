@@ -2,6 +2,10 @@
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2e1870d3-3154-4285-bf2f-dd3bb1d59448)
 
+### Upstream Gateway: `10.0.17.2`
+
+### WAN IP: `10.0.17.115`
+
 ## Virtual Machines
 
 `ad01-hannelore` 
