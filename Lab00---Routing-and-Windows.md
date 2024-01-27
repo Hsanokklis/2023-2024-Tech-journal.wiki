@@ -13,9 +13,10 @@ WAN) as well as introduce Server 2019 Desktop and Core and the systems required 
 
 ## Configure Virtual Network Settings for `fw01`
 
+* add a new network adapter and set it to the LAN
+
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9e286d31-4a0f-482e-be3a-95ea267bb550)
 
-* add a new network adapter and set it to the LAN
 
 ## Configure `fw01` OS
 
