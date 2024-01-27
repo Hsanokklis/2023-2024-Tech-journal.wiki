@@ -75,6 +75,19 @@ WAN) as well as introduce Server 2019 Desktop and Core and the systems required 
 and DNS of 10.0.5.2 (your fw01 LAN interface).
 > * Give your system a hostname of wks01-yourname.
 
+**`Rename the PC`** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/846bc738-7d02-4be2-97dc-59312a35f95f)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cd2cbf2d-4941-4578-9a4e-e8a1fda7bb41)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/bb33da2d-caa7-42b4-93bb-a1607702738b)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/883dba54-a096-4bc0-aef3-1c3924ef24f6)
+
+
+
+
 
 
 
