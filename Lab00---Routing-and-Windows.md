@@ -76,6 +76,9 @@ and DNS of 10.0.5.2 (your fw01 LAN interface).
 > * Give your system a hostname of wks01-yourname.
 
 **`Rename the PC`** 
+* `settings` 
+* `View PC name` 
+* `Rename your PC`
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/846bc738-7d02-4be2-97dc-59312a35f95f)
 
