@@ -141,6 +141,8 @@ and DNS of 10.0.5.2 (your fw01 LAN interface).
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a406a15e-295e-45b8-9eec-f42a70fc0ec0)
 
+## AD01 - Server Core
+
 
 
 
