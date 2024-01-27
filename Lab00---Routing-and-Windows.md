@@ -96,6 +96,13 @@ and DNS of 10.0.5.2 (your fw01 LAN interface).
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/031e10fb-e9c0-41ee-a100-42378d201fe8)
 
+**`create new local admin "hannelore-loc"`**
+* `users` 
+* `new user`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3a0a6b39-6f16-4ec7-a3c8-574430a6bd4b)
+
+
 
 
 
