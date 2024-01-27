@@ -106,7 +106,7 @@ and DNS of 10.0.5.2 (your fw01 LAN interface).
 * `click on user` 
 * `member of` 
 * `add` 
-* `WKS01-HANNELORE\ADMINISTATORS
+* `WKS01-HANNELORE\ADMINISTATORS`
 * `Log out and back in w/ new local admin!`
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/56eba1a3-6b3b-47d8-9095-b0266954b078)
