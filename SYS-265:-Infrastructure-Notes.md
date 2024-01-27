@@ -5,13 +5,19 @@
 ## Virtual Machines
 
 `ad01-hannelore` 
+* **IP address:**
 
 `fw01-hannelore` 
+* **IP address:**
 
 `mgmt01-hannelore`
+* **IP address:**
 
 `nmon01-hannelore`
+* **IP address:**
 
 `web01-hannelore`
+* **IP address:**
 
 `wks01-hannelore`
+* **IP address:**
