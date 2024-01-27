@@ -115,6 +115,42 @@ and DNS of 10.0.5.2 (your fw01 LAN interface).
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8a1c970d-5729-42be-9193-525512c69d39)
 
+### Configure `wks01-hannelore` static IP address 
+* `Ethernet` 
+* `change adapter options` 
+* `Ethernet 0` 
+* `Properties` 
+* `IPv4` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/facd7fc8-f9b6-46f3-8063-d815a6f22f9c)
+
+## Configure PfSense via wks01-hannelore browser
+* `go to browser` 
+* `type in https://10.0.5.2` to get the pfsense page
+* `sign in as admin` (pw: pfsense)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/38747311-8e20-4908-8f78-99c4f35aa353)
+
+* `change the default password in users` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c2a4c3b2-e95a-4617-a4ad-4f2c29d66160)
+
+* `go to system --> general setup` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8765985f-818d-4ad3-92d7-113324d93c38)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a406a15e-295e-45b8-9eec-f42a70fc0ec0)
+
+
+
+
+
+
+
+
+
+
+
 
 
 
