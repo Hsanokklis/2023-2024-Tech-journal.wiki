@@ -25,8 +25,8 @@ WAN) as well as introduce Server 2019 Desktop and Core and the systems required 
 > Link to [Lab01-Enviornment Setup](https://github.com/Hsanokklis/2023-2024-Tech-journal/wiki/Lab-01%3A-Environment-Setup) Setup from SYS-255
 
 > 
-> * WAN MAC address: `00:50:56:a1:14:2f`
-> * LAN MAC address: `00:50:56:a1:08:52`
+> * WAN(em0) MAC address: `00:50:56:a1:14:2f`
+> * LAN(em1) MAC address: `00:50:56:a1:08:52`
 > * We are not using VLANs
 > * VMX0/em0 and VMX1/em1 are WAN and LAN respectively
 > * Your WAN interface will be set to your assigned IP, while the LAN IP will be set to
