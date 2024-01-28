@@ -143,6 +143,34 @@ and DNS of 10.0.5.2 (your fw01 LAN interface).
 
 ## AD01 - Server Core
 
+* `Set network adapter to LAN` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c6c56d61-501c-4326-8c5e-5b7e3728692e)
+
+### Change the Password on the `ad01`
+
+### Configure the Network settings 
+* `sconfig` 
+* `press 2 for computer name` 
+* `press 8 for network settings` 
+
+> IP: 10.0.5.5
+> Netmask: 255.255.255.0
+> Gateway: 10.0.5.2
+> Preferred DNS: 10.0.5.2
+> Computer Name: ad01-yourname
+> Manual Windows Update
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7d2d2b92-067e-45fc-87db-71bfbc29c707)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2d5d673b-fbe3-46c8-9b37-68b8561ddd8d)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f2abfb2b-a080-477d-bb96-2efdb2122be6)
+
+
+
+
+
 
 
 
