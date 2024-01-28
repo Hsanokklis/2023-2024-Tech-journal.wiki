@@ -238,3 +238,5 @@ and DNS of 10.0.5.2 (your fw01 LAN interface).
 
 
 
+
+
