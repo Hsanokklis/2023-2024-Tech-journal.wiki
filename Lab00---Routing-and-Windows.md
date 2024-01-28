@@ -161,9 +161,24 @@ and DNS of 10.0.5.2 (your fw01 LAN interface).
 > Computer Name: ad01-yourname
 > Manual Windows Update
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f2abfb2b-a080-477d-bb96-2efdb2122be6)
+
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7d2d2b92-067e-45fc-87db-71bfbc29c707)
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f2abfb2b-a080-477d-bb96-2efdb2122be6)
+### Installing AD on Server Core
+
+> In previous courses, you have relied on the GUI to install AD. This time, we will use powershell.
+ 
+**`Go to powershell from cmd`**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9472aada-e33d-4655-86e1-34423bca1d5c)
+ 
+* `Install-WindowsFeature AD-Domain-Services -InlcudeMangementTools`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/25a6cfe3-c047-4874-a8d9-03ce64afd4bf)
+
+
+
 
 
 
