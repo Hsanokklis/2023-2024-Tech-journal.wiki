@@ -173,9 +173,18 @@ and DNS of 10.0.5.2 (your fw01 LAN interface).
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9472aada-e33d-4655-86e1-34423bca1d5c)
  
-* `Install-WindowsFeature AD-Domain-Services -InlcudeMangementTools`
+**`Install-WindowsFeature AD-Domain-Services -InlcudeMangementTools`**
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/25a6cfe3-c047-4874-a8d9-03ce64afd4bf)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8fb8cfed-fa3b-43d5-ac81-c0c4d89c736e)
+
+**`Install Forest`** 
+* `Install-ADDSForest -DomainName hannelore.local` 
+* `PW: 4Hannelore`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0f93b783-21e2-4273-97ca-34437e4dece0)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5e7fd1cf-8321-4370-b03a-f4ba12a1451b)
+
 
 
 
