@@ -13,14 +13,14 @@
 `ad01-hannelore` 
 * Windows server 
 * Pw: 4Hannelore
-* **IP address:**
+* **IP address: `10.0.5.5`**
 
 `fw01-hannelore` 
 * pfSense Router + firewall + gateway (between private network and public network) 
 * **IP address:**
 
 `mgmt01-hannelore`
-* Windows server
+* Windows 2019 server
 * **IP address:**
 
 `nmon01-hannelore`
