@@ -17,7 +17,7 @@
 
 `fw01-hannelore` 
 * pfSense Router + firewall + gateway (between private network and public network) 
-* **IP address:**
+* **IP address: `10.0.5.2`**
 
 `mgmt01-hannelore`
 * Windows 2019 server
@@ -33,7 +33,7 @@
 `wks01-hannelore`
 * Windows 10
 * local admin: `hannelore-loc`
-* **IP address:**
+* **IP address: `10.0.5.100`**
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e4089eb5-40ad-4f58-9038-e83b318f94cf)
 
