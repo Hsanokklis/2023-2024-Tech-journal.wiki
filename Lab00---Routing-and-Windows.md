@@ -122,7 +122,7 @@ and DNS of 10.0.5.2 (your fw01 LAN interface).
 * `Properties` 
 * `IPv4` 
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/facd7fc8-f9b6-46f3-8063-d815a6f22f9c)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a38d0ad7-62ca-49ab-8f6a-a3945e2f535a)
 
 ## Configure PfSense via wks01-hannelore browser
 * `go to browser` 
