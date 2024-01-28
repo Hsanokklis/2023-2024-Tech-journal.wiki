@@ -12,6 +12,7 @@
 
 `ad01-hannelore` 
 * Windows server 
+* Pw: 4Hannelore
 * **IP address:**
 
 `fw01-hannelore` 
