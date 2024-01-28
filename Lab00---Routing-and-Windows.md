@@ -189,6 +189,10 @@ and DNS of 10.0.5.2 (your fw01 LAN interface).
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2440a9fa-42c4-418f-ae34-74863596cdb9)
 
+## Configure `mgmt01` 
+
+> **Its job will be to remotely manage any server core
+systems.**
 
 
 
