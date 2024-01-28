@@ -163,8 +163,6 @@ and DNS of 10.0.5.2 (your fw01 LAN interface).
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7d2d2b92-067e-45fc-87db-71bfbc29c707)
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2d5d673b-fbe3-46c8-9b37-68b8561ddd8d)
-
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f2abfb2b-a080-477d-bb96-2efdb2122be6)
 
 
