@@ -21,6 +21,8 @@
 
 `mgmt01-hanne`
 * Windows 2019 server
+* local admin: `hannelore` 
+* pw: `EastManLikesFeet26!!10`
 * **IP address: `10.0.5.10`**
 
 `nmon01-hannelore`
