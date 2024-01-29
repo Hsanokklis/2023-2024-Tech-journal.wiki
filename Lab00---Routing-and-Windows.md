@@ -143,25 +143,25 @@ and DNS of 10.0.5.2 (your fw01 LAN interface).
 
 ## AD01 - Server Core
 
+> Link to [instruction help ](https://github.com/Hsanokklis/2023-2024-Tech-journal/wiki/Lab-02%3A-DNS---ADDS-Role)
+
 * `Set network adapter to LAN` 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c6c56d61-501c-4326-8c5e-5b7e3728692e)
 
 ### Change the Password on the `ad01`
 
-> Link to [instruction help ](https://github.com/Hsanokklis/2023-2024-Tech-journal/wiki/Lab-02%3A-DNS---ADDS-Role)
-
 ### Configure the Network settings 
 * `sconfig` 
 * `press 2 for computer name` 
 * `press 8 for network settings` 
 
-> IP: 10.0.5.5
-> Netmask: 255.255.255.0
-> Gateway: 10.0.5.2
-> Preferred DNS: 10.0.5.2
-> Computer Name: ad01-yourname
-> Manual Windows Update
+> * IP: 10.0.5.5
+> * Netmask: 255.255.255.0
+> * Gateway: 10.0.5.2
+> * Preferred DNS: 10.0.5.2
+> * Computer Name: ad01-yourname
+> * Manual Windows Update
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f2abfb2b-a080-477d-bb96-2efdb2122be6)
 
@@ -209,8 +209,18 @@ systems.**
 > * MGMT01 should have the IP address of `10.0.5.10`
 > * gateway of `10.0.5.2`
 > * DNS should be set to the IP of `ad01(10.0.5.5)`
-> * Hostname should be `mgmt01-hannelore`
+> * Hostname should be `mgmt01-hanne`
 > * Join it to `hannelore.local`
+
+> TROUBLESHOOTING: When I was trying to set the network adpater configurations, I would input the index number 1 but be met with the error in the image below. 
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9d0e0bfa-3c60-469a-8705-e25b2353cadc)
+> 
+> To mitigate this, I configured the network adapter settings through the network adapter settings in the windows GUI itself. 
+
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/29933328-1b7c-4dd1-9942-a1dcbe0cc30c)
+
 
 
 
