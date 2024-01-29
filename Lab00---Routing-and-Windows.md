@@ -276,6 +276,25 @@ Using `Active Directory Users and Computers`, create the following named users:
 * `han.san-adm` (named domain admin)
 * Add your `-adm` account to the Domain Admins group
 
+**`local user - han.san`**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a1f9258f-6e4e-41df-94f9-6e7439b0fdc5)
+
+**domain admin - han.san-adm`**
+
+_pw:EastManFeet26!_
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1963e1b0-5ebd-40f3-8cb5-248b60f08e21)
+
+**`add domain admin to admin group`** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1c92a8ef-12c3-4732-9698-542c9de93962)
+
+
+
+
+
+
 ### DNS 
 
 **Connect to ad01-hannelore not mgmt01-hanne
