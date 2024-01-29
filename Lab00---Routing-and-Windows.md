@@ -318,6 +318,22 @@ _pw:EastManFeet26!_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0aa222e8-c8a3-4db7-9717-246952e8b4b1)
 
+## Join `wks01-hannelore` to the domain
+
+*`adapter settings`
+
+**`change preferred DNS server to 10.0.5.5`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5d5363b3-d7d0-4b51-832c-0dd99b950ee8)
+
+* `control panel` 
+* `System and Security` 
+* `System` 
+* `change settings` 
+
+
+
+
 
 
 
