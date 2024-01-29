@@ -264,6 +264,8 @@ systems.**
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5737f748-bb8d-432d-8765-b277f50d1627)
 
+> TROUBLESHOOTING: When I tried to add the server it kept saying "Kerberos authentication error". When I tried accessing the Active directory users and computers, I got an message saying that I wasn't a domain admin. I figured out that this was the reason I was getting the Kerberos error. Since I was not able to access the users and computers to see if I had any admin accounts, I went to the search bar and left clicked on Users and computers, and chose "sign in with different user" and used my `Administrator` account. Then I was able to make `hannelore` part of the administrators and it worked fine. 
+
 
 ## Domain Users
 
