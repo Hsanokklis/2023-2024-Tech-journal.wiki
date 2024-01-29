@@ -165,6 +165,8 @@ and DNS of 10.0.5.2 (your fw01 LAN interface).
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7d2d2b92-067e-45fc-87db-71bfbc29c707)
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b5027a81-8170-4e65-af37-074f7b0ba31c)
+
 ### Installing AD on Server Core
 
 > In previous courses, you have relied on the GUI to install AD. This time, we will use powershell.
@@ -188,8 +190,6 @@ and DNS of 10.0.5.2 (your fw01 LAN interface).
 **`After the reboot`**
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2440a9fa-42c4-418f-ae34-74863596cdb9)
-
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b5027a81-8170-4e65-af37-074f7b0ba31c)
 
 
 ## Configure `mgmt01` 
