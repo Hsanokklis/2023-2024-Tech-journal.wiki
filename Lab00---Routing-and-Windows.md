@@ -194,16 +194,18 @@ and DNS of 10.0.5.2 (your fw01 LAN interface).
 > **The job of `mgmt01` will be to remotely manage any server core
 systems.**
 
-> * Using sconfig from command prompt, make updates manual
-> * MGMT01 should have the IP address of 10.0.5.10
-> * gateway of 10.0.5.2
-> * DNS should be set to the IP of ad01(10.0.5.5)
-> * Hostname should be mgmt01-firstname
-> * Join it to hannelore.local
-
 * `Set network adpater to LAN` 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a8216368-2631-46bc-850d-57309aeeb1c1)
+
+### Configure the Network settings 
+
+> * Using `sconfig` from command prompt, make updates manual
+> * MGMT01 should have the IP address of `10.0.5.10`
+> * gateway of `10.0.5.2`
+> * DNS should be set to the IP of `ad01(10.0.5.5)`
+> * Hostname should be `mgmt01-hannelore`
+> * Join it to `hannelore.local`
 
 
 
