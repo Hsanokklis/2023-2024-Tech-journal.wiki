@@ -224,8 +224,12 @@ systems.**
 > 
 > To mitigate this, I configured the network adapter settings through the network adapter settings in the windows GUI itself. 
 
-
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/29933328-1b7c-4dd1-9942-a1dcbe0cc30c)
+
+**`Joining the domain`**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d5d7041f-a3cd-46fa-abee-db0314e5c531)
+
 
 
 
