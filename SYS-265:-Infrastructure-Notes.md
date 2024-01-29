@@ -21,7 +21,7 @@
 
 `mgmt01-hanne`
 * Windows 2019 server
-* **IP address: 10.0.5.10**
+* **IP address: `10.0.5.10`**
 
 `nmon01-hannelore`
 * **IP address:**
