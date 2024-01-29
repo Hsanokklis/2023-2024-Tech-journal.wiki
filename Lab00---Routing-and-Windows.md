@@ -304,9 +304,24 @@ _pw:EastManFeet26!_
 
 ### Create look up zones for `fw01-hannelore` 
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/64d41e0c-0a05-4bc5-af6c-661dd522c91b)
-
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f22765c0-f441-4e57-9965-07be9f3c0685)
+
+### Create look up zones for `wks01-hannelore` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5510ee86-801a-4474-9e8c-8a3980264fbf)
+
+**`Forward Lookup zones`** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/73c2804e-affe-48bd-900b-d278897b1c2e)
+
+**`Reverse Lookup zones`** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0aa222e8-c8a3-4db7-9717-246952e8b4b1)
+
+
+
+
+
 
 
 
