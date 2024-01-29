@@ -19,9 +19,9 @@
 * pfSense Router + firewall + gateway (between private network and public network) 
 * **IP address: `10.0.5.2`**
 
-`mgmt01-hannelore`
+`mgmt01-hanne`
 * Windows 2019 server
-* **IP address:**
+* **IP address: 10.0.5.10**
 
 `nmon01-hannelore`
 * **IP address:**
