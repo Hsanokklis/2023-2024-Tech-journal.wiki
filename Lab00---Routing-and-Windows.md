@@ -193,6 +193,12 @@ and DNS of 10.0.5.2 (your fw01 LAN interface).
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2440a9fa-42c4-418f-ae34-74863596cdb9)
 
+> Notes for later: 
+> * I attempted to make a named Domain Controller on the `ad01-hannelore` but I think the account below is just a local account. The reason I needed a Admin domain controller was to be able to join the domain on the `mgmt01-hanne` box below. I will need to make a named Domain controller once I have users and computers installed tho. (or eastman will attack me). 
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5c10f1c2-6b7f-4c31-ada0-feaf3e943738)
+
+
 
 ## Configure `mgmt01` 
 
