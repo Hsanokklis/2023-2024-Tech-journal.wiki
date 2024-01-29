@@ -336,8 +336,46 @@ _pw:EastManFeet26!_
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4025bb0c-eff5-4e30-b4de-dbe11370f8b1)
 
 > Joined with the user `han.san-adm` and password: `EastManFeet26!` 
+> 
+> I logged into the work station with `han.san-adm@hannelore.local and it worked! 
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9c77ef0d-0991-4ee8-8bd9-d9771d71ffd0)
+# Deliverable 1: Invoke powershell on mgmt01 and query the active
+directory for your three Windows computers: `Get-ADComputer -Filter *` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/304e0e71-d79d-4ace-b75e-1c3f07c65476)
+
+# Deliverable 2: Enumerate your two named Domain Users (adjust filter
+for your name) `Get-ADUser -filter 'Name -like "hannelore"' -Properties MemberOf` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/26466bbd-2c47-4dc4-947a-9ed8ee8aaf2b)
+
+# Deliverable 3: Print your DNS Server address and DNS A Records 
+
+* `Get-DnsClientServerAddress` 
+* `Get-DnsServerResourceRecord -ZoneName hannelore.local -ComputerName ad01-hannelore -RRType A 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c832669d-286a-434b-beeb-a9bcab494a6a)
+
+# Deliverable 4: Check the first 3 hops of your route. 
+
+_Your network route should go through fw01's LAN interface(10.0.5.2) to the WAN
+default gateway 10.0.17.2 and then out through the CYBER.LOCAL
+default gateway on the 192.168.4.0/24 Network. You can use the
+powershell or the traditional tracert method. Provide a screenshot._ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6ecc8c89-a2ad-4450-872a-87996f9672f5)
+
+# Deliverable 5: Deliverable 3 asked for A records. Figure out how to
+enumerate all the PTR records. Provide the command and output ptr
+records. Here's what the output should look like:
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f22c8b48-bf43-4cd8-bb59-a5c390a8f1cb)
+
+
+
+
+
+
 
 
 
