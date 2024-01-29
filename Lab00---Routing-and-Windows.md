@@ -230,6 +230,17 @@ systems.**
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d5d7041f-a3cd-46fa-abee-db0314e5c531)
 
+> To join the domain, I used the named Domain Controller on the `ad01-hannelore`. Once I install features, I will make the domain controller named so its not just administrator. 
+
+### Install Features on `mgmt01-hanne`
+
+* `control panel` 
+* `programs` 
+* `Turn windows features on or off` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2039a714-e171-4642-90c6-386254795fb8)
+
+
 
 
 
