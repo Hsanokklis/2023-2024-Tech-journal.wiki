@@ -302,9 +302,12 @@ _pw:EastManFeet26!_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/31601631-aded-4b0f-be04-97301a1ef72f)
 
-Reverse lookup zones: 
+### Create look up zones for `fw01-hannelore` 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/64d41e0c-0a05-4bc5-af6c-661dd522c91b)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f22765c0-f441-4e57-9965-07be9f3c0685)
+
 
 
 
