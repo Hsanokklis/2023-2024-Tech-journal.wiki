@@ -35,4 +35,10 @@
   * managed device  
 * SNMP service/agent 
 
+## Ports and Protocols
+
+* 161 for everyone! 
+* 162 for me and you!
+
+
 
