@@ -290,18 +290,14 @@ _pw:EastManFeet26!_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1c92a8ef-12c3-4732-9698-542c9de93962)
 
+## DNS Records
 
+> Connect to ad01-hannelore not mgmt01-hanne
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d9eaeb30-3e14-4cb6-86e7-b5d4929b9a87)
 
+### Create reverse lookup zone for `10.0.5.0` network ID
 
-
-
-### DNS 
-
-**Connect to ad01-hannelore not mgmt01-hanne
-
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d9eaeb30-3e14-4cb6-86e7-b5d4929b9a87)
-
-### Create reverse lookup zone
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/dfa8860d-a25f-43e1-9c74-efd66c5e25f8)
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/31601631-aded-4b0f-be04-97301a1ef72f)
