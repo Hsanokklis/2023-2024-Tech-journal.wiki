@@ -13,6 +13,8 @@
 `ad01-hannelore` 
 * Windows server 
 * Pw: 4Hannelore
+* Domain user: `hannelore`
+* Pw: `EastManFeet26!`
 * **IP address: `10.0.5.5`**
 
 `fw01-hannelore` 
