@@ -8,3 +8,14 @@
    * Status 
    * Temperature 
    * Memory
+
+## Various Methods 
+
+* SNMP 
+* Proprietary Agents 
+* Log Centric systems 
+* Homegrown 
+
+> DNS has two ports: 
+> * UDP 53 
+> * TCP 53 (but only between DNS servers) 
