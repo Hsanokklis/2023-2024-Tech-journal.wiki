@@ -149,6 +149,8 @@ and DNS of 10.0.5.2 (your fw01 LAN interface).
 
 ### Change the Password on the `ad01`
 
+> Link to [instruction help ](https://github.com/Hsanokklis/2023-2024-Tech-journal/wiki/Lab-02%3A-DNS---ADDS-Role)
+
 ### Configure the Network settings 
 * `sconfig` 
 * `press 2 for computer name` 
