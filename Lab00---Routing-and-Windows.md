@@ -331,6 +331,17 @@ _pw:EastManFeet26!_
 * `System` 
 * `change settings` 
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8d599240-3397-43b0-9006-09bd498e2fe9)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4025bb0c-eff5-4e30-b4de-dbe11370f8b1)
+
+> Joined with the user `han.san-adm` and password: `EastManFeet26!` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9c77ef0d-0991-4ee8-8bd9-d9771d71ffd0)
+
+
+
+
 
 
 
