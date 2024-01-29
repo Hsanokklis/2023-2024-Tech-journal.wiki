@@ -19,3 +19,20 @@
 > DNS has two ports: 
 > * UDP 53 
 > * TCP 53 (but only between DNS servers) 
+
+## SNMP 
+
+* Simple Network Management Protocol 
+* Usually the least common denominator for network management 
+* Version 1 + 2 == not secure (3 is encrypted) 
+* A community string is basically a password, sent in clear text and defaulted to "public"
+* is used to access read-only resources 
+* SSID is basically a community string 
+* Version 3 supports encryption, but many legacy devices do not support v3
+
+### Database Driven 
+* Three components 
+  * managed device  
+* SNMP service/agent 
+
+
