@@ -234,11 +234,70 @@ systems.**
 
 ### Install Features on `mgmt01-hanne`
 
+> link to do that [here](https://learn.microsoft.com/en-us/troubleshoot/windows-server/system-management-components/remote-server-administration-tools)
+
 * `control panel` 
 * `programs` 
 * `Turn windows features on or off` 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2039a714-e171-4642-90c6-386254795fb8)
+
+* `server manager` 
+* `manage`
+* `add roles and features` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/bdad49c6-54a4-41c7-af3f-ade839767d5f)
+
+**`go through select features process`**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7a31fecb-229d-48c4-b378-54655bd6d3ff)
+
+### Using Server Manager on mgmt01, add ad01 to the list of managed servers 
+
+> Link to do that [here](https://learn.microsoft.com/en-us/windows-server/administration/server-manager/add-servers-to-server-manager)
+
+* `add server` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4b2e3568-1dff-40f1-a03b-bc8550c59e19)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d412fd25-b423-47ef-910e-9aaf1b34bd2a)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5737f748-bb8d-432d-8765-b277f50d1627)
+
+
+## Domain Users
+
+### Create named users 
+
+Using `Active Directory Users and Computers`, create the following named users: 
+* `han.san(normal user)
+* `han.san-adm` (named domain admin)
+* Add your `-adm` account to the Domain Admins group
+
+### DNS 
+
+**Connect to ad01-hannelore not mgmt01-hanne
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d9eaeb30-3e14-4cb6-86e7-b5d4929b9a87)
+
+### Create reverse lookup zone
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/dfa8860d-a25f-43e1-9c74-efd66c5e25f8)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/31601631-aded-4b0f-be04-97301a1ef72f)
+
+Reverse lookup zones: 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/64d41e0c-0a05-4bc5-af6c-661dd522c91b)
+
+
+
+
+
+
+
+
+
+
 
 
 
