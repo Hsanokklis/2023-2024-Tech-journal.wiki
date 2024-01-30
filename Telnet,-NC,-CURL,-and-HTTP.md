@@ -15,7 +15,6 @@ I tried retrieving the webpage with just `GET /about/aboutme.html` and it worked
 ### Use nc (netcat) to query the web server and return only the headers of the webpage 
 
 * `yum install nc` 
-* 
 
 **`nc command`** 
 
@@ -37,6 +36,11 @@ This command usese the `echo` and `nc` command to manually construct and send an
 * `| nc 10.0.17.23 80` 
   * pipes the constructed HTTP request to the `nc`. 
   * `nc` establishes a connection to the specified IP address 
+
+**`trying it with the /about/about.html path`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/93c26750-7c87-44cc-8baf-9cda05131fca)
+
 
 ### Use curl to connect to the web server a retrieve a webpage
 
