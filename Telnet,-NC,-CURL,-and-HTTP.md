@@ -50,7 +50,7 @@ This command usese the `echo` and `nc` command to manually construct and send an
 
 _Link used: https://stackoverflow.com/questions/19037474/how-to-request-only-for-a-web-page-header-using-netcat_
 
-**Getting the webpage at /about/aboutme.html** 
+**`Getting the webpage at /about/aboutme.html`** 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7d7c7e3a-26dd-4939-bb1d-1dd96d3790f1)
 
