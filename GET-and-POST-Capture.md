@@ -1,8 +1,8 @@
 > we will be using Rocky for this lab  
 
-**`Navigate to /var/www/html`**
+**Navigate to `/var/www/html`**
 
-### Create a page called form1.php
+### Create a page called `form1.php`
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/95f0bee7-f084-4a29-979d-009e77e8f50a)
 
@@ -19,14 +19,14 @@
 ### Open Burpsuite in `Kali`
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/96291933-6fd4-4b92-999f-611b52f224b0)
 
-* `Temporary project` 
-* `Use burp defaults`
+* Temporary project 
+* Use burp defaults
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f9848975-13b3-4c5a-9adc-6b1176013005)
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a636f5cb-d842-4639-8d2f-0b5099c0c8e9)
 
-* `go to proxy --> Open Browser` 
+* go to `proxy` --> `Open Browser`
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/87a31d5a-913b-45b0-a65c-20deab067fa3)
 
