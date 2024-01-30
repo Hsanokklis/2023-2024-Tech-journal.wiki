@@ -37,7 +37,7 @@ This command usese the `echo` and `nc` command to manually construct and send an
   * pipes the constructed HTTP request to the `nc`. 
   * `nc` establishes a connection to the specified IP address 
 
-**`trying it with the /about/about.html path`
+**`trying it with the /about/about.html path`** 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/93c26750-7c87-44cc-8baf-9cda05131fca)
 
@@ -49,6 +49,13 @@ This command usese the `echo` and `nc` command to manually construct and send an
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/75fcedab-46d5-4803-b836-cf98c73b692e)
 
 _Link used: https://stackoverflow.com/questions/19037474/how-to-request-only-for-a-web-page-header-using-netcat_
+
+**Getting the webpage at /about/aboutme.html** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7d7c7e3a-26dd-4939-bb1d-1dd96d3790f1)
+
+
+
 
 
 
