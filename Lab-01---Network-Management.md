@@ -40,4 +40,11 @@
 > * add `web01-hannelore` to the DNS manager
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a6b2253a-8465-4c74-9759-eb94458d37d0)
+> 
+> TROUBLESHOOTING: This is fairly random, but I wanted to ping ad01 from workstation because I could not remember if that was the box that required me to turn off the firewall or not. So I went to turn it off and It prompted me for admin credentials, everything I put in did not work. so I did the command below to view the admin accounts: 
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4ba800a2-f485-4c29-afe8-e50f533bd373)
+> 
+> I did it with `Administrator` with the pw of `4Hannelore` and it worked, but I was not able to do it with any of my other admin accounts. 
+
 
