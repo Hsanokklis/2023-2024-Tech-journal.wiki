@@ -25,3 +25,12 @@
  
 ## Lab Pre-requisites 
 
+### Configure `web01-hannelore` 
+
+> * Connect to the LAN 
+> * disable remote root ssh access within the PermitRootLogin no flag in `/etc/ssh/sshd_config` file with command `sudo nano /etc/ssh/sshd_config`
+> * restart `sshd` 
+> * `useradd hannelore` 
+> * `passwd hannelore` 
+> * change hostname and IP in `nmtui`
+> * add `web01-hannelore` to the DNS manager
