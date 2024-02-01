@@ -26,6 +26,7 @@
 * Domain admin: `hannelore` 
 * pw: `EastManLikesFeet26!`
 * **IP address: `10.0.5.10`**
+* _In order for workstation to ping, firewall must be disabled_
 
 `nmon01-hannelore`
 * **IP address:**
