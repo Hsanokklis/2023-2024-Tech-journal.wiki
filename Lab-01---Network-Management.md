@@ -38,3 +38,6 @@
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/76ddd36a-26ed-4f7a-b95e-80912c6a6ccd)
 > 
 > * add `web01-hannelore` to the DNS manager
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a6b2253a-8465-4c74-9759-eb94458d37d0)
+
