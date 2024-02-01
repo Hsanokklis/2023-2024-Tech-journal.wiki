@@ -32,6 +32,8 @@
 
 `web01-hannelore`
 * CentOS 7
+* root account: `hannelore` 
+* pw: `4Hannelore`
 * **IP address: `10.0.5.200/24`**
 
 `wks01-hannelore`
