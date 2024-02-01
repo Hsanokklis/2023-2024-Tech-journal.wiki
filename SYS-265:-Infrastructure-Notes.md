@@ -29,6 +29,7 @@
 * _In order for workstation to ping, firewall must be disabled_
 
 `nmon01-hannelore`
+* Linux CentOS 7
 * **IP address:**
 
 `web01-hannelore`
