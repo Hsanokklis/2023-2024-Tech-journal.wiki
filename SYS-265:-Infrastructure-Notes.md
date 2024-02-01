@@ -30,7 +30,7 @@
 
 `nmon01-hannelore`
 * Linux CentOS 7
-* **IP address:**
+* **IP address: `10.0.5.11/24`**
 
 `web01-hannelore`
 * CentOS 7
