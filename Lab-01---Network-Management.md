@@ -34,4 +34,7 @@
 > * `passwd hannelore` 
 > * `usermod -aG wheel hannelore`
 > * change hostname and IP in `nmtui`
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/76ddd36a-26ed-4f7a-b95e-80912c6a6ccd)
+> 
 > * add `web01-hannelore` to the DNS manager
