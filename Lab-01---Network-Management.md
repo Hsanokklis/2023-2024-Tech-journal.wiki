@@ -32,5 +32,6 @@
 > * restart `sshd` 
 > * `useradd hannelore` 
 > * `passwd hannelore` 
+> * `usermod -aG wheel hannelore`
 > * change hostname and IP in `nmtui`
 > * add `web01-hannelore` to the DNS manager
