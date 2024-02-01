@@ -5,8 +5,23 @@
 > In this lab we are going to configure `SNMP` services on `fw01`, `web01`, and `ad01`. We are going to configure a network monitoring system called `nmon01`, where we will query our systems for `SNMP` properties. 
 >
 > `SNMP` ---> 
-> **Simple Network Management Protocol** is a protocol for managing and monitoring networked devices. Net admins can monitor devices such as, routers, switches, servers, printers, etc. SNMP is essential for network management and monitoring. 
-> * 
+> **Simple Network Management Protocol** is a protocol for managing and monitoring networked devices. Net admins can monitor devices such as, routers, switches, servers, printers, etc. SNMP is essential for network management and monitoring. The most widely used version of SNMP is version 3 since its the most secure. Version 1 and 2 are not very secure, but some systems still use them so we cannot get rid of them. 
+> 
+> SNMP operates by using a client-server model, where the managed devices (servers, routers, etc.) are the servers, and the management systems (network management software) are the clients. The protocol allows the management systems to retrieve information from the managed devices, as well as to send configuration changes and control commands to them. 
+> 
+> **Key SNMP Components: --->** 
+> 
+> * **Managed devices**
+>    * These are devices on the network that are monitored and controlled using SNMP. They have `SNMP agents` installed to collect and store information about the device.  
+> * **SNMP Agents**
+>     * Software modules within managed devices that collect and store information about the devices statis and activities. 
+>     * They respond to SNMP queries from management systems and can also send alerts or notifications when predefined thresholds are reached. 
+> * **Management systems/SNMP manager:** 
+>     * These are systems or software applications responsible for monitoring and managing the network. They communicate with SNMP agents on managed devices to retrieve information or send commands. 
+> 
+> **Management Information Base (MIB) --->** 
+> 
+> SNMP uses a hierarchical structure called a Management Information Base (MIB) to organize and represent the information collected from managed devices. The MIB is a database that defines the structure and organization of the data accessible through SNMP. 
  
 ## Lab Pre-requisites 
 
