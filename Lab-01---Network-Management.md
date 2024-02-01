@@ -47,4 +47,28 @@
 > 
 > I did it with `Administrator` with the pw of `4Hannelore` and it worked, but I was not able to do it with any of my other admin accounts. 
 
+## Configure fw01's SNMP Service
+
+### Enable SNMP Services on pfsense 
+
+* Go to **services** 
+* **SNMP** 
+* **Enable the SNMP Daemon and its controls** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/203e6abf-bad9-45e9-996d-ca2fa50cd088)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4f751df9-a78f-4a16-a945-c9ddcbc5f1fe)
+
+> MAKE SURE TO SAVE AT THE BOTTOM 
+
+### Restart the SNMP service
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/47a5fc93-f70a-41d6-a160-bc2f015361fe)
+
+
+> I created a user in `fw01-hannelore` so that I could ssh into the system, I don't know if this will work, but I will come back to it. 
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b9d54824-78ec-4548-b68a-fcb7fafd3913)
+
+
 
