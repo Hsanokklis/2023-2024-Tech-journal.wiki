@@ -32,7 +32,7 @@
 
 `web01-hannelore`
 * CentOS 7
-* **IP address:**
+* **IP address: `10.0.5.200/24**
 
 `wks01-hannelore`
 * Windows 10
