@@ -87,6 +87,14 @@
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b0de2349-6c78-40d9-acbb-0260ca3f8b05)
 > 
 
+### Install and test SNMP Client on nmon01
+
+* `SSH` into `hannelore@nmon01-hannelore`
+* `sudo yum install net-snmp-utils` 
+
+# Deliverable 1. Take a screenshot of the output that shows some of
+the SNMP values from fw01
+
 
 
 
