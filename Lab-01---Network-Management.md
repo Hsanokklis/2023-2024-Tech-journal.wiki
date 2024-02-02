@@ -35,7 +35,7 @@
 > * `usermod -aG wheel hannelore`
 > * change hostname and IP in `nmtui`
 > 
-> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/76ddd36a-26ed-4f7a-b95e-80912c6a6ccd)
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/81811af6-7905-48c3-8868-00e2596715eb)
 > 
 > * add `web01-hannelore` to the DNS manager
 > 
@@ -69,6 +69,29 @@
 > I created a user in `fw01-hannelore` so that I could ssh into the system, I don't know if this will work, but I will come back to it. 
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b9d54824-78ec-4548-b68a-fcb7fafd3913)
+
+## Configure `nmon01-hannelore` 
+
+> * Connect to the LAN 
+> * disable remote root ssh access within the PermitRootLogin no flag in `/etc/ssh/sshd_config` file with command `sudo nano /etc/ssh/sshd_config`
+> * restart `sshd` 
+> * `useradd hannelore` 
+> * `passwd hannelore` 
+> * `usermod -aG wheel hannelore`
+> * change hostname and IP in `nmtui`
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/dd5c59f8-631e-4d77-8bc4-73351f52b6b7)
+> 
+> * add `nmon01-hannelore` to the DNS manager
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b0de2349-6c78-40d9-acbb-0260ca3f8b05)
+> 
+> 
+
+
+
+
+
 
 
 
