@@ -92,8 +92,15 @@
 * `SSH` into `hannelore@nmon01-hannelore`
 * `sudo yum install net-snmp-utils` 
 
-# Deliverable 1. Take a screenshot of the output that shows some of
-the SNMP values from fw01
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8df2cfa8-4105-4c39-b64e-49bb04df44a2)
+
+# Deliverable 1. Take a screenshot of the output that shows some of the SNMP values from fw01
+
+* `nslookup fw01-hannelore` 
+* `snmpwalk -Os -c SYS265 -v2c fw01-hannelore system` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/52fe2722-3145-4c19-87a3-597329c92867)
+
 
 
 
