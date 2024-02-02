@@ -66,7 +66,7 @@
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/47a5fc93-f70a-41d6-a160-bc2f015361fe)
 
 
-> I created a user in `fw01-hannelore` so that I could ssh into the system, I don't know if this will work, but I will come back to it. 
+> I created a user in `fw01-hannelore` so that I could ssh into the system. Turns out I do not need to do this, ssh is just disabled so if I wanted to I could go turn it on and use the vm like a normal freeBSD box, but I don't need to for these lab purposes. 
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b9d54824-78ec-4548-b68a-fcb7fafd3913)
 
@@ -85,7 +85,6 @@
 > * add `nmon01-hannelore` to the DNS manager
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b0de2349-6c78-40d9-acbb-0260ca3f8b05)
-> 
 > 
 
 
