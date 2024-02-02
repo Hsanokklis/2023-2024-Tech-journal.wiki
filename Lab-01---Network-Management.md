@@ -35,7 +35,7 @@
 > * `usermod -aG wheel hannelore`
 > * change hostname and IP in `nmtui`
 > 
-> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/81811af6-7905-48c3-8868-00e2596715eb)
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b18f27ea-27ff-455a-bcda-70a252037a89)
 > 
 > * add `web01-hannelore` to the DNS manager
 > 
