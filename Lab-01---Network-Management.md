@@ -101,6 +101,15 @@
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/52fe2722-3145-4c19-87a3-597329c92867)
 
+## Install SNMPD (a SNMP Server) on `web01-hannelore`
+
+* `ssh` to `web01-hannelore` 
+
+> TROUBLESHOOTING: I kept not being able to SSH into web01 and nmon01 without going back into the box and checking the nmtui. To fix this I had to set the IP settings to `manual` instead of automatic since the automatic IP address just kept overiding the ones I put in. 
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/dbd9544a-4651-4ce5-9a32-d128aa286b23)
+
+
 
 
 
