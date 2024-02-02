@@ -21,3 +21,5 @@ Internet applications run on the application layer of the OSI model. In order to
 
 [[Week 3.1 GET and POST]]
 
+[[Week 3.2 Crypto + HTTPS]]
+
