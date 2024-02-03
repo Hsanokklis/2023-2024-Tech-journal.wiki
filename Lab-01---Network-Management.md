@@ -125,14 +125,63 @@ Powershell/SSH and a named sudo account.
 
 ### Edit your new `snmpd.conf` to reflect the following 4 lines:  
 
+* `com2sec my Network 10.0.5.0/24 SYS265
+* `group myROGroup v2c myNetwork 
+* view all included .1 80
+* access myROGroup "" any noauth exact all none none
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0d2e77e8-171f-4b61-b8b3-af6f101f4b66)
+
 > VIM helpful commands
 > * `gg` brings you to the top of the document 
-> * Press lowecase d and then hold down shift to get uppercase G, to delete all the lines in the file. 
+> * Press lowercase d and then hold down shift to get uppercase G, to delete all the lines in the file. 
 
-* 
-* 
-* 
-* 
+### enable and start the snmpd service
+
+* `systemctl enable snmpd`
+* `systemctl start snmpd`
+
+### check the status of the snmpd service and debug any errors
+
+* `systemctl status snmpd`
+
+### allow port 161/udp or the snmp service through the firewall permanently
+
+* `firewall-cmd --permanent --add-port=161/udp`
+* `firewall-cmd --reload`
+* `firewall-cmd --query-port=161/udp`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5e25c116-33ea-4f9e-9028-67c953d4e0fd)
+
+# Deliverable 2. Provide the output from the following command run on `nmon01`
+
+* ssh to `nmon01-hannelore`  
+* query web01-hannelore with `snmpwalk -Os -c SYS265 -v2c web01-hannelore system`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8d263850-fc0f-46f8-bad4-6c4c5f4d98df)
+
+## Install SNMP Service on AD01
+
+> Figure out how to install the SNMP Service Feature on AD01 using **Server Manager on MGMT**
+
+* Go to server manager 
+* All Servers (make sure the ad server  is there) 
+* left click --> Add roles and features
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d5f4e6b3-ac6f-4f5b-9934-ee22e941bf5b)
+
+* add `SNMP service` feature 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/dd4c3059-8d6c-4b61-bb2c-b137efd2f8fc)
+
+
+
+## Install SNMP Tools on MGMT01
+
+
+
+
+
 
 
 
