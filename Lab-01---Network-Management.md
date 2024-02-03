@@ -282,6 +282,11 @@ A packet analyzer that allows you to capture and display network traffic on a sy
 * `-c` 
    * used for limiting the number of packets to capture
 
+_Sources:_
+* _https://opensource.com/article/18/10/introduction-tcpdump_ 
+* _https://www.techtarget.com/searchnetworking/tutorial/How-to-capture-and-analyze-traffic-with-tcpdum_
+* _https://www.ibm.com/docs/en/aix/7.1?topic=t-tcpdump-command_ 
+
 
 
 ### Community String 
