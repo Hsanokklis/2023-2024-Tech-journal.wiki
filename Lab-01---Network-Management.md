@@ -174,9 +174,19 @@ Powershell/SSH and a named sudo account.
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/dd4c3059-8d6c-4b61-bb2c-b137efd2f8fc)
 
-
-
 ## Install SNMP Tools on MGMT01
+
+> Figure out how to install the **SNMP-Tools Remote Administration Feature** on `MGMT01-hanne`
+
+* Go to server manager 
+* Go to add roles and features (for mgmt01-hanne) 
+* Go to features 
+* Go to `Remote Server Administration Tools`
+* `Feature Administration Tools
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/30ff9b7b-50c9-473c-9802-a54189c87b2c)
+
+
+
 
 
 
