@@ -261,6 +261,34 @@ On `web01-hannelore`, run [tcpdump](https://www.tcpdump.org/manpages/tcpdump.1.h
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8e52e041-2742-494b-b559-89ebc00095da)
 
+# Deliverable 5: Additional Research 
+
+### TCP DUMP 
+
+A packet analyzer that allows you to capture and display network traffic on a system. It's an helpful tool for networking troubleshooting, monitoring and analysis, and it can capture both incoming and outgoing packets. 
+
+**Output** 
+* displays information about captured packets including: 
+   * source/destination IP addresses 
+   * protocol 
+   * packet size 
+   * timestamp 
+
+**Common Options** 
+* `-i` 
+  * used for specifying the network interface
+* `-n` 
+   * used for displaying numerical addresses instead of resolving hostnames 
+* `-c` 
+   * used for limiting the number of packets to capture
+
+
+
+### Community String 
+
+
+### SNMP Versions 1, 2 and 3
+
 
 
 
