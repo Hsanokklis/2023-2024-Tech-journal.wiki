@@ -109,6 +109,34 @@
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/dbd9544a-4651-4ce5-9a32-d128aa286b23)
 
+## Install SNMPD (a SNMP Server) on web01
+
+> By now you should be remotely managing your Linux systems from MGMT01 via PuTTY or
+Powershell/SSH and a named sudo account.
+
+* Install with `sudo yum install net-snmp-utils net-snmp`
+
+**The default snmp configuration does not suit our purpose. Make a backup copy of
+/etc/snmp/snmpd.conf and create a new/blank version**
+
+* `cp snmpd.conf snmpdBackUp.conf` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d7f95929-4e15-4648-810e-35579baef8ee)
+
+### Edit your new `snmpd.conf` to reflect the following 4 lines:  
+
+> VIM helpful commands
+> * `gg` brings you to the top of the document 
+> * Press lowecase d and then hold down shift to get uppercase G, to delete all the lines in the file. 
+
+* 
+* 
+* 
+* 
+
+
+
+
 
 
 
