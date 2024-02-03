@@ -187,6 +187,28 @@ Powershell/SSH and a named sudo account.
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/516e3e64-3805-4a46-8c97-f7f011e71d55)
 
+## Enable Remote Management on AD01
+
+> Remote Computer Management does not work immediately for our remote AD01 Server due to
+firewall restrictions as seen in the error message.
+
+### We will fix this by invoking a remote PowerShell session with AD01 from mgmt01. Figure out how to do that.
+
+* click on ad01 and go to Windows PowerShell 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/30e9c453-9d93-4347-beb8-1e7ab97ec038)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5fba7214-35b9-4fd0-a410-1ed686aaf4fe)
+
+### Change the firewall rules by enabling the "Remote Event Log Management" Firewall group
+
+> When we do computer management from ad01-hannelore we get an error and in order to get rid of that error we must enable the settings on ad01 via powershell. 
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/babeeb8f-4edb-4a1d-921d-8424ce39edce)
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/54db4bc1-a605-4a5a-a78b-4623b0fca746)
+
+* `Set-NetFirewallRule -DisplayGroup "Remote Event Log Managemet" -Enable True` 
 
 
 
