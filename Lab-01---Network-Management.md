@@ -287,12 +287,58 @@ _Sources:_
 * _https://www.techtarget.com/searchnetworking/tutorial/How-to-capture-and-analyze-traffic-with-tcpdum_
 * _https://www.ibm.com/docs/en/aix/7.1?topic=t-tcpdump-command_ 
 
-
+***
 
 ### Community String 
 
+Community strings are used in SNMP to authenticate and control access to information on a network device, such as a router or switch. 
+
+The community string acts as a basic form of authentication between the SNMP manager (the device making SNMP requests), and the SNMP agent (the device being monitored). It functions like a password, allowing the SNMP manager to access information on the SNMP agent. 
+ 
+**Read-Only Community Strings (RO)**
+* String the provides read-only access to the SNMP agent. 
+* Allows SNMP manager to retrieve information and monitor the device's status, but does not permit making changes to the device's configuration. 
+
+**Read-Write Configuration (RW)** 
+* String that provides read and write access to the SNMP agent 
+* In addition to retrieving information, the SNMP manager with the read-write community strong can also modify the device's configuration settings. 
+
+_Source:_ 
+* _https://www.paessler.com/whatisansnmpcommunitystring#:~:text=The%20%E2%80%9CSNMP%20community%20string%E2%80%9D%20is,along%20with%20an%20encryption%20key._ 
+
 
 ### SNMP Versions 1, 2 and 3
+
+**`Version 1`** 
+* Released 1988 
+* Operates over UDP and uses community strings for authentication 
+* Main drawback - lack of security features 
+   * Communication between devices is in clear text 
+   * no support for encryption or strong authentication 
+
+**`Version 2`** 
+* Release year: 1993 
+* Includes additional protocol operations and enhancements in the structure of management information 
+* Has 2 versions 
+   * SNMPv2c (community-based) ---> More widely adopted 
+   * SNMPv2u (university)  
+   * still lacked proper security features
+
+**`Version 3`** 
+* Release year: 1998
+* Most recent/widely adopted version of SNMP 
+* Includes --->  message integrity, authentication, and encryption of SNMP packets
+* Has security models, security levels, and the use of usernames/passwords instead of community strings 
+* Most secure version.  
+
+While SNMPv1 and SNMPv2 are still in use, SNMPv3 is recommended for environments where security is a significant concern. SNMPv3 provides better authentication and encryption mechanisms, making it more suitable for modern network management practices.
+
+_Source:_ 
+
+* _https://www.dpstele.com/snmp/v1-v2c-v3-difference.php#:~:text=V1%2C%20v2c%2C%20and%20v3%20are,monitoring%20equipment%20that%20supports%20SNMP._
+
+
+
 
 
 
