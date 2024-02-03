@@ -182,7 +182,7 @@ Powershell/SSH and a named sudo account.
 * Go to add roles and features (for mgmt01-hanne) 
 * Go to features 
 * Go to `Remote Server Administration Tools`
-    * `Feature Administration Tools
+    * `Feature Administration Tools`
     * `SNMP Tools`
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/516e3e64-3805-4a46-8c97-f7f011e71d55)
