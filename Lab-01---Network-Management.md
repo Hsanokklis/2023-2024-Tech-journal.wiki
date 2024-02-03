@@ -210,6 +210,64 @@ firewall restrictions as seen in the error message.
 
 * `Set-NetFirewallRule -DisplayGroup "Remote Event Log Managemet" -Enable True` 
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3a41250f-0c8b-4e8a-bbfd-af08a0e20341)
+
+> The error when clicking on Computer Management should have gone away now. 
+
+## SNMP Service Security Properties on AD01
+
+### Adjust the SNMP service properties on AD01 to add the SYS265 community string and
+limit queries to those from nmon01
+
+* go to services and applications 
+  * services 
+  * SNMP service
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1f720ba2-5fbf-4452-9cbb-2df495e95afb)
+
+* SNMP Service Properties 
+* Add Accepted Community name
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b0494024-fe32-49aa-be86-c69ba77e1369)
+
+* Accept SNMP Packets from `nmon01-hannelore`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9d3314f8-0495-4b17-9995-2fd98271220f)
+
+* Restart the SNMP Service on ad01
+
+## Query AD01 from nmon01
+
+> From nmon01, find out how much snmp information is available. In this case, 11843 lines were returned from the SNMP query to ad01.
+
+* `snmpwalk -Os -c SYS265 -v2c ad01-hannelore | wc -l` 
+   * You'll see that 12023 lines were retuned 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/37bae7de-1326-41c7-8ff6-521a3fc566e3)
+
+# Deliverable 3. Provide the output of the SNMP system values on ad01 with the following command: 
+
+* `snmpwalk -Os -c SYS265 -v2c ad01-hannelore system`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b5b5e9b2-57c4-49a9-ac97-f204dab1b971)
+
+## Capturing SNMP packets `nmon01-hannelore` ---> `web01-hannelore` 
+
+On `web01-hannelore`, run [tcpdump](https://www.tcpdump.org/manpages/tcpdump.1.html) listening to your primary interface, port 161 (udp/tcp), capturing 10 packets and dumping the packets in [ASCII](https://en.wikipedia.org/wiki/ASCII) format.
+
+# Deliverable 4. Provide a screenshot from the tcpdump session on web01 that shows the clear text community string. Remember, anyone in a position to grab packets between nmon01 and the target can see this string.
+
+* `sudo tcpdump -i ens192 port 161 -c10 -AAA`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8e52e041-2742-494b-b559-89ebc00095da)
+
+
+
+
+
+
+
+
 
 
 
