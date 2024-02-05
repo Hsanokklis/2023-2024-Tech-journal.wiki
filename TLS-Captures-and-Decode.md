@@ -52,9 +52,18 @@ When looking at TLS packets in Wireshark, you are not able to view the certifica
 _Can you find all the information that you found when clicking the lock?_ 
 
 **Post details about the certificate** 
+
 * Validity Date 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8bde47af-1b1f-4599-ab67-7387d0d52a07)
+
 * Certificate Authority 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c0aa76a9-0c9e-4e1b-b0ab-e472f7e23654)
+
 * Public key
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3ce26084-e8de-4ea4-bf07-38ff9d58a79f)
 
 
 
