@@ -34,7 +34,7 @@
 
 When looking at TLS packets in Wireshark, you are not able to view the certificate with TLS v3 since encryption starts before the certificate is assigned. Whereas with TLS v2 packets, the certificate is assigned before the encryption so the you can see its contents in the packets. 
 
-You can see the exchange in the HTTPS negotiation below: 
+**You can see the exchange in the HTTPS negotiation below:**
 
 **Packet 1:** Server Hello
 
