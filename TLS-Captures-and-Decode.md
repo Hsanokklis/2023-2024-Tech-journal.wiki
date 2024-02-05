@@ -37,7 +37,9 @@ When looking at TLS packets in Wireshark, you are not able to view the certifica
 You can see the exchange in the HTTPS negotiation below: 
 
 **Packet 1:** Server Hello
+
 **Packet 2:** Certificate, Server key exchange, server done
+
 **Packet 3:** Client key exchange, Change cipher spec, Encrypted Handshake message
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a605f67b-1c8f-4214-bfb7-46781506657d)
