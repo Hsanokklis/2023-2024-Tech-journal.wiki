@@ -6,3 +6,4 @@
 > Decode the OpenSSL commands and describe the command arguments: 
 > * Create a functioning CA and issue a certificate for a web server
 So using 2 VMs total: one a Web Server (make sure it's on default port 80), and another a Cert Authority.
+
