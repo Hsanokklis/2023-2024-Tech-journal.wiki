@@ -29,17 +29,21 @@ So using 2 VMs total: one a Web Server (make sure it's on default port 80), and 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d3b72657-0989-418a-8d3b-0c4db090cbc0)
 
-## Create your CA's private key
+## Create your CA's private key (describe the command arguments) 
 
 `openssl genrsa -des3 -out private/cakey.pem 2048`
 
-## Create your CA certificate
+## Create your CA certificate (describe the command arguments)
 
-* openssl req -new -x509 -days 365 -key private/cakey.pem -out cacert.pem
+* `openssl req -new -x509 -days 365 -key private/cakey.pem -out cacert.pem`
 
 > Fill out the prompts + record your entries
 > 
 > Make sure to use Joyce310 as organization name, org unit name, and common name when prompted
+
+
+
+
 
 
 
