@@ -15,7 +15,7 @@ So using 2 VMs total: one a Web Server (make sure it's on default port 80), and 
 * `mkdir /root/ca`
 * `cd /root/ca` 
 
-**Create directories `certs`, `crl`, `newcerts` and `private` 
+**Create directories `certs`, `crl`, `newcerts` and `private`**
 * `mkdir certs crl newcerts private` 
 * `touch index.txt` (_CA uses this file to keep track of certs_)
 * `echo 1000 > serial` (_used to assign serial #'s to certs_)
