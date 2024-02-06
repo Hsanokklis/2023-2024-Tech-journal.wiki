@@ -18,5 +18,8 @@
 * **Issue server certificate using the private key** 
    * Generate a private key for the server
    * Generate Certificate signing request(CSR) using private key
+   * Create certificate with Subject Alternative Name (SAN)
 * **Verify the server certificate** 
-   * 
+* **Configure certificate on the server**
+* **Add Private Certificate to the trust store so that the browser trusts the certificates**
+
