@@ -17,9 +17,34 @@ So using 2 VMs total: one a Web Server (make sure it's on default port 80), and 
 
 **Create directories `certs`, `crl`, `newcerts` and `private`**
 * `mkdir certs crl newcerts private` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0387bbe1-f9f1-4289-a932-a13e297712f3)
+
 * `touch index.txt` (_CA uses this file to keep track of certs_)
 * `echo 1000 > serial` (_used to assign serial #'s to certs_)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/277b141b-43d3-42fc-9a09-8edf9fe1ae38)
+
 * `nano /usr/lib/ssl/openssl.cnf` (_The default configuration file for openssl in kali_)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d3b72657-0989-418a-8d3b-0c4db090cbc0)
+
+## Create your CA's private key
+
+`openssl genrsa -des3 -out private/cakey.pem 2048`
+
+## Create your CA certificate
+
+* openssl req -new -x509 -days 365 -key private/cakey.pem -out cacert.pem
+
+> Fill out the prompts + record your entries
+> 
+> Make sure to use Joyce310 as organization name, org unit name, and common name when prompted
+
+
+
+
+
 
 
 
