@@ -12,11 +12,11 @@
 
 ### Steps to setting up a CA 
 
-* Create a private CA
+* **Create a private CA**
    * generate a private key for the client
    * generate root certificate with private key 
-* Issue server certificate using the private key 
+* **Issue server certificate using the private key** 
    * Generate a private key for the server
    * Generate Certificate signing request(CSR) using private key
-* Verify the server certificate 
+* **Verify the server certificate** 
    * 
