@@ -8,3 +8,15 @@
 2. Client has a copy of the **Public key** in a CA list 
 3. Server has it's Certificate signed by **CA's private key**
 4. Client knows that Server Certificate is valid by checking the signature with the **CA public key**. 
+
+
+### Steps to setting up a CA 
+
+* Create a private CA
+   * generate a private key for the client
+   * generate root certificate with private key 
+* Issue server certificate using the private key 
+   * Generate a private key for the server
+   * Generate Certificate signing request(CSR) using private key
+* Verify the server certificate 
+   * 
