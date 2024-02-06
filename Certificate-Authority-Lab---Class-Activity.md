@@ -33,14 +33,19 @@ So using 2 VMs total: one a Web Server (make sure it's on default port 80), and 
 
 `openssl genrsa -des3 -out private/cakey.pem 2048`
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/71141b38-0deb-4b27-9ea1-2efeda0e5a36)
+
+> pw: FurkanLilDude26
+
 ## Create your CA certificate (describe the command arguments)
 
 * `openssl req -new -x509 -days 365 -key private/cakey.pem -out cacert.pem`
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1b4753bc-439e-44ef-b5fd-6dae7d5563ca)
+
 > Fill out the prompts + record your entries
 > 
 > Make sure to use Joyce310 as organization name, org unit name, and common name when prompted
-
 
 
 
