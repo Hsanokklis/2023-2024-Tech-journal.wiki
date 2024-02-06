@@ -7,3 +7,22 @@
 > * Create a functioning CA and issue a certificate for a web server
 So using 2 VMs total: one a Web Server (make sure it's on default port 80), and another a Cert Authority.
 
+## Create the Certificate Authority 
+
+> Using the kali VM 
+
+**Choose a directory to store all keys and cirtificates** 
+* `mkdir /root/ca`
+* `cd /root/ca` 
+
+**Create directories `certs`, `crl`, `newcerts` and `private` 
+* `mkdir certs crl newcerts private` 
+* `touch index.txt` (_CA uses this file to keep track of certs_)
+* `echo 1000 > serial` (_used to assign serial #'s to certs_)
+* `nano /usr/lib/ssl/openssl.cnf` (_The default configuration file for openssl in kali_)
+
+
+
+
+
+
