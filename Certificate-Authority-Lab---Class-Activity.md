@@ -90,6 +90,19 @@ This command generated a self-signed X509 certificate with the validity period o
 > 
 > Make sure to use Joyce310 as organization name, org unit name, and common name when prompted
 
+## Create the certificate request on your web server
+
+> Using the Rocky VM 
+
+**Generate a private key for the web server and a certificate request file** 
+
+* `openssl req -newkey rsa:2048 -keyout websrv.key -out websrv.csr` 
+   * Do not need the 'extra' attributes
+   * Pw: FurkanLilDude26
+
+
+
+
 
 
 
