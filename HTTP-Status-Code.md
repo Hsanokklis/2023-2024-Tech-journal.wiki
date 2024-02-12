@@ -11,13 +11,6 @@
 | `102 Processing`| `202 Accepted`| `Permanent Redirect`| `306 Use Proxy`| `403 Forbbiden`|`Bad Gateway`|
 | `103 Early Hints`| `204 No Content`| `308 Permanent Redirect` | `404 Not found`|` 503 Service Unavailable`|
  
-
-
-
-
-
-
-
 > * https://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html
 > * https://en.wikipedia.org/wiki/List_of_HTTP_status_codes
 
