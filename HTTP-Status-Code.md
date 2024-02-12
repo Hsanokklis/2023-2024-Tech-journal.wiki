@@ -66,15 +66,34 @@ Use a browser and connect to `192.168.4.242` on port `8090`. You should see a lo
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2993eb28-ba3d-4c76-9640-9d085ea59b47)
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b7719ba6-dbea-4007-9e2d-21dc6f136ea5).168
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b7719ba6-dbea-4007-9e2d-21dc6f136ea5).
 
 Then using CLI tools, connect to `192.168.4.242` on port `8090`, you should be able to generate a 401 error. 
 
-I used netcat to connect to the webserver 
+I used netcat to connect to the webserver and was able to get the 401 error 
 
 `echo -ne 'HEAD / HTTP/1.1\r\nHost: 10.0.17.23 \r\n\r\n' | nc 192.168.4.242 8090`
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1a40e2b9-7848-4bbd-8875-6cb583f4f331)
+
+## Trigger a 403 Forbidden Error
+
+Using CLI tools connect to `192.168.4.243` and request the file `/private/file.html`. You should receive a 403 error. 
+
+I used telnet on port 80 to get the `403 forbidden error`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/47479e1e-7f45-4891-9d93-695f0dee87ca)
+
+**Here is the example on a web-browser** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cbd2410d-a817-4218-951c-79cab3c571d7)
+
+> `401 Unauthorized vs `403 Forbidden`
+> 
+> 401 means that the user does not have the valid credentials to access the resource. Whereas the 403 error means that the users has valid credentials but lacks valid permissions. 
+
+
+
 
 
 
