@@ -59,7 +59,7 @@ _Disadvantages:_
 
 * Dependency Conflicts - jails might needs different versions of the same libraries or software
 
-* Compatability Challenges - 
+* Compatibility Challenges - 
 
 **VNET Jails**
 
