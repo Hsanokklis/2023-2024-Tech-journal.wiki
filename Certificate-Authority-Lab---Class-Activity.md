@@ -100,6 +100,24 @@ This command generated a self-signed X509 certificate with the validity period o
    * Do not need the 'extra' attributes
    * Pw: FurkanLilDude26
 
+This command generates a new RSA key pair with a key length of 2048 bits. The private key is saved in a file named `websrv.key` and a corresponding certificate signing request (CSR) is saved in a file named `websrv.csr`
+
+**`openssl`**
+
+* This is the command-line tool for OpenSSL, which is an open-source implementation of the SSL and TLS protocols. OpenSSL provides cryptographic functions and utilities, including the generation of certificates and keys. 
+
+**`req`** 
+* subcommand of OpenSSL used for generating certificate requests and self-signed certificates, it stands for **request**. 
+
+**`-newkey rsa:2048`** 
+* specifies that a new key pair should be generated with the RSA algorithm with a key length of 2048 bits. 
+
+**`-keyout websrv.key`** 
+* specifies the path to the output file where the generated private key will be saved. In this case it will be saved to the file `websrv.key` 
+
+**`-out websrv.csr`** 
+* Specifies the path to the output file where the generated certificate signing request will be saved. 
+
 
 
 
