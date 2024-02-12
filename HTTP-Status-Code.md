@@ -12,7 +12,7 @@
 | ---| --- | --- | ---| --- | 
 |`100 Continue`| `200 OK` | `301 Move permanently`| `400 Bad Request` | `500 Internal Server Error`| 
 |`101 Switching Protocols`| `201 Created`| `304 Not Modified`| `401 Unauthorized`| `501 Not Implemented`| 
-| `102 Processing`| `202 Accepted`| `Permanent Redirect`| `306 Use Proxy`| `403 Forbbiden`|`Bad Gateway`|
+| `102 Processing`| `202 Accepted`|`306 Use Proxy`| `403 Forbbiden`|`502 Bad Gateway`|
 | `103 Early Hints`| `204 No Content`| `308 Permanent Redirect` | `404 Not found`|` 503 Service Unavailable`|
  
 
