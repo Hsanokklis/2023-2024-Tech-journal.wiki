@@ -1,4 +1,6 @@
-[[Lab 02]] 
+[[Lab 02: Docker and Dockerized Wordpress]] 
+
+[[Project: Docker]]
 
 [[FreeBSD Jails and Containers]]
 
