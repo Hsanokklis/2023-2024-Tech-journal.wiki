@@ -154,8 +154,20 @@ This command tells OpenSSL's CA subcommand to sign the certificate signing reque
 **`-out websrv.crt`** 
 * specifies the path the signed certificate will be saved to 
 
-**`-infiles websrv.csr` 
+**`-infiles websrv.csr`**
 * specifies the path to the input file containing the certificate signing request (CSR) that needs to be signed. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c1b0cb4e-1bed-4c62-863b-21ea913fa1aa)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b70f5077-04a9-4464-a26e-0aa7b1c17e6f)
+
+## SCP `websrv.crt` back to the web server
+
+Using SCP, transfer the websrv.crt file back to the web server.
+
+
+
+
 
 
 
