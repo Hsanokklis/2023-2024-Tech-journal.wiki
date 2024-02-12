@@ -88,7 +88,7 @@ I used telnet on port 80 to get the `403 forbidden error`
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cbd2410d-a817-4218-951c-79cab3c571d7)
 
-> `401 Unauthorized vs `403 Forbidden`
+> `401 Unauthorized` vs `403 Forbidden`
 > 
 > 401 means that the user does not have the valid credentials to access the resource. Whereas the 403 error means that the users has valid credentials but lacks valid permissions. 
 
