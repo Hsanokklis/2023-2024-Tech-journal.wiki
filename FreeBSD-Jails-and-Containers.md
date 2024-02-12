@@ -1,0 +1,51 @@
+### **Jails with Chroot** 
+
+Jails build upon the **chroot** concept, which is used to change the root directory of a set of processes. This creates a safe environment, separate from the rest of the system. 
+
+* Processes created in the chrooted environment can not access files or resources outside of it
+* If an attacker compromises a service running in a chrooted environment, they shouldn't be able to compromise an entire system. 
+
+### **Chroot limitations**
+
+* Suited for easy tasks that don't require flexibility or complex, advanced features 
+* There have been many ways to escape from a chrooted environment 
+
+Jails improve upon the chrooted environment. In the traditional Chroot environment, processes are limited to the parts of the file system they can access. The rest of the system resources, system users, running processes, and networking subsystem are shared by the chrooted processes and the processes of the host system. Jails expands this model by virtualizing access to the file system, the set of users, and the networking subsystem. 
+
+### **Types of Jails** 
+
+**Thick Jails**
+
+In a thick jail, a complete copy of the base system is replicated within the jail's environment. This means that the jail has its own separate instance of the FreeBSD base system, including libraries, executables, and configuration files. 
+
+* Thought of as a complete standalone FreeBSD installation, running within the confines of the host system. 
+
+_Advantages:_ 
+
+* High degree of isolation - processes are isolated from the host system and other jails
+
+* Independence - can have different versions of libraries, configurations and software than the host system or other jails
+
+* Security - Vulnerabilities or issues affecting the jail environment won't directly impact the host or other jails
+
+_Disadvantages:_ 
+
+* Resources Overhead - consume more resources compared to thin jails due the jail having its own separate base system. 
+
+* Maintenance - each jail requires its own maintenance and updates for its base system
+
+**Thin Jails** 
+
+**VNET Jails**
+
+**Linux Jails** 
+
+
+*** 
+_Link used: https://docs.freebsd.org/en/books/handbook/jails/_
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e8d7db41-b4a6-4a08-b4d5-f7de044335b9)
+
+
+
+
