@@ -63,8 +63,13 @@ _Disadvantages:_
 
 **VNET Jails**
 
+A FreeBSD VNET jail is a virtualized environment that allows for the isolation and control of network resources for processes running within it. It provides a high level of network segmentation and security by creating a separate network stack for processes within the jail, ensuring that network traffic within the jail is isolated from the host system and other jails. 
+
+VNET jails add a network configuration mechanism, so VNET jails can be thick or thin jails. 
+
 **Linux Jails** 
 
+A feature of the FreeBSD OS that enables the use of Linux binaries and applications within a FreeBSD jail. The purpose of the Linux jail is to facilitate the execution of Linux software on a FreeBSD system without needing a separate Linux VM or environment. 
 
 *** 
 _Link used: https://docs.freebsd.org/en/books/handbook/jails/_
