@@ -33,6 +33,8 @@ So using 2 VMs total: one a Web Server (make sure it's on default port 80), and 
 
 `openssl genrsa -des3 -out private/cakey.pem 2048`
 
+This command generated a self-signed X509 certificate with the validity period of 365 using a private key located at `private/cakey.pem`, and saves the generated certificate in a file named `cacert.pem`
+
 **`openssl`**
 
 * This is the command-line tool for OpenSSL, which is an open-source implementation of the SSL and TLS protocols. OpenSSL provides cryptographic functions and utilities, including the generation of certificates and keys. 
@@ -79,11 +81,12 @@ So using 2 VMs total: one a Web Server (make sure it's on default port 80), and 
 **`-out cacert.pem`** 
 * Where the output file will be saved, ie it will be saved to `cacert.pem`
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1b4753bc-439e-44ef-b5fd-6dae7d5563ca)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/eac87b12-56a3-4b74-9e17-2eec3bea5427)
 
 > Fill out the prompts + record your entries
 > 
 > Make sure to use Joyce310 as organization name, org unit name, and common name when prompted
+
 
 
 
