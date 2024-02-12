@@ -59,7 +59,7 @@ _Disadvantages:_
 
 * Dependency Conflicts - jails might needs different versions of the same libraries or software
 
-* Compatibility Challenges - 
+* Compatibility Challenges - applications within the thin jail might encounter compatibility issues if they assume a certain base system environment that differs from the shared components provided by the template. 
 
 **VNET Jails**
 
