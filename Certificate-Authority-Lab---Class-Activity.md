@@ -118,7 +118,14 @@ This command generates a new RSA key pair with a key length of 2048 bits. The pr
 **`-out websrv.csr`** 
 * Specifies the path to the output file where the generated certificate signing request will be saved. 
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0a9344d1-85a9-4af4-afc1-ef53ab168eae)
 
+### SCP the CSR file to the Certificate Authority
+
+> Secure Copy (SCP): 
+> * `Scp` allows files to be copied to, from or between different hosts. It uses `ssh` for data transfer and provides the same authentication and same level of security as `ssh`. 
+> 
+> https://www.hypexr.org/linux_scp_help.php
 
 
 
