@@ -30,6 +30,8 @@ _In the network tab below you can see the 404 status code in the Header of the H
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/25938b09-f91d-48ef-a756-ffc2d085b48d)
 
+_Link: https://www.udacity.com/blog/2021/03/creating-an-html-404-error-web-page.html_
+
 
 
 
