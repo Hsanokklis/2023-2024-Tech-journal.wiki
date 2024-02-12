@@ -48,7 +48,10 @@ _In the network tab below you can see the 404 status code in the Header of the H
 _Link: https://www.udacity.com/blog/2021/03/creating-an-html-404-error-web-page.html_
 
 
-## Trigger a 400 Bad Request` Error 
+## Trigger a `400 Bad Request` Error 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/01d0b7be-913d-43a8-b00a-eed1ccc024e3)
+
 
 
 
