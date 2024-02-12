@@ -43,7 +43,25 @@ So using 2 VMs total: one a Web Server (make sure it's on default port 80), and 
 
 **`openssl`**
 
-* This is the commnad-line tool for OpenSSL, which is an open-source implementation of the SSL and TLS protocols. OpenSSL provides cryptographic functions and utilities, including the generation of certificates and keys. 
+* This is the command-line tool for OpenSSL, which is an open-source implementation of the SSL and TLS protocols. OpenSSL provides cryptographic functions and utilities, including the generation of certificates and keys. 
+
+**`req`** 
+* subcommand of OpenSSL used for generating certificate requests and self-signed certificates, it stands for **request**. 
+
+**`-new`** 
+* This option specifies that a new certificate should be generated
+
+**`-x509`** 
+* Tells OpenSSL to create a self-signed certificate rather than a certificate signing request(CSR). X509 is a standard that defines the format of public key certificates. 
+
+**`-days 365`** 
+* Validity period of the certificate is being generated in days and this one will be valid for 365 days. 
+
+**`-key private/cakey.pem`**
+* Specifies the path to the private key file `cakey.pem`
+
+**`-out cacert.pem`** 
+* Where the output file will be saved, ie it will be saved to `cacert.pem`
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1b4753bc-439e-44ef-b5fd-6dae7d5563ca)
 
