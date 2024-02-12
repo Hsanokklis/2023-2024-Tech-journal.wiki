@@ -15,6 +15,24 @@
 | `102 Processing`| `202 Accepted`|`306 Use Proxy`| `403 Forbbiden`|`502 Bad Gateway`|
 | `103 Early Hints`| `204 No Content`| `308 Permanent Redirect` | `404 Not found`|` 503 Service Unavailable`|
  
+## Trigger a 404 Error 
+
+There are a few different ways to trigger a 404 error: 
+
+* Type in the URL incorrectly 
+* Request a resources that has been deleted or moved 
+
+In this example I simply deleted one character from the URL to make it an incorrect domain and was able to get a 404 error. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f728603e-111c-43c3-8a67-326c71f73e15)
+
+In the network tab below you can see the 404 status code in the Header of the HTTP response. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/25938b09-f91d-48ef-a756-ffc2d085b48d)
+
+
+
+
 
 
 
