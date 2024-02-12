@@ -64,7 +64,18 @@ _Link: https://www.siteground.com/kb/http-error-400/#:~:text=The%20part%20of%20t
 
 Use a browser and connect to `192.168.4.242` on port `8090`. You should see a login prompt. 
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2993eb28-ba3d-4c76-9640-9d085ea59b47)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b7719ba6-dbea-4007-9e2d-21dc6f136ea5).168
+
 Then using CLI tools, connect to `192.168.4.242` on port `8090`, you should be able to generate a 401 error. 
+
+I used netcat to connect to the webserver 
+
+`echo -ne 'HEAD / HTTP/1.1\r\nHost: 10.0.17.23 \r\n\r\n' | nc 192.168.4.242 8090`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1a40e2b9-7848-4bbd-8875-6cb583f4f331)
+
 
 
 
