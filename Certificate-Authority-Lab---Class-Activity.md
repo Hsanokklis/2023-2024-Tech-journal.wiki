@@ -163,7 +163,11 @@ This command tells OpenSSL's CA subcommand to sign the certificate signing reque
 
 ## SCP `websrv.crt` back to the web server
 
-Using SCP, transfer the websrv.crt file back to the web server.
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1feb84b9-7143-4cfa-91aa-41ebdd2f7cce)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a269c142-6657-4ae3-8510-363b9d5f194b)
+
+
 
 
 
