@@ -22,6 +22,18 @@ There are a few different ways to trigger a 404 error:
 * Type in the URL incorrectly 
 * Request a resources that has been deleted or moved 
 
+### Triggering the Error using CLI tools
+
+I used telnet on port 80 to try and retrieve a resource from my webserver. The funny thing is this time I wasn't attempting to to get the error, but I just so happened to. Turns out that I spelt a file name incorrectly, as you can see in the explanation below so when I tried to retrieve the file with the correctly spelling the server could not find it. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/490bf8e2-7155-4975-a8d7-ed3f5ac69f43)
+
+If you look closely you can see the reason this issue is cause is because I spelt **Detroit** wrong in the `aboutDetroit.html` file, so when I requested the resource the server didn't have a file that matched my request and sent back the `404 Not Found` HTTP status code. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d0ade648-fcea-4a61-b299-346da5709e7f)
+
+### Triggering the Error in the web browser
+
 _In this example I simply deleted one character from the URL to make it an incorrect domain and was able to get a 404 error._
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f728603e-111c-43c3-8a67-326c71f73e15)
