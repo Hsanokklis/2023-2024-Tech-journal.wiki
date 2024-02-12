@@ -33,7 +33,8 @@ So using 2 VMs total: one a Web Server (make sure it's on default port 80), and 
 
 `openssl genrsa -des3 -out private/cakey.pem 2048`
 
-This command generated a self-signed X509 certificate with the validity period of 365 using a private key located at `private/cakey.pem`, and saves the generated certificate in a file named `cacert.pem`
+This command generates a 2048-bit RSA private key and encrypts it using the triple DES algorithm. The private key is saved in a file named `cakey.pem` located in the `private` directory. 
+
 
 **`openssl`**
 
@@ -58,6 +59,8 @@ This command generated a self-signed X509 certificate with the validity period o
 ## Create your CA certificate 
 
 * `openssl req -new -x509 -days 365 -key private/cakey.pem -out cacert.pem`
+
+This command generated a self-signed X509 certificate with the validity period of 365 using a private key located at `private/cakey.pem`, and saves the generated certificate in a file named `cacert.pem`
 
 **`openssl`**
 
