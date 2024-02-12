@@ -127,6 +127,46 @@ This command generates a new RSA key pair with a key length of 2048 bits. The pr
 > 
 > https://www.hypexr.org/linux_scp_help.php
 
+* `scp websrv.csr champuser@10.0.17.36:`/` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/48a9d5be-8c5f-4725-8241-e959d7d8aa9a)
+
+* once the file is copied to kali, move it to the `/ca` directory 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/849afabe-5979-428a-82fa-bcf7d3705b22)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/19df7532-4aa4-4784-a94a-0899506000f5)
+
+## Sign the certificate on the Certificate Authority
+
+**On the Certificate Authority Server** 
+
+`openssl ca -out websrv.crt -infiles websrv.csr`
+
+This command tells OpenSSL's CA subcommand to sign the certificate signing request (CSR) contained in the file `websrv.csr` and save the resulting signed certificate in a file named `websrv.crt` 
+
+**`openssl`**
+* Command-line tool for OpenSSL 
+
+**`ca`** 
+* openSSL uses this for performing CA operations. 
+
+**`-out websrv.crt`** 
+* specifies the path the signed certificate will be saved to 
+
+**`-infiles websrv.csr` 
+* specifies the path to the input file containing the certificate signing request (CSR) that needs to be signed. 
+
+
+
+
+
+
+
+
+
+
+
 
 
 
