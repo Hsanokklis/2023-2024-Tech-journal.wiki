@@ -50,7 +50,7 @@ _Link: https://www.udacity.com/blog/2021/03/creating-an-html-404-error-web-page.
 
 ## Trigger a `400 Bad Request` Error 
 
-I used used telnet on port 80 to connect to my webserver and request a resource. I triggered the 400 error by typing `HTTP\1.1` instead of `HTTP/1.1`. This was a bad request of the users end, and the server could not process the request since it was not the correct syntax. 
+I used used telnet on port 80 to connect to my webserver and request a resource. I triggered the 400 error by typing `HTTP\1.1` instead of `HTTP/1.1` in my request. This was a bad request on the users end, and the server could not process the request since it was not the correct syntax. 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/89eb4690-4f7e-4939-a7fe-fc2fe3694492)
 
@@ -59,6 +59,14 @@ I used used telnet on port 80 to connect to my webserver and request a resource.
 > 400 errors have more to do with incorrect syntax of a request whereas 404 errors have correct syntax but the server cannot find the resource that was requested. 
 
 _Link: https://www.siteground.com/kb/http-error-400/#:~:text=The%20part%20of%20this%20URL,%E2%80%9CBad%20Request%20400%E2%80%B3%20error._
+
+## Trigger a `401 Unauthorized` request 
+
+Use a browser and connect to `192.168.4.242` on port `8090`. You should see a login prompt. 
+
+Then using CLI tools, connect to `192.168.4.242` on port `8090`, you should be able to generate a 401 error. 
+
+
 
 
 
