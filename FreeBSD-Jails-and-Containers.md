@@ -36,6 +36,31 @@ _Disadvantages:_
 
 **Thin Jails** 
 
+A thin jail is a type of FreeBSD jail that replicates a substantial portion, but not all, of the base system within the isolated environment. A thin jail shares the base system using OpenZFS snapshots or NullFS mounts from a template. Only a minimal subset of the base system is duplicated for each thin jail, resulting in less resource consumption compared to a thick jail. This means that thin jails have less isolation and independence. Changes in shared components could potentially affect multiple thin jails simultaneously. 
+
+> [OpenZFS](https://en.wikipedia.org/wiki/OpenZFS) is an open-source implementation of the ZFS file system and volume manager
+
+_Advantages:_ 
+
+* Resource Efficiency - share most of the base system so they consume less disk space and memory. This allows you to run more jails on the same hardware. 
+
+* Faster Deployment - Creating and launching thin jails is faster compared to thick jails. 
+
+* Unified Maintenance - Updates and maintenance of common base system components only need to be done once on the host 
+
+* Shared Resources - Jails can easily share common resources with the host system. Can lead to more efficient disk caching and improved performance for applications within the jail. 
+
+
+_Disadvantages:_
+
+* Reduced Isolation - Vulnerabilies/Issues affecting shared components could potentially impact multiple jails simultaneously
+
+* Security Concerns - Reduced isolation can pose security risk as one jail being compromised can lead to the compromise of other jails or the host system. 
+
+* Dependency Conflicts - jails might needs different versions of the same libraries or software
+
+* Compatability Challenges - 
+
 **VNET Jails**
 
 **Linux Jails** 
