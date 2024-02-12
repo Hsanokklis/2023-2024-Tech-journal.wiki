@@ -41,11 +41,16 @@ So using 2 VMs total: one a Web Server (make sure it's on default port 80), and 
 
 * `openssl req -new -x509 -days 365 -key private/cakey.pem -out cacert.pem`
 
+**`openssl`**
+
+* This is the commnad-line tool for OpenSSL, which is an open-source implementation of the SSL and TLS protocols. OpenSSL provides cryptographic functions and utilities, including the generation of certificates and keys. 
+
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1b4753bc-439e-44ef-b5fd-6dae7d5563ca)
 
 > Fill out the prompts + record your entries
 > 
 > Make sure to use Joyce310 as organization name, org unit name, and common name when prompted
+
 
 
 
