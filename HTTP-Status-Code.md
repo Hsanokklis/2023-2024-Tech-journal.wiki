@@ -50,7 +50,7 @@ _Link: https://www.udacity.com/blog/2021/03/creating-an-html-404-error-web-page.
 
 ## Trigger a `400 Bad Request` Error 
 
-I used used telnet on port 80 to connect to my webserver and request a resource. 
+I used used telnet on port 80 to connect to my webserver and request a resource. I triggered the 400 error by typing `HTTP\1.1` instead of `HTTP/1.1`. This was a bad request of the users end, and the server could not process the request since it was not the correct syntax. 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/89eb4690-4f7e-4939-a7fe-fc2fe3694492)
 
