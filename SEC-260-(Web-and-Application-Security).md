@@ -25,3 +25,9 @@ Internet applications run on the application layer of the OSI model. In order to
 
 [[Week 4.1 CAs and PKI]]
 
+[[Week 4.2 Quiz]]
+
+[[Week 5.1 Hashes and Digital Certs]] 
+
+
+
