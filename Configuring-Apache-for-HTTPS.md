@@ -42,7 +42,7 @@
 
 **Browse to your server using HTTPS - You should have success** 
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/73b2df98-50df-42cf-95c5-a868a16444d2)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b20c89be-28aa-439c-a575-a87e190a65cf)
 
 _Success!!!! Yippeee!_
 
