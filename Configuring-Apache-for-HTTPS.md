@@ -44,7 +44,8 @@
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b20c89be-28aa-439c-a575-a87e190a65cf)
 
-_Success!!!! Yippeee!_
+> You will see above that I was able to browse to my website using HTTPS but the browser still does not trust it so that is why it is crossed out. 
+
 
 
 
