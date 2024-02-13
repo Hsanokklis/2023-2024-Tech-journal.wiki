@@ -24,8 +24,29 @@
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7af14711-40ce-4bf0-b2d8-1d68560c012d)
 
-
 * Find SSLCertificateKeyFile and make sure the path and filename match your key file
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2dc0bbe1-bf88-4c1f-8eef-2b609beefa15)
+
+**Update firewall to allow port 443 - reload firewall** 
+
+* `firewall-cmd --permanent --add-port=443/tcp`
+* `firewall-cmd --reload`
+* `firewall-cmd --list-all`
+
+**Restart httpd**
+
+* systemctl restart httpd
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8edd7e71-de62-4381-9590-86defcc0b443)
+
+**Browse to your server using HTTPS - You should have success** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/73b2df98-50df-42cf-95c5-a868a16444d2)
+
+_Success!!!! Yippeee!_
+
+
 
 
 
