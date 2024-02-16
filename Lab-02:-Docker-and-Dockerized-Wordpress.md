@@ -52,6 +52,23 @@ _Links used:_
 * _https://linuxconfig.org/how-to-configure-static-ip-address-on-ubuntu-18-04-bionic-beaver-linux_ 
 * _https://stackoverflow.com/questions/67749581/ubuntu-2004-netplan-errorerror-in-network-definition-unknown-key-nameservers_
 
+### Change the Hostname to `docker01-hannelore` 
+
+* `hostnamectl set-hostname docker01-hannelore`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7ea7f6db-6693-496c-a3c4-9774fd65278d)
+
+> You can also change the "pretty" hostname which is the hostname that is displayed to the user and not the one that other devices know the machine by. The command for that is `hostnamectl set-hostname "new-hostname" --pretty`
+
+_Link used: https://phoenixnap.com/kb/ubuntu-20-04-change-hostname_ 
+
+
+
+
+
+
+
+
 
 
 
