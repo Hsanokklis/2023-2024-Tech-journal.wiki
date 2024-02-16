@@ -103,18 +103,29 @@ _Link used: https://www.ionos.com/help/server-cloud-infrastructure/getting-start
 
 ### Join `docker01-hannelore` to the domain 
 
-* 
+* `sudo apt-get realmd`
+* `realm discover hannelore.local` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/728c8059-2b8c-4cd7-9aae-6e96cdfd45e4)
+
+* `sudo apt install sssd sssd-tools libnss-sss libpam-sss adcli samba-common-bin oddjob oddjob-mkhomedir packagekit` 
+* `sudo realm join hannelore.local`
+* `realm list` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4f255b3c-27f6-401b-b4ea-07c8ba1e11e2)
 
 
 > I changed this file in case this messes anything up 
 > * /etc/resolv.conf
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b3d61fb2-e082-4ab6-838c-a54c9addea1d)
+> 
+> So I followed a video and I did 
+> This is what the file is now after I have fixed my issue: 
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/747384cb-7df6-4589-9e82-267d72400c09)
+> 
+> this fucker ---> https://youtu.be/3TPgxpjgYsU?feature=shared
 
-* `realm discover hannelore.local` 
-
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/728c8059-2b8c-4cd7-9aae-6e96cdfd45e4)
-
-* `
 
 
 
