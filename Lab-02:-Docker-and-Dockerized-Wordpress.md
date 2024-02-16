@@ -148,17 +148,87 @@ _Link used: https://www.ionos.com/help/server-cloud-infrastructure/getting-start
 
 ## Install Docker
 
-````
-sudo apt update 
-sudo apt install apt-transport-https ca-certificates curl software-properties-common
-curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
-sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"
-apt-cache policy docker-ce
-
-````
-
+* `sudo apt update` 
+* `sudo apt install apt-transport-https ca-certificates curl software-properties-common`
+* `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
+* `sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"`
+* `apt-cache policy docker-ce`
+* `sudo apt install docker-ce` 
+* `sudo systemctl status docker` 
 
 _Link used: https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04_
+
+## Deliverable 2.  Confirm the Docker Service is running 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b7258ca7-055e-4bf3-a1bd-b0bea53f3e36)
+
+## Deliverable 3.  Confirm that your sudo user can access and print out version information 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7f7e7fa1-d674-4c97-a590-ca2c42ba7ae6)
+
+## `Docker Hello-World`
+
+## Deliverable 4.  After running the docker hello world application as your named user & providing a screenshot similar to the one below, explain what has happened? 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8e8ea363-213a-4828-9a70-8bdbd1c8e93e)
+
+## Install Docker-Compose
+
+* `sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`
+* `sudo chmod +x /usr/local/bin/docker-compose`
+* `docker-compose --version`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c3c20915-6f50-4791-ae65-d575a94e350c)
+
+## Deliverable 5.  Provide a screenshot similar to the one below that shows the docker-compose version.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/54047b63-c155-4fde-8c75-1fb795cff2cd)
+
+## Hello SYS265
+
+The following command pulls down an Arch Linux based [docker image](https://hub.docker.com/_/archlinux), invokes it in a container, and runs /bin/echo "HELLO SYS265 SNOWY DAYS '' before deleting the container.
+
+* `docker run --rm archlinux:latest /bin/echo "HELLO SYS265 SNOWY DAYS"`
+
+## Deliverable 6.  Provide a screenshot similar to the one below showing your "Hello Message"
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a41b5912-e6ad-45c3-8ceb-584f7d650821)
+
+**Listing docker images**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9e05ba95-abce-42f3-81fe-897b94d8a3f3)
+
+## Docker Arch Linux Container
+
+**do the following commands:**
+* `cat /etc/lsb-release` 
+    * Print out the current version of Ubuntu on docker01
+* `echo "Current Kernal is: $(uname -a)"` 
+       * Print out the current version of docker01's linux kernel.
+* `docker run -it archlinux /bin/uname -a 
+        * Invoke a container of the stored Ubuntu image as well as an interactive bash command prompt.
+        * Print out the kernel being used by the Ubuntu container.
+   
+
+Deliverable 7.  Provide a screenshot similar to the one below and an answer to the question:  Based upon the version of kernels you see displayed within and outside of the container, what do you think is going on?
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
 
 
 
