@@ -210,7 +210,7 @@ The following command pulls down an Arch Linux based [docker image](https://hub.
      * Print out the kernel being used by the Ubuntu container.
    
 
-Deliverable 7.  Provide a screenshot similar to the one below and an answer to the question:  Based upon the version of kernels you see displayed within and outside of the container, what do you think is going on?
+## Deliverable 7.  Provide a screenshot similar to the one below and an answer to the question:  Based upon the version of kernels you see displayed within and outside of the container, what do you think is going on?
 
 
 
