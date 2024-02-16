@@ -12,7 +12,7 @@
 > * Network System (LAN) 
 > * DNS records 
 > * hostname 
-> * domain suffix 
+> * domain suffix (joining the domain) 
 > * named sudo user 
 > * disable remote root SSH
 > 
@@ -88,6 +88,31 @@ _Link used: https://stackoverflow.com/questions/38113380/how-do-i-stop-cloud-ini
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6371c93f-07fc-40ec-a6ce-31dcc9d45452)
 
 _Link used: https://www.ionos.com/help/server-cloud-infrastructure/getting-started/important-security-information-for-your-server/deactivating-the-ssh-root-login/_
+
+
+### Create DNS records for `docker01-hannelore` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/90f46703-c969-4ee5-a236-cdf3ff1b7a72)
+
+### Join `docker01-hannelore` to the domain 
+
+* 
+
+
+> I changed this file in case this messes anything up 
+> * /etc/resolv.conf
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b3d61fb2-e082-4ab6-838c-a54c9addea1d)
+
+* `realm discover hannelore.local` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/728c8059-2b8c-4cd7-9aae-6e96cdfd45e4)
+
+* `
+
+
+
+
+
 
 
 
