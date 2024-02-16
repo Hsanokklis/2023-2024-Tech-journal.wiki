@@ -138,6 +138,22 @@ _Link used: https://www.ionos.com/help/server-cloud-infrastructure/getting-start
 
 ## Deliverables
 
+### Deliverable 1.  Screenshot showing PuTTY or powershell SSH session from mgmt01 (use hostname, not ip address).  Elevate to root using sudo -i and within the session, ping champlain.edu. 
+
+**Successful SSH to `docker01-hannelore`**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5fdeb1ce-2094-4802-8341-27d2c7e668e5)
+c;
+
+**sudo, hostname and ping**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8f4d3012-b817-4a71-9ca6-d562c560868b)
+
+
+
+
+
+
 
 
 
