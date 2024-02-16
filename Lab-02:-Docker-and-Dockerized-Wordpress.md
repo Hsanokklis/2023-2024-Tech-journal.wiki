@@ -60,11 +60,11 @@ _Links used:_
 
 > You can also change the "pretty" hostname which is the hostname that is displayed to the user and not the one that other devices know the machine by. The command for that is `hostnamectl set-hostname "new-hostname" --pretty`
 
-_Link used: https://phoenixnap.com/kb/ubuntu-20-04-change-hostname_ 
-
 * `sudo vi /etc/hosts`
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f2b9644f-7773-48d2-82bc-b1d79a4dba30)
+
+_Link used: https://phoenixnap.com/kb/ubuntu-20-04-change-hostname_ 
 
 _Link: https://pimylifeup.com/ubuntu-hosts-file/_
 
