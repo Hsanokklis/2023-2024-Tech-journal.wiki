@@ -1,0 +1,65 @@
+> ### Pre Lab Info and Specifications: 
+> 
+> In this lab, we are using **ubuntu** rather than CentOS 
+> 
+> Will need to figure out how to use: 
+> * netplan to configure a static IP address using `/etc/netplan/00-installer-config.yaml` 
+> * update `cloud.cfg` to save the new hostname 
+> * manually update the hostname
+> * the hosts file 
+> 
+> **Configurations to be done:** 
+> * Network System (LAN) 
+> * DNS records 
+> * hostname 
+> * domain suffix 
+> * named sudo user 
+> * disable remote root SSH
+> 
+> _Note: Ubuntu has different groups for admins than CentOS. (Hint: use the id command as champuser to figure out what groups your named admin should be in)_
+
+***
+
+## `Docker01-hannelore` configuration
+
+### Connect `Docker01` to LAN 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/087a5e53-e7f0-4092-b988-c23a0aa45c3d)
+
+### Make a Named sudo user
+
+* `adduser hannelore` 
+* `usermod -aG sudo hannelore`
+* `groups hannelore`
+    * to view the group the new user is in 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7cccb4ce-b0f1-4c13-98dd-e3b4361d8f50)
+
+_Link used: https://www.digitalocean.com/community/tutorials/how-to-add-and-delete-users-on-ubuntu-20-04_
+
+### Configure Network settings with Netplan
+
+* `sudo vi /etc/netplan/00-installer-config.yaml`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e86b7932-3329-4430-918e-cf2cd528091f)
+
+* `sudo netplan apply`
+
+> NOTE: NETPLAN IS A LITTLE MENACE ABOUT INDENTATION, so you have to be exactly right with the indentation or the configuration will not work. 
+
+_Links used:_ 
+* _https://gal.vin/posts/2023/ubuntu-static-ip/_ 
+* _https://linuxconfig.org/how-to-configure-static-ip-address-on-ubuntu-18-04-bionic-beaver-linux_ 
+* _https://stackoverflow.com/questions/67749581/ubuntu-2004-netplan-errorerror-in-network-definition-unknown-key-nameservers_
+
+
+
+
+
+
+
+
+
+
+
+
