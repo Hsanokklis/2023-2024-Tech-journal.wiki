@@ -50,7 +50,11 @@
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/469bad53-2de0-4d42-8e1c-2ec025c1a6b3)
 
+> the log file contains the information for one connections. Once another connection is started it will be overridden with the new connection! 
+
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/af51a626-4ef2-4332-8102-6a8b57dd1f32)
+
+
 
 
 
