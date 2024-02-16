@@ -29,5 +29,7 @@ Internet applications run on the application layer of the OSI model. In order to
 
 [[Week 5.1 Hashes and Digital Certs]] 
 
+[[Week 5.2 Decrypting TLS]]
+
 
 
