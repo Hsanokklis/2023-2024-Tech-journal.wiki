@@ -62,6 +62,25 @@ _Links used:_
 
 _Link used: https://phoenixnap.com/kb/ubuntu-20-04-change-hostname_ 
 
+### update `cloud.cfg` to save the new hostname
+
+* `vi /etc/cloud/cloud.cfg`
+* add `hostname: docker01-hannelore` under `preserve_hostname: false` 
+   * this makes it so that `cloud.init` doesn't override the hostname on reboot
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b8eafec7-cfae-4c8d-9d90-b0e50aa2ca27)
+
+> alternatively you can use the command `sudo hostnamectl set-hostname my.persistent.hostname` to make the hostname persistant 
+
+> In Ubuntu (and other Linux distributions), cloud-init is a package that handles early initialization of cloud instances. It's commonly used in cloud computing environments like Amazon Web Services (AWS), Google Cloud Platform (GCP), Microsoft Azure, and others.
+> 
+> cloud-init facilitates the automatic configuration of instances when they boot up for the first time or when they're launched. It supports various cloud providers and allows you to specify configuration details like setting up users, SSH keys, hostname, networking, packages to install, and much more through configuration files.
+> 
+> https://cloudinit.readthedocs.io/en/latest/ 
+
+_Link used: https://stackoverflow.com/questions/38113380/how-do-i-stop-cloud-init-from-overwriting-my-hostname-on-aws-centos_ 
+
+
 
 
 
