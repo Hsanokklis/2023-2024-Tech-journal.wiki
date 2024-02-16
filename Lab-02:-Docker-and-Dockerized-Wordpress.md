@@ -66,6 +66,8 @@ _Link used: https://phoenixnap.com/kb/ubuntu-20-04-change-hostname_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f2b9644f-7773-48d2-82bc-b1d79a4dba30)
 
+_Link: https://pimylifeup.com/ubuntu-hosts-file/_
+
 > add the IP and hostname to the bottom
 
 
@@ -115,16 +117,23 @@ _Link used: https://www.ionos.com/help/server-cloud-infrastructure/getting-start
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4f255b3c-27f6-401b-b4ea-07c8ba1e11e2)
 
 
-> I changed this file in case this messes anything up 
-> * /etc/resolv.conf
+> TROUBLESHOOTING: I went down a rabbit hole when trying to join `docker01-hannelore` to the domain and I messed somethings up in my configurations. I followed [this video](https://youtu.be/3TPgxpjgYsU?feature=shared) to attempt and do this but ended up causing more issues then not. 
+> 
+> I did these commands: 
+> * `systemctl disable systemd-resolved.service`
+> * Editied the `/etc/resolve.conf` file 
+> * changed the name server to `10.0.5.5` 
+> 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b3d61fb2-e082-4ab6-838c-a54c9addea1d)
 > 
-> So I followed a video and I did 
-> This is what the file is now after I have fixed my issue: 
+> After doing this and editing the `resolv.conf` file, it disappeard and then my machine could not resolve the hostname of `docker01-hannelore`. To fix this I had to start the systemd-resolved service again with: 
+> * `systemctl enable systemd-resolved.service` 
+> * `systemctl start systemd-resolved.service`  
+> 
+> This fixed the issue and below is the file back and good after I joined the domain in the correct way. _(Maybe when a file says do no edit, you shouldn't edit it.)_
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/747384cb-7df6-4589-9e82-267d72400c09)
 > 
-> this fucker ---> https://youtu.be/3TPgxpjgYsU?feature=shared
 
 
 ## Deliverables
