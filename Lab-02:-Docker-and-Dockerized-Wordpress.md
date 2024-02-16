@@ -204,10 +204,10 @@ The following command pulls down an Arch Linux based [docker image](https://hub.
 * `cat /etc/lsb-release` 
     * Print out the current version of Ubuntu on docker01
 * `echo "Current Kernal is: $(uname -a)"` 
-       * Print out the current version of docker01's linux kernel.
-* `docker run -it archlinux /bin/uname -a 
-        * Invoke a container of the stored Ubuntu image as well as an interactive bash command prompt.
-        * Print out the kernel being used by the Ubuntu container.
+     * Print out the current version of docker01's linux kernel
+* `docker run -it archlinux /bin/uname -a`
+     * Invoke a container of the stored Ubuntu image as well as an interactive bash command prompt.
+     * Print out the kernel being used by the Ubuntu container.
    
 
 Deliverable 7.  Provide a screenshot similar to the one below and an answer to the question:  Based upon the version of kernels you see displayed within and outside of the container, what do you think is going on?
