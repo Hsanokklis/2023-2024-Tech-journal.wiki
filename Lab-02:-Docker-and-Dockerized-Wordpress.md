@@ -41,7 +41,7 @@ _Link used: https://www.digitalocean.com/community/tutorials/how-to-add-and-dele
 
 * `sudo vi /etc/netplan/00-installer-config.yaml`
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e86b7932-3329-4430-918e-cf2cd528091f)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6c45e9b1-2c12-478b-80d8-3e18335ec91d)
 
 * `sudo netplan apply`
 
@@ -65,10 +65,10 @@ _Link used: https://phoenixnap.com/kb/ubuntu-20-04-change-hostname_
 ### update `cloud.cfg` to save the new hostname
 
 * `vi /etc/cloud/cloud.cfg`
-* add `hostname: docker01-hannelore` under `preserve_hostname: false` 
+* add `hostname: docker01-hannelore` under `preserve_hostname: truehannelore` 
    * this makes it so that `cloud.init` doesn't override the hostname on reboot
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b8eafec7-cfae-4c8d-9d90-b0e50aa2ca27)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c2371eff-acca-42e2-af4e-3563285ee8d0)
 
 > alternatively you can use the command `sudo hostnamectl set-hostname my.persistent.hostname` to make the hostname persistant 
 
