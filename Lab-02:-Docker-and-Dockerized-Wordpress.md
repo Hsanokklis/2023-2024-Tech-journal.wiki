@@ -80,6 +80,14 @@ _Link used: https://phoenixnap.com/kb/ubuntu-20-04-change-hostname_
 
 _Link used: https://stackoverflow.com/questions/38113380/how-do-i-stop-cloud-init-from-overwriting-my-hostname-on-aws-centos_ 
 
+### disable remote root SSH
+
+* `sudo vi /etc/ssh/sshd_config`
+* Set `PermitRootLogin` to `no`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6371c93f-07fc-40ec-a6ce-31dcc9d45452)
+
+
 
 
 
