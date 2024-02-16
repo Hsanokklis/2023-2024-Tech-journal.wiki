@@ -127,6 +127,9 @@ _Link used: https://www.ionos.com/help/server-cloud-infrastructure/getting-start
 > this fucker ---> https://youtu.be/3TPgxpjgYsU?feature=shared
 
 
+## Deliverables
+
+
 
 
 
