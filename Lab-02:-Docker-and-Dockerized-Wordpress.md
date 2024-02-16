@@ -87,6 +87,7 @@ _Link used: https://stackoverflow.com/questions/38113380/how-do-i-stop-cloud-ini
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6371c93f-07fc-40ec-a6ce-31dcc9d45452)
 
+_Link used: https://www.ionos.com/help/server-cloud-infrastructure/getting-started/important-security-information-for-your-server/deactivating-the-ssh-root-login/_
 
 
 
