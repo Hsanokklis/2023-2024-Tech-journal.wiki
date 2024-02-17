@@ -236,9 +236,16 @@ _link used: https://docs.docker.com/engine/reference/commandline/container_run/_
 
 Take a look at your output, you should have a data element that looks similar to the one highlighted below, but likely not the same.
 
-
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d7aa90c3-3944-40ed-b9f3-e7c8d073cca9)
 
 _We will call this “PortX”_
+
+
+### Add port 49153/tcp to firewall
+
+Docker has configured **packet forwarding** on your base OS.  In this case, traffic destined to host port PortX/tcp will be sent to the containerized application listening on 5000/tcp.  You will need to allow the port (49153/tcp in this case) that shows up in docker ps through your firewalld firewall and reload.
+
+
 
 
 
