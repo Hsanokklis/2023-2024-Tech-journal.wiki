@@ -245,6 +245,21 @@ _We will call this “PortX”_
 
 Docker has configured **packet forwarding** on your base OS.  In this case, traffic destined to host port PortX/tcp will be sent to the containerized application listening on 5000/tcp.  You will need to allow the port (49153/tcp in this case) that shows up in docker ps through your firewalld firewall and reload.
 
+* `firewall-cmd --permanent --add-port=49153/tcp` 
+* `firewall-cmd --reload` 
+* `firewall-cmd --query-port=49153/tcp`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6c6a4168-96dc-43ac-847a-967e570501f4)
+
+## Deliverable 9.  Screenshot showing a browsing session between mgmt01 and docker01 on the port shown in docker ps (you may have another port)
+
+
+> To my distain, I finally had to download PuTTY to be able to complete this deliverable. I had to do it through the internet explorer, and had to get through the internet explorer security feature by manually listing the site as safe so I could download Putty. I was not able to download Edge or Chrome due to security policies on my machine but that is a later issue. 
+> 
+> https://www.ssh.com/academy/ssh/putty/windows
+
+
+
 
 
 
