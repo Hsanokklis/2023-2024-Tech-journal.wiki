@@ -214,6 +214,27 @@ The following command pulls down an Arch Linux based [docker image](https://hub.
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7df4072e-4da0-47d9-9ba1-1a90140e863b)
 
+## Docker Web Application
+
+The following command will pull down the image, application and dependencies associated with a simple python web application.
+* `docker run -d -P training/webapp python app.py` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ff04f968-c333-4e88-8a1f-ff412d1b651a)
+
+## Deliverable 8.  Research the docker run command.  What does the -d and -P mean?
+
+The `docker run` command runs a command in a new container which will pull and start the container. 
+
+`-d` or `--detach` means that it will run the container in the background and print the container ID. 
+
+` 
+
+_link used: https://docs.docker.com/engine/reference/commandline/container_run/_
+
+
+
+
+
 
 
 
