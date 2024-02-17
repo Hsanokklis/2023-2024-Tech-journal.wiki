@@ -212,6 +212,9 @@ The following command pulls down an Arch Linux based [docker image](https://hub.
 
 ## Deliverable 7.  Provide a screenshot similar to the one below and an answer to the question:  Based upon the version of kernels you see displayed within and outside of the container, what do you think is going on?
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7df4072e-4da0-47d9-9ba1-1a90140e863b)
+
+
 
 
 
