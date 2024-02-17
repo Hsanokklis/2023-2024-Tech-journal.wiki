@@ -218,18 +218,30 @@ The following command pulls down an Arch Linux based [docker image](https://hub.
 
 The following command will pull down the image, application and dependencies associated with a simple python web application.
 * `docker run -d -P training/webapp python app.py` 
+* `docker ps`
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ff04f968-c333-4e88-8a1f-ff412d1b651a)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1aa736d6-3779-44af-af07-d13b3c91d6a5)
 
 ## Deliverable 8.  Research the docker run command.  What does the -d and -P mean?
 
 The `docker run` command runs a command in a new container which will pull and start the container. 
 
-`-d` or `--detach` means that it will run the container in the background and print the container ID. 
+`-d` or `--detach` means that it will run the container in the background so that it doesn't occupy the current terminal session. 
 
-` 
+`P` or `--publish-all` will publish all exposed ports to random ports meaning that docker binds each exposed port within the container to a random port on the host machine. 
 
 _link used: https://docs.docker.com/engine/reference/commandline/container_run/_
+
+## Docker Networking
+
+Take a look at your output, you should have a data element that looks similar to the one highlighted below, but likely not the same.
+
+
+
+_We will call this “PortX”_
+
+
+
 
 
 
