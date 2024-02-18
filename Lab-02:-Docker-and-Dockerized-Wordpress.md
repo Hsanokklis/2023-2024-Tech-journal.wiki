@@ -365,6 +365,8 @@ volumes:
 
 ## Deliverable 10.  Provide a screenshot showing a completed Wordpress installation that contains reference to the course and your name.  You should be accessing it by hostname and not IP address.
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/260a8805-11b9-46e0-bda4-aa3bfbc2085b)
+
 
 
 
