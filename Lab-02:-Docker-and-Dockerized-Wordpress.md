@@ -260,6 +260,9 @@ Docker has configured **packet forwarding** on your base OS.  In this case, traf
 * `docker stop stoic_sutherland` 
 * `docker ps` 
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ba430660-b001-4f5b-8c07-b4ade1d29036)
+
+
 > TROUBLESHOOTING: For this deliverable I had to use a web browser to browse to docker01. I refused to do it on internet explorer, so I attempted to download Google chrome via internet explorer.  There were a few problems with doing this, but I highlighted my steps below --> 
 > 
 > * I found the Internet Explorer.exe in the C:\Program Files (86x) 
@@ -278,6 +281,18 @@ Docker has configured **packet forwarding** on your base OS.  In this case, traf
 > While going through all the trouble to get Google chrome I also decided to download Putty as I have been actively attempting to avoid it, but alas I should learn to use it eventually.
 > 
 > https://www.ssh.com/academy/ssh/putty/windows
+
+
+## Dockerized Wordpress
+
+In this example, we will use a docker compose file (docker-compose.yml) to identify the attributes of a wordpress installation to include the operating system, software and database dependencies. We will use docker-compose (as opposed to docker run) to bring up the container.
+
+> Docker Compose vs Docker 
+> 
+> A Dockerfile is a text document with a series of commands used to build a docker images. Docker compose is a tool for defining and running multi-container applications.
+> 
+> Docker run is entirely command line based, while docker-compose reads configuration data from a YAML file, and docker run can only start one container at a time, while docker compose will configure and run multiple.  
+
 
 
 
