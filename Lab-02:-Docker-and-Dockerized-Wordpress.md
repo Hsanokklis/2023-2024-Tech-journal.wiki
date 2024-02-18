@@ -301,6 +301,23 @@ Parse instructions on [Quickstart: Compose and WordPress](https://github.com/doc
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cb69983b-882b-4b63-80de-bb701e5482e4)
 
+**Make a project directory** 
+* `mkdir WordPressProject`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b3b30458-2e52-4849-9d17-cc70f24dac64)
+
+**Make a docker-compose file` 
+* `docker-compose.yml`
+* paste into VIM --> 
+   * 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7d4be6d9-b64d-4fdb-bf41-7349b3c00b63)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/17c22226-78df-426f-83b3-dc760d7446f6)
+
+
+
+
+
 
 
 
