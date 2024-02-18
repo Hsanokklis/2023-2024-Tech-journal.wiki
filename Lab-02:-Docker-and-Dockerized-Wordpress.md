@@ -241,15 +241,15 @@ Take a look at your output, you should have a data element that looks similar to
 _We will call this “PortX”_
 
 
-### Add port 32927/tcp to firewall
+### Add port 32768/tcp to firewall
 
 Docker has configured **packet forwarding** on your base OS.  In this case, traffic destined to host port PortX/tcp will be sent to the containerized application listening on 5000/tcp.  You will need to allow the port (49153/tcp in this case) that shows up in docker ps through your firewalld firewall and reload.
 
-* `firewall-cmd --permanent --add-port=49153/tcp` 
+* `firewall-cmd --permanent --add-port=32768/tcp` 
 * `firewall-cmd --reload` 
-* `firewall-cmd --query-port=49153/tcp`
+* `firewall-cmd --query-port=32768/tcp`
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6c6a4168-96dc-43ac-847a-967e570501f4)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1c05b8c0-8af4-4e28-aaee-3c0b1c8308cf)
 
 ## Deliverable 9.  Screenshot showing a browsing session between mgmt01 and docker01 on the port shown in docker ps (you may have another port)
 
