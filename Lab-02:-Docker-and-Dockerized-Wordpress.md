@@ -17,6 +17,7 @@
 > * disable remote root SSH
 > 
 > _Note: Ubuntu has different groups for admins than CentOS. (Hint: use the id command as champuser to figure out what groups your named admin should be in)_
+> 
 
 ***
 
@@ -358,19 +359,9 @@ volumes:
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8fd10911-2bac-4ef3-accf-fc20b39769eb)
 
+### Successful Connection to WordPress Via a browser!
 
-
-
-
-
-
-
-
-
-
-
-
-
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8d5f6d4c-99b8-4801-8f9b-d16adbbd1834)
 
 ## Deliverable 10.  Provide a screenshot showing a completed Wordpress installation that contains reference to the course and your name.  You should be accessing it by hostname and not IP address.
 
