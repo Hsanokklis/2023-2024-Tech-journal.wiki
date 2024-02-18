@@ -253,8 +253,12 @@ Docker has configured **packet forwarding** on your base OS.  In this case, traf
 
 ## Deliverable 9.  Screenshot showing a browsing session between mgmt01 and docker01 on the port shown in docker ps (you may have another port)
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a666230c-ab25-4b1c-92c6-29d996e72a91)
 
-
+**stop the testapp** 
+* `docker ps` 
+* `docker stop stoic_sutherland` 
+* `docker ps` 
 
 > TROUBLESHOOTING: For this deliverable I had to use a web browser to browse to docker01. I refused to do it on internet explorer, so I attempted to download Google chrome via internet explorer.  There were a few problems with doing this, but I highlighted my steps below --> 
 > 
