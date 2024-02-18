@@ -302,7 +302,7 @@ Parse instructions on [Quickstart: Compose and WordPress](https://github.com/doc
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cb69983b-882b-4b63-80de-bb701e5482e4)
 
-I did this using this guide --> https://upcloud.com/resources/tutorials/deploy-wordpress-with-docker-compose
+I did this using this guide --> https://github.com/docker/awesome-compose/blob/master/wordpress-mysql/compose.yaml
 
 **Make a project directory** 
 * `mkdir WordPressProject`
