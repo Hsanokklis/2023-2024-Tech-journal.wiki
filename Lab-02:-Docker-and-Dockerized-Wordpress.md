@@ -301,6 +301,8 @@ Parse instructions on [Quickstart: Compose and WordPress](https://github.com/doc
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cb69983b-882b-4b63-80de-bb701e5482e4)
 
+I did this using this guide --> https://upcloud.com/resources/tutorials/deploy-wordpress-with-docker-compose
+
 **Make a project directory** 
 * `mkdir WordPressProject`
 
@@ -308,11 +310,25 @@ Parse instructions on [Quickstart: Compose and WordPress](https://github.com/doc
 
 **Make a docker-compose file` 
 * `docker-compose.yml`
-* paste into VIM --> 
-   * 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7d4be6d9-b64d-4fdb-bf41-7349b3c00b63)
+* paste into Nano --> 
+   * shift right click 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3681d829-c0a0-4288-b99e-34cff3216bbb)
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/17c22226-78df-426f-83b3-dc760d7446f6)
+
+* `docker-compose up -d`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9f166965-1c79-474a-8d57-b63669504e8f)
+
+* `docker ps`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8fd10911-2bac-4ef3-accf-fc20b39769eb)
+
+
+
+
+
 
 
 
