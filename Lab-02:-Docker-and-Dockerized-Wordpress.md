@@ -287,11 +287,29 @@ Docker has configured **packet forwarding** on your base OS.  In this case, traf
 
 In this example, we will use a docker compose file (docker-compose.yml) to identify the attributes of a wordpress installation to include the operating system, software and database dependencies. We will use docker-compose (as opposed to docker run) to bring up the container.
 
-> Docker Compose vs Docker 
+> **Docker Compose vs Docker** 
 > 
 > A Dockerfile is a text document with a series of commands used to build a docker images. Docker compose is a tool for defining and running multi-container applications.
 > 
 > Docker run is entirely command line based, while docker-compose reads configuration data from a YAML file, and docker run can only start one container at a time, while docker compose will configure and run multiple.  
+> 
+> _https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/Docker-run-vs-docker-compose-Whats-the-difference#:~:text=The%20key%20difference%20between%20docker,will%20configure%20and%20run%20multiple._
+
+### Configure a wordpress image 
+
+Parse instructions on [Quickstart: Compose and WordPress](https://github.com/docker/awesome-compose/tree/master/wordpress-mysql) to create and configure a new wordpress image.Tip: There are plenty of related sites to achieve this.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cb69983b-882b-4b63-80de-bb701e5482e4)
+
+
+
+
+
+
+## Deliverable 10.  Provide a screenshot showing a completed Wordpress installation that contains reference to the course and your name.  You should be accessing it by hostname and not IP address.
+
+
+
 
 
 
