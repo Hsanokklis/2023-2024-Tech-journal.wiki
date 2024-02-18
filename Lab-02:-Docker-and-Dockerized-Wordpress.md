@@ -254,6 +254,8 @@ Docker has configured **packet forwarding** on your base OS.  In this case, traf
 ## Deliverable 9.  Screenshot showing a browsing session between mgmt01 and docker01 on the port shown in docker ps (you may have another port)
 
 
+
+
 > TROUBLESHOOTING: For this deliverable I had to use a web browser to browse to docker01. I refused to do it on internet explorer, so I attempted to download Google chrome via internet explorer.  There were a few problems with doing this, but I highlighted my steps below --> 
 > 
 > * I found the Internet Explorer.exe in the C:\Program Files (86x) 
