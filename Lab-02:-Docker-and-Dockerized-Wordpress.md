@@ -254,7 +254,22 @@ Docker has configured **packet forwarding** on your base OS.  In this case, traf
 ## Deliverable 9.  Screenshot showing a browsing session between mgmt01 and docker01 on the port shown in docker ps (you may have another port)
 
 
-> To my distain, I finally had to download PuTTY to be able to complete this deliverable. I had to do it through the internet explorer, and had to get through the internet explorer security feature by manually listing the site as safe so I could download Putty. I was not able to download Edge or Chrome due to security policies on my machine but that is a later issue. 
+> TROUBLESHOOTING: For this deliverable I had to use a web browser to browse to docker01. I refused to do it on internet explorer, so I attempted to download Google chrome via internet explorer.  There were a few problems with doing this, but I highlighted my steps below --> 
+> 
+> * I found the Internet Explorer.exe in the C:\Program Files (86x) 
+> * I attempted to get to the chrome download page, but it would not load so I went to `tools` and `trusted sites` and added google.com as a trusted site. 
+> * I attempted to set the security levels down, but I did not have access, so I ran Internet Explorer as Admin, and I was able to change the settings, but this still didn't work. 
+> * I ran the `msconfig` via the `run` application and enabled downloads and I also went into User Access Controls and turned it down to the lowest number. Doing this worked!
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7f88e15b-8961-483a-b281-cf3449e79fad)
+>
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b1a72dd8-e241-485e-9b0e-03d77829c117)
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3cfd1473-8465-4487-bf77-72eb41d3b833)
+> 
+> YOU SHOULD SET YOUR SECURITY POLICIES BACK TO THE DEFAULT ONCE YOU HAVE DOWNLOADED WHAT YOU NEED TO!
+> 
+> While going through all the trouble to get Google chrome I also decided to download Putty as I have been actively attempting to avoid it, but alas I should learn to use it eventually.
 > 
 > https://www.ssh.com/academy/ssh/putty/windows
 
