@@ -165,7 +165,7 @@ _Link used: https://www.digitalocean.com/community/tutorials/how-to-install-and-
 
 ## Deliverable 3.  Confirm that your sudo user can access and print out version information 
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7f7e7fa1-d674-4c97-a590-ca2c42ba7ae6)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/bd73f291-a964-4b7e-87cf-82b7d70b0d61)
 
 ## `Docker Hello-World`
 
