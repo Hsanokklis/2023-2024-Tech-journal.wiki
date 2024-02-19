@@ -1,1 +1,45 @@
-hello ur momj 
+The way I went about completing this project, created lots of troubleshooting issues. I initially installed both the nginx and firefly containers separately. I made sure each one could run in my browser separately. When it was time to combine them into one docker-compose.yml file, I had to move some things and add certain things to get everything working. Below are the troubleshooting issues that I had! 
+
+### Port 80 already in use 
+
+Due to a prior lab where we set up dockerized wordpress, port 80 was already being used to load wordpress. All I had to do to fix this error was stop the wordpress docker container. 
+
+* `sudo docker-compose down`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4ba2494f-52bd-4547-af38-5ca5f801955f)
+
+
+### Multiple Directories/docker-compose.yml files
+
+At first I created a `firefly` directory and a `nginx` directory under the `DockerProject` directory. I made a docker-compose.yml file in each directory and copied the yml data as instructed, into each file to get the services running. Doing this allowed both services to run separately, but made it harder to incorperate them into one file. To fix this I had to 
+* move the docker-compose.yml file and the other files up a directory from firefly to DockerProject with `mv docker-compose.yml ../` 
+* delete the `firefly` directory I made
+* delete the docker-compose.yml file in nginx 
+
+### default.conf vs nginx.conf 
+
+In my `Dockerfile` I originally had my conf file as default.conf from the tutorial I was following. It should have been nginx.conf. I made the nginx.conf file but forgot to switch it in the Dockerfile, so it wasn't able to find the file for a while. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fc0bca0b-d22c-4111-b702-d02b8fc04e20)
+
+### Name of container
+
+In the /nginx/nginx.conf file I needed to put the name of the container. I had to find this and it turned out it was `app`. I found this in the `docker-compose.yml` file. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d0429eea-5d48-4e1c-aec7-b5db4b2e4764)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b8c31ef0-f662-4325-abc6-3f16ecdf12b6)
+
+
+
+### image: nginx vs build: ./nginx
+
+When I was editing the docker-compose.yml file I changed the nginx part from build: ./nginx to image: nginx, which prevented it from working 
+
+This is the correct way it should have been written
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e0cb05dd-b142-4162-b597-50c3b4c33f70)
+
+
+### Issues with nginx container 
+
