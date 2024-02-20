@@ -79,9 +79,43 @@
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5b9c6abc-ffe2-42e3-b63d-fdfeca158a6c)
 
 **Why are was Wikipedia now able to load with no cert warnings?**
-* Wikipedia was able to run with no cert warning because we added the mitmproxy to to Trust Root Certification Authorities so now the browser recognizes the CA and says that the certificate is valid. 
+* Wikipedia was able to run with no cert warning because we added the mitmproxy to Trust Root Certification Authorities so now the browser recognizes the CA and says that the certificate is valid. 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1149dcf7-7e1c-4528-b7f0-92210c8ac6df)
+
+> View the Kali mitmproxy window. You can now see GET's and other traffic that would be encrypted in a traffic capture.
+> (You can now continue with secure Chrome - instead of the one you have started with .bat file)
+
+### Search for Champlain College in Wikipedia
+
+###  Review the MitmProxy output and find a request that shows the search for Champlain College.  
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/af3446ad-e1ff-4729-9027-3dbc67118cab)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8f63ce0d-f8a2-4784-bbe3-dcf755131dc9)
+
+
+### Capture a username and password
+
+> Go to any encrypted login page on the Windows VM.  You should be able to find the POST packet in the MITM Proxy Window on Kali.  Go into the details and you should see the user/pass. Post screenshot of the clear text password.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fcecb68e-9362-4592-97a3-ec3cf7da078a)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e64fdbb0-cf17-41c7-a7ab-97cf138f74c0)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
