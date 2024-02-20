@@ -31,5 +31,7 @@ Internet applications run on the application layer of the OSI model. In order to
 
 [[Week 5.2 Decrypting TLS]]
 
+[[Week 6.1 MiTM]]
+
 
 
