@@ -16,11 +16,23 @@ At first I created a `firefly` directory and a `nginx` directory under the `Dock
 * delete the `firefly` directory I made
 * delete the docker-compose.yml file in nginx 
 
+## Removing containers 
+
+Before I started changing and moving around containers, I forgot to stop the containers. So once I changed thing around and tried to start the containers again, I couldn't because there were containers with the same ones that I was trying to create already running. If you look at the error below, you will see what I am talking about. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2797f90b-bfd5-4f2e-9b2a-aa9a2ff81111)
+
+To fix this I used the command `sudo docker stop <container_name> and you can see the container names with `docker ps` 
+
+Then after that if you want to rebuilt the containers from scratch instead of just starting them again you can do that command `docker-compose build --no-cache` 
+
+
 ### default.conf vs nginx.conf 
 
 In my `Dockerfile` I originally had my conf file as default.conf from the tutorial I was following. It should have been nginx.conf. I made the nginx.conf file but forgot to switch it in the Dockerfile, so it wasn't able to find the file for a while. 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fc0bca0b-d22c-4111-b702-d02b8fc04e20)
+
 
 ### Name of container
 
