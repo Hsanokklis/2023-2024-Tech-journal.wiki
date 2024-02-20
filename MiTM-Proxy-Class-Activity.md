@@ -32,9 +32,84 @@
 
 * Go to settings 
 * Type Proxy 
-* Choose open your computer's proxy settings 
+* Choose change proxy settings 
 * Check "Use Proxy Server" 
 * Enter IP address of your **Kali VM** and port **8080**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3a43e8c5-848c-411f-88e1-be584f577de7)
+
+> **NOTE:** This process is being done manually for the purposes of demonstration of this lab.  However, malicious software can modify the configuration files for Firefox etc. and inject their own Proxies IP address.
+
+**In Chrome,** browse to a site like http://burlingtoncityarts.org . Watch the MITMProxy screen in Kali.  Notice how you can see all traffic.  That is how a standard proxy works.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/76e83dd7-be4c-485c-954d-d7c052bb9595)
+
+## **Intercept and View HTTPS Traffic**
+
+* In Chrome - Browse to https://login.comcast.net/login - you should receive some certificate errors - and after last weeks lab you should know why!
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0312e4a3-3491-4603-8001-e4adbb94492c)
+
+**Why is a certificate error displayed? (sentence or two)** 
+
+* The browser doesn't recognize the Certificate Authority of the Certificate since its the mitmproxy that we are using, so it says that the certificate is invalid.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/608ab4c1-1586-481d-a9cb-f7039a1370bf)
+
+**Malware can also add CA's to the certificate store - so:** 
+* Browse to [http://mitm.itLinks to an external site.](http://mitm.it/)
+* Click on the Windows icon (read the instructions first)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/704426c8-9458-42db-ba49-1c9bbc5c5ac0)
+
+
+> Note: if the site doesn't link, then View Source to view the raw HTML & it's relative reference. 
+
+* Click on the .p12 file to install the MiTM Proxy CA cert
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cb70c906-ae68-4820-b27f-4835c779a203)
+
+* Important: Make sure to change the Certificate Store during the certificate import. Select Trusted Root Certification Authorities.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c3690c29-341a-484e-b45f-4addda4b55f0)
+
+
+### **Browse to https://wikipedia.org - You should not receive any certificate warnings** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5b9c6abc-ffe2-42e3-b63d-fdfeca158a6c)
+
+**Why are was Wikipedia now able to load with no cert warnings?**
+* Wikipedia was able to run with no cert warning because we added the mitmproxy to to Trust Root Certification Authorities so now the browser recognizes the CA and says that the certificate is valid. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1149dcf7-7e1c-4528-b7f0-92210c8ac6df)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
