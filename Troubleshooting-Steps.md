@@ -41,5 +41,14 @@ This is the correct way it should have been written
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e0cb05dd-b142-4162-b597-50c3b4c33f70)
 
 
-### Issues with nginx container 
+### nginx name override
+
+After everything was seemingly fixed, the nginx browser was still overriding the firefly broswer. Turns out that the system was building the container with the name `nginx` with some of the configurations from before we change everything. I found that changing the name of the the `nginx` section fixed the issue. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/575f2329-23f4-45fc-bf53-6a4ebe64f95c)
+
+Here is what I changed it to, and once I did the system built a new container with this name instead of `nginx`. Once I did this, the problem was fixed. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/708a190a-1a44-465d-85d9-aaca495dcb75)
+
 
