@@ -103,6 +103,60 @@
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e64fdbb0-cf17-41c7-a7ab-97cf138f74c0)
 
+## Configure MITMProxy to modify the Victim’s network traffic in real-time.
+
+> By default MITMProxy is a **"confidentiality"** attack because the attacker is able to view information that is not intended for them to see. 
+> 
+> An **“availability”** attack would be performed if the attacker shuts down the proxy - in this case stops MITMProxy.  This prevents your partner from accessing the Internet because the proxy is no longer available.
+> 
+> A particularly dangerous type of attack is the **modification (integrity)** of data.  MITMProxy supports modifying data on the fly.  That means modifying data in transit.  MITMProxy can stop a connection, allow you to view it, and then arbitrarily modify data.  This is what SSL is supposed to protect you against, right?
+
+* on KALI type type `q` and answer yes to quit mitmproxy 
+* Restart mitmproxy with command 
+    * `sudo mitmproxy --map-remote "|https://champlain.edu|https://uvm.edu"
+* type https://champlain.edu in your web browser
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/210f47ed-65a4-4d32-89a8-a5df02b582b9)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ed3c7331-4cbe-41d1-8eed-4336ac506575)
+
+
+_Champlain.edu query_
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/dcace7cc-f796-4bab-8a1e-8cb4688b3e42)
+
+_uvm.edu results_
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/45918a44-0329-40bf-bef2-e7d94ed986f0)
+
+### Perform your own site replacement with terms and sites of your choosing! 
+
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b391e6b0-a5a8-48e4-9be0-bc6c63f4830a)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0377e821-9fa9-4091-a353-1353962c1b8c)
+
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fca22cbf-cc89-474e-bfb5-31f9646aef67)
+
+_whitehouse.gov query_
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/51cec8a4-f734-412b-870f-ce9bb5ed8cef)
+
+## Identify one reason a malicious actor might use the MITM replacement?
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
