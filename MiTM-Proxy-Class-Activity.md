@@ -145,6 +145,13 @@ _whitehouse.gov query_
 
 ## Identify one reason a malicious actor might use the MITM replacement?
 
+A malicious actor might use the MITM replacement to replace a trusted website with a site URL that is very similar but different. The user might not notice that that URL was redirected, and if the site was a login page, the user might input credentials thinking the site the secure. Malicious actors might use this for financial gain.
+
+
+
+
+
+
 
 
 
