@@ -22,7 +22,7 @@ Before I started changing and moving around containers, I forgot to stop the con
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2797f90b-bfd5-4f2e-9b2a-aa9a2ff81111)
 
-To fix this I used the command `sudo docker stop <container_name> and you can see the container names with `docker ps` 
+To fix this I used the command `sudo docker stop <container_name>` and you can see the container names with `docker ps` 
 
 Then after that if you want to rebuilt the containers from scratch instead of just starting them again you can do that command `docker-compose build --no-cache` 
 
