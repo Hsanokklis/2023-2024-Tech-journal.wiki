@@ -33,5 +33,6 @@ Internet applications run on the application layer of the OSI model. In order to
 
 [[Week 6.1 MiTM]]
 
+[[Week 6.2 Apache and Virtual Hosts]]
 
 
