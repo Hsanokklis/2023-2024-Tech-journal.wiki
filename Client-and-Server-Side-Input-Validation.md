@@ -30,6 +30,15 @@ Some data IDs or e-mail addresses are unique by nature. A database should likely
 
 
 
-_Link: https://developer.mozilla.org/en-US/docs/Learn/Forms/Form_validation_ 
+_Links:_ 
+* _https://developer.mozilla.org/en-US/docs/Learn/Forms/Form_validation_ 
+* _https://developer.mozilla.org/en-US/docs/Learn/Forms/Form_validation_
 
 ### Server Input Validation: 
+
+Data validated by the client still has the potential to be compromised before it gets to the server. Implementing server-side validation adds another layer of security as it checks the data that is being sent from the client. 
+
+
+_Link: https://docs.unqork.io/Content/O-Security/O01-Application_Security/O01104-Server-Side_Validation.htm_
+
+
