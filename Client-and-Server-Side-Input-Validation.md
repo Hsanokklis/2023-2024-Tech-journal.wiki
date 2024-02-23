@@ -24,6 +24,10 @@ Checks for predefined format. For example, date columns are stored in a fixed fo
 
 A type of logical check that confirms the data's been entered in a logically consistent way. An example is checking if the delivery data is after the shipping date for a parcel. 
 
+*  `Uniqueness Check` 
+
+Some data IDs or e-mail addresses are unique by nature. A database should likely have unique entries on these fields. A uniqueness check ensures that an item is not entered multiple times into a database. 
+
 
 
 _Link: https://developer.mozilla.org/en-US/docs/Learn/Forms/Form_validation_ 
