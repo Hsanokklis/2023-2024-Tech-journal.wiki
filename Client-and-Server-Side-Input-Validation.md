@@ -1,0 +1,31 @@
+### Client Input Validation: 
+
+Client input validation helps to ensure that the data submitted by the client matches the requirements set forth in the various form controls. It is an initial check before the data is sent to the server. 
+
+**Types of Data Validation** 
+
+* `Data Type Check`
+
+Confirms that the data entered has the correct data type. For example, a field might only accept numeric data. 
+
+* `Code Check`
+
+Ensures that a field is selected from a valid list of values or follows certain formatting rules. For example, it is easier to verify that a postal code is valid by checking it against a list of valid codes. 
+
+* `Range Check` 
+
+Will verify whether input fata falls within a predefined range. For example, latitude and longitude are commonly used in geographic data. A latitude value should be between -90 and 90, while a longitude value must be between -180 and 180. Any values outside of this range are invalid. 
+ 
+*  `Format Check` 
+
+Checks for predefined format. For example, date columns are stored in a fixed format like "YYYY-MM-DD". Data validation procedure that ensures dates are in the proper format. 
+
+*  `Consistency Check` 
+
+A type of logical check that confirms the data's been entered in a logically consistent way. An example is checking if the delivery data is after the shipping date for a parcel. 
+
+
+
+_Link: https://developer.mozilla.org/en-US/docs/Learn/Forms/Form_validation_ 
+
+### Server Input Validation: 
