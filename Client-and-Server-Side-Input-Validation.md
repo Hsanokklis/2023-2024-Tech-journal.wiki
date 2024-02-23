@@ -47,7 +47,7 @@ _Link: https://docs.unqork.io/Content/O-Security/O01-Application_Security/O01104
 
 ### Utilize the form1.php from previous contents by adding the JavaScript verification on fname field:
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/eb3a7687-05ff-4680-9479-1e30b12e54ba)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/46706528-5cf4-43aa-ae3a-c7c5f7d3072b)
 
 ### Try to enter first name as a less than 6 character string from Kali web browser:
 
@@ -57,9 +57,11 @@ _Link: https://docs.unqork.io/Content/O-Security/O01-Application_Security/O01104
 >  
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/bbfa4a11-436e-4ead-a0fd-e3cd4d6d1938)
 > 
-> This worked 
+> This worked --> 
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fea77dd8-8cee-4b10-9323-b6f90083687c)
+> 
+> The problem was that I put an l instead of an I when typing in `document.getElementById("fname").value;`
 
 
 
