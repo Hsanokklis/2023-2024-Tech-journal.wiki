@@ -1,3 +1,5 @@
+# Pre-Lab Information 
+
 ### Client Input Validation: 
 
 Client input validation helps to ensure that the data submitted by the client matches the requirements set forth in the various form controls. It is an initial check before the data is sent to the server. 
@@ -40,5 +42,28 @@ Data validated by the client still has the potential to be compromised before it
 
 
 _Link: https://docs.unqork.io/Content/O-Security/O01-Application_Security/O01104-Server-Side_Validation.htm_
+
+# Lab
+
+### Utilize the form1.php from previous contents by adding the JavaScript verification on fname field:
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/eb3a7687-05ff-4680-9479-1e30b12e54ba)
+
+### Try to enter first name as a less than 6 character string from Kali web browser:
+
+
+
+> TROUBLESHOOTING: I was not getting an error when submitting my form, so to test if my javascript was working I made a line above my variable to see if I could get an alert to pop up --> 
+>  
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/bbfa4a11-436e-4ead-a0fd-e3cd4d6d1938)
+> 
+> This worked 
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fea77dd8-8cee-4b10-9323-b6f90083687c)
+
+
+
+
+
 
 
