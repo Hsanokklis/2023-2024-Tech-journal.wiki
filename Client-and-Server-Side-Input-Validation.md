@@ -51,6 +51,9 @@ _Link: https://docs.unqork.io/Content/O-Security/O01-Application_Security/O01104
 
 ### Try to enter first name as a less than 6 character string from Kali web browser:
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cde4cd08-0eb2-429e-a0a9-c23d8e8afbe8)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/001259b4-7c75-4b2d-919b-6e180719497b)
 
 
 > TROUBLESHOOTING: I was not getting an error when submitting my form, so to test if my javascript was working I made a line above my variable to see if I could get an alert to pop up --> 
@@ -62,6 +65,9 @@ _Link: https://docs.unqork.io/Content/O-Security/O01-Application_Security/O01104
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fea77dd8-8cee-4b10-9323-b6f90083687c)
 > 
 > The problem was that I put an l instead of an I when typing in `document.getElementById("fname").value;`
+
+
+### Start burp application and burp web browser
 
 
 
