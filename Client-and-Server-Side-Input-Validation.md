@@ -87,6 +87,17 @@ _Link: https://docs.unqork.io/Content/O-Security/O01-Application_Security/O01104
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2be44c15-c8f6-4def-a5cd-fa5622258dba)
 
 
+### Edit the form1action.php
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/03e70f6d-55a1-4715-9c33-a52706ccb46d)
+
+* repeat what was done in the burp application before 
+
+**Burp browser displaying the new message**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/284160c9-2104-40ca-9585-da7e7cf9eac2)
+
+
 
 
 
