@@ -71,6 +71,12 @@ _Link: https://docs.unqork.io/Content/O-Security/O01-Application_Security/O01104
 
 
 
+> TROUBLESHOOTING: When I attempted to forward the Burp Request to the browser it didn't work as it was suppose to. To fix this I found that my `form1action.php` form was incorrect and was using POST instead of GET. So I changed this in the file and it worked.
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2be44c15-c8f6-4def-a5cd-fa5622258dba)
+
+
+
 
 
 
