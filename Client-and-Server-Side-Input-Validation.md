@@ -69,6 +69,17 @@ _Link: https://docs.unqork.io/Content/O-Security/O01-Application_Security/O01104
 
 ### Start burp application and burp web browser
 
+* Navigate to your form
+* Once you see the form, before submitting, make sure that the Intercept is on
+* Fill the First Name with a value that is more than 5 characters and Submit
+* Find the fname value section captured in Burp and change it to a string that is less than 5 characters
+* Click Forward and observe the web page in burp browser
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e1938efe-a6dc-42e7-9ca9-74a834482f2c)
+
+**Burp successfully displaying my name in less than 5 characters**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/152f1469-a004-4fd9-ac43-7fb7a27d201e)
 
 
 > TROUBLESHOOTING: When I attempted to forward the Burp Request to the browser it didn't work as it was suppose to. To fix this I found that my `form1action.php` form was incorrect and was using POST instead of GET. So I changed this in the file and it worked.
