@@ -16,6 +16,8 @@
 
 ## Create Apache Configuration file for Virtual host
 
+/etc/httpd/conf.d
+
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0d303eaa-f326-4ee7-8448-581eb9d92121)
 
 
@@ -50,6 +52,19 @@ Repeat the step above and set up a second virtual host using first name instead 
 ### Browser Domain search for hannelore.com
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8b9d746b-8b17-44c5-b796-d00da0aad7ee)
+
+
+# come back later
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8ca2f776-69b8-45b9-a884-8c8d1dfa2eac)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b26f663b-5d47-4966-9210-4981bdc8a918)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a410d7e2-70d4-4e21-ab98-052f0ea97dd3)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4348c14f-0701-442b-a297-7523cb95420e)
+
+
 
 
 
