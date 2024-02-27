@@ -45,8 +45,12 @@ Repeat the step above and set up a second virtual host using first name instead 
 
 ### Browser Domain search for sanokklis.com
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/821c1ac1-dbed-4b3f-b2c5-f7cafd743d2a)
 
 ### Browser Domain search for hannelore.com
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8b9d746b-8b17-44c5-b796-d00da0aad7ee)
+
 
 
 
