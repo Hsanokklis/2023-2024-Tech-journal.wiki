@@ -2,6 +2,8 @@
 
 [CIS Apache HTTP Server 2.4 Benchmark PDF](https://drive.google.com/file/d/1kTBeNkmz2LuK9Yqc5dpXNQF5BwgOOIbH/view?usp=sharing)
 
+[[Notes on Hardening Basics]]
+
 [[Basic Apache Hardening]] 
 
 [[CIA and the Apache CIS Benchmark Assignment]]
