@@ -35,4 +35,6 @@ Internet applications run on the application layer of the OSI model. In order to
 
 [[Week 6.2 Apache and Virtual Hosts]]
 
+[[Week 7.1 Hardening]]
+
 
