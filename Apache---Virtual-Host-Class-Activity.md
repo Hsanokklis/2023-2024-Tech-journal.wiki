@@ -19,3 +19,11 @@
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0d303eaa-f326-4ee7-8448-581eb9d92121)
 
 
+> TROUBLESHOOTING:I wasn't able to restart my apache server, and I kept getting an error saying "code=exited". I found a command to check the Apache configuration files ---> `apachectl configtest`
+> 
+> 
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9ebc949c-6193-46d7-8855-355e154e3d0c)
+
+
+
