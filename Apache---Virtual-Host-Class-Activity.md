@@ -23,4 +23,15 @@
 > 
 > When I ran this command I was prompted with syntax errors in my configuration file that I just set up, and was able to fix those and get apache running. My big error was that I didn't put a space between the first `virtual host` and `*80` 
 
+## Set up Second Virtual Host
+
+Repeat the step above and set up a second virtual host using first name instead of last name. 
+
+**`hannelore.com` Directory set up**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2c845e95-4e0a-4070-b4f8-d39145697821)
+
+
+
+
 
