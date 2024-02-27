@@ -35,6 +35,19 @@ Repeat the step above and set up a second virtual host using first name instead 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e4ef591b-ec51-47d9-8a76-c2c2668f6091)
 
+### **Telnet sanokklis.com**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9d102b55-afd1-4d17-9b84-6f89e35e980d)
+
+### Telnet hannelore.com
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/53484c6f-6002-48e6-a3c6-48d476f8f6e6)
+
+### Browser Domain search for sanokklis.com
+
+
+### Browser Domain search for hannelore.com
+
 
 
 
