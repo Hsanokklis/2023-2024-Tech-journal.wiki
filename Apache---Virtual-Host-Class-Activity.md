@@ -31,6 +31,11 @@ Repeat the step above and set up a second virtual host using first name instead 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2c845e95-4e0a-4070-b4f8-d39145697821)
 
+**editing `/etc/hosts` in kali**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e4ef591b-ec51-47d9-8a76-c2c2668f6091)
+
+
 
 
 
