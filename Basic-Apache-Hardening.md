@@ -22,7 +22,7 @@ _Apache/2.4.37 (rocky)_
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9bd78f4b-0a36-4f18-95d2-d2069836f134)
 
 ## Implementation:
-* Go to `$Web_Server/conf` folder
+* Go to `/etc/httpd/conf/httpd.conf` folder
 * Modify `httpd.conf`
 * Add the following lines to the end of the file and save the `httpd.conf`---> 
 
@@ -68,6 +68,25 @@ ServerSignature Off
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/eb33d27d-7ede-4aae-b442-f5ea93e0d6d7)
 
+## Restrict Directory Browsing
+
+* Go to `/etc/httpd/conf/httpd.conf` directory
+* Open `httpd.conf`
+* Search for the **web root directory** (/var/www/html) and **change Options** directive to **None**
+
+````
+<Directory /var/www/html>
+...
+Options None
+....
+</Directory>
+````
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/bfd2bab8-57e0-49d6-879b-aa2f571d291b)
+
+> change it from Options `Indexes FollowSymLinks` to `None`
+
+* Restart Apache
 
 
 
