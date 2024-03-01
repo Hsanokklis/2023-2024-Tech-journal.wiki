@@ -1,1 +1,45 @@
-hlillll
+> ### Pre-Lab Info: 
+> Learn more about **git** here: https://git-scm.com/
+> 
+> * Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency. 
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/111bb0e1-1b75-4bcf-a35a-b55d063dadb9)
+> 
+> _You should already have a git repository, though it may only contain your wiki.  We will add configurations, source files and scripts to your repository to make it far more useful in this class and beyond._
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/47d8ddbc-5776-4e15-ac4a-9c4e5fca327d)
+
+
+## Part 1: Git
+
+### Install git on `docker01-hannelore`
+
+* `sudo apt install git`
+
+### The clone 
+
+* Make a clone of one of your GitHub directories!! 
+* `git clone https://github.com/Hsanokklis/2023-2024-Tech-jounral`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/caa0587d-fe18-4b3f-8f16-035283a122b1)
+
+> I found that if you make a clone of a repo that has no code in it, it will be an empty clone on your desktop. My tech journal from last year did not have any code in it so when I copied it, it was an empty directory. You will see in the image above, I have a bunch of other directories, but they are all empty. 
+
+### Create a directory structure
+
+If you haven't done so already, create a directory structure within your local repository that is organized to capture your configuration information.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ff5b34f0-a78d-4000-ad10-ee90bd94073b)
+
+> I copied the `DockerProject` folder from the last lab into a `SYS265` directory within the `2023-2024-Tech-journal` tech journal 
+
+
+
+
+
+
+
+
+
+
+
