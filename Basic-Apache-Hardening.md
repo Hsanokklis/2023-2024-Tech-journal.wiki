@@ -135,7 +135,7 @@ TRACE /blahblahblah!!! HTTP/1.1
 Host: ToTheMoon
 Meaningless: NonSense
 
-Should echo Back what your wrote
+# Should echo Back what your wrote
 
 ````
 
@@ -161,9 +161,41 @@ Meaningless: NonSense <script>bar</script>
 
 ```` 
  TraceEnable off
+````
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2a774e75-598e-47f9-9bc6-6d39df1f17be)
+
+* restart apache
+
+**Verification that you cannot make a trace request** 
 
 ````
-* restart apache
+#telnet localhost 80
+Trying 127.0.0.1...
+Connected to localhost.
+Escape character is '^]'.
+TRACE / HTTP/1.1 
+Host: test
+(enter)
+(enter)
+
+
+HTTP/1.1 405 Method Not Allowed
+Date: Sat, 31 Aug 2013 02:18:27 GMT
+Server: Apache Allow:
+Content-Length: 223
+Content-Type: text/html; charset=iso-8859-1 <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN"> <html><head> <title>405 Method Not Allowed</title> </head><body> <h1>Method Not Allowed</h1>
+<p>The requested method TRACE is not allowed for the URL /.</p> </body></html>
+Connection closed by foreign host.
+#
+
+````
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/bab30cc7-fdb0-48c4-b6ab-ab2ea2fb2f58)
+
+> As you can see above, the TRACE request has blocked request with a HTTP 405 Method Not Allowed. 
+
+
 
 
 
