@@ -31,13 +31,16 @@ If you haven't done so already, create a directory structure within your local r
 
 * `cd /home/hannelore/2023-2024-Tech-journal`
 * `mkdir SYS265`
-* 
+* `cp -r DockerProject ~/2023-2024-Tech-journal/
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ff5b34f0-a78d-4000-ad10-ee90bd94073b)
 
 > I copied the `DockerProject` folder from the last lab into a `SYS265` directory within the `2023-2024-Tech-journal` tech journal 
 > 
 > **TIP:** ~/ is equal to /home/hannelore
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e8686185-6bb5-404c-b449-bfa406602a34)
+
 
 
 
