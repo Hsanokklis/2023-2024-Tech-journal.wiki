@@ -88,6 +88,11 @@ Options None
 
 * Restart Apache
 
+**Forbidden Access to the `/test` directory!** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8060964b-bb97-407a-a32b-e4774d6c612a)
+
+
 
 
 
