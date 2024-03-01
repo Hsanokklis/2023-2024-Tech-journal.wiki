@@ -92,6 +92,95 @@ Options None
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8060964b-bb97-407a-a32b-e4774d6c612a)
 
+### Disable Trace HTTP Request
+
+> By default, the Trace method is enabled in Apache web server. The TRACE method will echo back whatever is in the Request.  It was originally used to troubleshoot to make sure the server was receiving properly formatted headers from the client
+> 
+> Having this enabled can allow Cross Site Tracing attacks and potentially allowing a hacker to steal cookie information. Let’s see how it looks in the default configuration.
+
+* Install telnet if command is not found (`yum install telnet`) 
+* From your web servers command line - you can open a telnet session to Apache on itself 
+* make a TRACE request as show below 
+
+````
+#telnet localhost 80 
+Trying 127.0.0.1...
+Connected to localhost.
+Escape character is '^]'.
+TRACE / HTTP/1.1 
+Host: test
+(enter)
+(enter)
+
+HTTP/1.1 200 OK
+Date: Sat, 31 Aug 2013 02:13:24 GMT
+Server: Apache
+Transfer-Encoding: chunked
+Content-Type: message/http 20
+TRACE / HTTP/1.1
+Host: test 0
+Connection closed by foreign host.
+#
+```` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3891c485-4b21-4f89-a341-61027bf4e94a)clear
+
+
+> As you can see above, the TRACE request responded to the query and echoes back the request (start line and headers).
+
+Try sending it some different requests - as long as the general format is correct, it should work regardless of what you type.
+
+````
+TRACE /blahblahblah!!! HTTP/1.1
+Host: ToTheMoon
+Meaningless: NonSense
+
+Should echo Back what your wrote
+
+````
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/da11efca-a1d8-4299-8cb8-c61698a4d60e)
+
+**Now imagine including a script in that request:** 
+
+````
+TRACE /<script>foo</script> HTTP/1.1
+Host: ToTheMoon
+Meaningless: NonSense <script>bar</script>
+````
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b11f955b-be93-46f6-8584-63f969c137eb)
+
+
+> If that works - you can now see that even javascript can be injected in the TRACE request response which could be used to access headers meant for one site (such as authentication tokens) and send them to another.  Known as Cross-Site Tracing (XST)
+
+## Disable Trace
+
+* Go to `/etc/httpd/conf/httpd.conf` directory
+* add the following directrive and save `httpd.conf` 
+
+```` 
+ TraceEnable off
+
+````
+* restart apache
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
