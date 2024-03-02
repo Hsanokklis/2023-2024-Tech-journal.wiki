@@ -126,6 +126,8 @@ Adding a `README.md` to the `mgmt01` directory
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/28d6998f-1b2f-494a-a216-7d5e251963dc)
 
+* add, commit and push to github! 
+
 ````
 git add . 
 git status 
@@ -138,6 +140,27 @@ git push
 # input personal access token
 ````
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c0571c80-f647-4675-ac5b-a5f5de8d25c1)
+
+**successful push**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2304f6b3-e03c-4ebf-9fcb-02377127065e)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a848a0d0-b706-454e-a847-b2f7ef1affbf)
+
+### put the actual hostname of the machine in the README 
+
+* `echo "$(hostname)" > README.md` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/312b5e2c-d638-4d43-90dd-fb5215c3837b)
+
+> The differnce between > and >> when using the `echo` command, is that `>>` will append your text to whatever is already in the file, and `>` will override everything, like below.
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5e1055bf-6769-4b11-9241-c2d96cc77630)
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/da45dbea-ef64-4b11-8422-0892de27cc59)
+
+
+
 
 
 
@@ -159,7 +182,7 @@ git push
 
 # Deliverables
 
-# Deliverable 1.  A screenshot similar to the following that shows the configuration files (not your wiki) added to your github site.  Note how the README.md is displayed
+## Deliverable 1.  A screenshot similar to the following that shows the configuration files (not your wiki) added to your github site.  Note how the README.md is displayed
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cb15e0ca-da98-4131-b414-a0bd3ec05a85)
 
@@ -174,6 +197,9 @@ git push
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e0c53094-f501-4305-b61f-465497a4b271)
 
+## Deliverable 3.  Screenshot of mgmt01 with readme in github
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e3122db7-f1fa-4888-8be9-c113564fc375)
 
 
 
