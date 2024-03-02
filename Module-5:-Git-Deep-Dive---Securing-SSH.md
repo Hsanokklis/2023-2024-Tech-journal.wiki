@@ -83,7 +83,6 @@ git push
 > It ended up finding the password I set for FireFly III when I was doing my Docker Project, so it wasn't a huge deal. 
 
 
-*** 
 
 
 
