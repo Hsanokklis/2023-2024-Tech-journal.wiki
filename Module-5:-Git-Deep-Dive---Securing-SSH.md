@@ -179,6 +179,11 @@ git push
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/bb8a41eb-6a8e-4b4d-9a1f-c5cf71609030)
 
 
+## Part 2: Hardening SSH
+
+
+
+
 
 
 
