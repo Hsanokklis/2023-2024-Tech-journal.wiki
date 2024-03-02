@@ -183,6 +183,14 @@ git push
 
 **Clone your tech journal to web01.  You will need to install git.**
 
+````
+yum install git 
+git clone https://github.com/Hsanokklis/2023-2024-Tech-jounral
+
+````
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/bf3b0562-68c3-4a1a-b5b9-f77702cea526)
+
 **Let's organize our local repository a bit and then push the changes up to github.  We are going to create a few directories and a shell script called `secure-ssh.sh`**
 
 
