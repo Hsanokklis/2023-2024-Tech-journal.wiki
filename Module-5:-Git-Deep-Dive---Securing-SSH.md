@@ -160,6 +160,23 @@ git push
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/da45dbea-ef64-4b11-8422-0892de27cc59)
 
 
+**Re-commit with the comment, “oops”, and push.  Provide a screenshot similar to the one below.** 
+
+````
+git add . 
+git status 
+git commit -m "oops" 
+git push 
+````
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ce2b85c6-9d3b-4979-9049-d1e289da538c)
+
+### Git pull
+
+**Now the local repository on docker01 is out of sync with the online version because of the push from mgmt01 that is not reflected in the local repo on docker01.  Let's sort that out.** 
+
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/bb8a41eb-6a8e-4b4d-9a1f-c5cf71609030)
 
 
 
@@ -179,6 +196,9 @@ git push
 
 
 
+
+
+*** 
 
 # Deliverables
 
@@ -200,6 +220,17 @@ git push
 ## Deliverable 3.  Screenshot of mgmt01 with readme in github
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e3122db7-f1fa-4888-8be9-c113564fc375)
+
+
+## Deliverable 4.  Re-commit with the comment, “oops”, and push.  Provide a screenshot similar to the one below.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/091bb09a-4973-470a-b9f3-da0f42723303)
+
+## Deliverable 5.  Provide a screenshot that shows README.md being pulled.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/bb8a41eb-6a8e-4b4d-9a1f-c5cf71609030)
+
+
 
 
 
