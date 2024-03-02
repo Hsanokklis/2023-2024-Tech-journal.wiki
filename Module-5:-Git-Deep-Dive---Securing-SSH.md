@@ -82,6 +82,11 @@ git push
 > 
 > It ended up finding the password I set for FireFly III when I was doing my Docker Project, so it wasn't a huge deal. 
 
+The README was in the Docker Project directory, and I wanted it to be up a directory, so I made one within the SYS265 directory, and then push it again. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/42db6c36-36b2-45f6-8be4-133be256d1cc)
+
+
 
 
 
