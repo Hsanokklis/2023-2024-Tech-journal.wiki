@@ -41,6 +41,17 @@ If you haven't done so already, create a directory structure within your local r
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e8686185-6bb5-404c-b449-bfa406602a34)
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e3e45452-532c-4057-b32d-df45a0b69fbb)
+
+
+> TROUBLESHOOTING: password authentication no longer supported ur MOM
+
+
+https://stackoverflow.com/questions/68775869/message-support-for-password-authentication-was-removed
+
+https://dev.to/shafia/support-for-password-authentication-was-removed-please-use-a-personal-access-token-instead-4nbk
+
+https://levelup.gitconnected.com/fix-password-authentication-github-3395e579ce74
 
 
 
