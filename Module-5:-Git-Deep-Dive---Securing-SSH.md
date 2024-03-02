@@ -97,6 +97,11 @@ rm README.md
 git checkout .
 cat README.md
 ````
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e0c53094-f501-4305-b61f-465497a4b271)
+
+> The period in the `git checkout .` command indicates **all files in this project** 
+
+
 
 
 
