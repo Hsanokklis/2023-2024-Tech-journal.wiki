@@ -181,6 +181,11 @@ git push
 
 ## Part 2: Hardening SSH
 
+**Clone your tech journal to web01.  You will need to install git.**
+
+**Let's organize our local repository a bit and then push the changes up to github.  We are going to create a few directories and a shell script called `secure-ssh.sh`**
+
+
 
 
 
