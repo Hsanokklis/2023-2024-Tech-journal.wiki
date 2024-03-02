@@ -71,8 +71,7 @@ git push
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2699349d-21b2-497b-bca2-738f908a2598)
 
-
-# Deliverable 1.  A screenshot similar to the following that shows the configuration files (not your wiki) added to your github site.  Note how the README.md is displayed
+**Successful push to github!**
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cb15e0ca-da98-4131-b414-a0bd3ec05a85)
 
@@ -99,9 +98,83 @@ cat README.md
 ````
 > The period in the `git checkout .` command indicates **all files in this project** 
 
-# Deliverable 2.  Screenshot of git checkout
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e0c53094-f501-4305-b61f-465497a4b271)
+
+### Git on Windows
+
+Install the 64-bit version of Git on mgmt01 using defaults.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e41c56e9-ea81-4dee-87eb-ef3712d0c863)
+
+### Clone your repo on mgmt01
+
+Find and execute **git-bash**, and then clone your repo in much the same way as you did on docker01.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7086444b-7102-4786-9b1f-2d7944c743f1)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/961ff808-734d-42fc-ba41-0f7ecd6ce520)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3a5ab084-c933-43e9-ac5e-397fd9bfa3b3)
+
+**It appeared on my desktop!**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/35e65ec3-6321-4fda-8326-cea52aac3aab)
+
+### Modify your repo
+
+Adding a `README.md` to the `mgmt01` directory 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/28d6998f-1b2f-494a-a216-7d5e251963dc)
+
+````
+git add . 
+git status 
+git config user.email hsanokklis@gmail.com
+git config user.name hsanokklis 
+git commit -m "added a readme" 
+git push 
+
+# input user name 
+# input personal access token
+````
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c0571c80-f647-4675-ac5b-a5f5de8d25c1)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Deliverables
+
+# Deliverable 1.  A screenshot similar to the following that shows the configuration files (not your wiki) added to your github site.  Note how the README.md is displayed
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cb15e0ca-da98-4131-b414-a0bd3ec05a85)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b2cba790-60c0-424e-90f4-1f79d3853d79)
+
+**The README was in the Docker Project directory, and I wanted it to be up a directory, so I made one within the SYS265 directory, and then push it again.**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/42db6c36-36b2-45f6-8be4-133be256d1cc)
+
+
+## Deliverable 2.  Screenshot of git checkout
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e0c53094-f501-4305-b61f-465497a4b271)
+
+
 
 
 
