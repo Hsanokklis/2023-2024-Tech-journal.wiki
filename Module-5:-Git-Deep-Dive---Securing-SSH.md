@@ -185,13 +185,31 @@ git push
 
 ````
 yum install git 
-git clone https://github.com/Hsanokklis/2023-2024-Tech-jounral
-
+git clone https://github.com/Hsanokklis/2023-2024-Tech-jounral\
 ````
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/bf3b0562-68c3-4a1a-b5b9-f77702cea526)
 
 **Let's organize our local repository a bit and then push the changes up to github.  We are going to create a few directories and a shell script called `secure-ssh.sh`**
+
+````
+# go to /SYS265 
+mkdir -p linux/{public-keys,ubuntu} 
+cd linux/
+nano ubuntu/secure-ssh.sh 
+chmod +x ubuntu/secure-ssh.sh 
+````
+
+**put these 6 lines into the ubuntu/secure-ssh.sh file (they are a place holder)** 
+
+````
+#secure-ssh.sh 
+#author hsanokklis 
+#creates a new ssh user using $1 parameter 
+#addsd a public key from the local repo or curled from the remote repo 
+#removes roots ability to ssh in 
+echo "ALL YOUR CODE GOES HERE"
+````
 
 
 
