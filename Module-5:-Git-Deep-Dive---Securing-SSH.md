@@ -257,6 +257,9 @@ sudo chmod 600 /home/sys265/.ssh/authorized_keys
 sudo chown -R sys265:sys265 /home/sys265/.ssh
 ````
 
+**Now test your manual configuration on web01 signing into docker01** 
+
+* `ssh sys265@docker01-hannelore` 
 
 
 
