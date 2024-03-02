@@ -54,10 +54,6 @@ If you haven't done so already, create a directory structure within your local r
 > 
 > _Link: https://stackoverflow.com/questions/68775869/message-support-for-password-authentication-was-removed_
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e8686185-6bb5-404c-b449-bfa406602a34)
-
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2699349d-21b2-497b-bca2-738f908a2598)
-
 ````
 git add . 
 git status 
@@ -71,14 +67,23 @@ git push
 
 ````
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e8686185-6bb5-404c-b449-bfa406602a34)
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2699349d-21b2-497b-bca2-738f908a2598)
+
+
+# Deliverable 1.  A screenshot similar to the following that shows the configuration files (not your wiki) added to your github site.  Note how the README.md is displayed
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/cb15e0ca-da98-4131-b414-a0bd3ec05a85)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b2cba790-60c0-424e-90f4-1f79d3853d79)
+
+> SIDENOTE: When I pushed my DockerProject to github I got an email from GitGuardian saying that I pushed a password. I ended up signing up and connecting GitGuardian to my account, and it was able to scan my files for any passwords/usernames it could find. 
+> 
+> It ended up finding the password I set for FireFly III when I was doing my Docker Project, so it wasn't a huge deal. 
 
 
 *** 
-
-README before the Push 
-
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/629a1628-f380-4f8e-a4c0-21d2ae40f610)
 
 
 
