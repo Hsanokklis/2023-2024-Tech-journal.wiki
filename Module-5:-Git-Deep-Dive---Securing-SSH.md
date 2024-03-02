@@ -238,6 +238,28 @@ git push
 
 > TIP: you have to commit before you push to github
 
+### Hardening Script
+
+On `docker01`, pull to synchronize your repo.
+
+* `git pull` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/40805dfb-dd68-488f-970b-7e32eeb94623)
+
+The following screenshot shows the manual creation of a user that can only login via RSA Private Key. You are going to need to figure out how to create such a user using a script. In this case, SYS265 is the created user.
+
+````
+sudo useradd -m -d /home/sys265 -s /bin/bash sys265 
+sudo mkdir /home/sys265/.ssh 
+sudo cp SYS265/linux/public-keys/id_rsa.pub /home/sys265/.ssh/authorized_keys
+sudo chmod 700 /home/sys265/.ssh 
+sudo chmod 600 /home/sys265/.ssh/authorized_keys 
+sudo chown -R sys265:sys265 /home/sys265/.ssh
+````
+
+
+
+
  
 
 
