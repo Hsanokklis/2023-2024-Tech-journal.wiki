@@ -39,19 +39,47 @@ If you haven't done so already, create a directory structure within your local r
 > 
 > **TIP:** ~/ is equal to /home/hannelore
 
+### Push your files to github! 
+
+> TROUBLESHOOTING: password authentication no longer supported so I had to make a personal access token to push my directories to github. 
+> 
+> **Steps:** 
+> * Github 
+> * Settings 
+> * Developer Settings 
+> * Personal Access Tokens 
+> * Tokens (classic)
+> * Generate new token (give your password)
+> * Copy token (you will only be able to see it once)
+> 
+> _Link: https://stackoverflow.com/questions/68775869/message-support-for-password-authentication-was-removed_
+
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e8686185-6bb5-404c-b449-bfa406602a34)
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e3e45452-532c-4057-b32d-df45a0b69fbb)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2699349d-21b2-497b-bca2-738f908a2598)
+
+````
+git add . 
+git status 
+git config user.email hsanokklis@gmail.com
+git config user.name hsanokklis 
+git commit -m "added a readme" 
+git push 
+
+# input user name 
+# input personal access token
+
+````
 
 
-> TROUBLESHOOTING: password authentication no longer supported ur MOM
 
 
-https://stackoverflow.com/questions/68775869/message-support-for-password-authentication-was-removed
+*** 
 
-https://dev.to/shafia/support-for-password-authentication-was-removed-please-use-a-personal-access-token-instead-4nbk
+README before the Push 
 
-https://levelup.gitconnected.com/fix-password-authentication-github-3395e579ce74
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/629a1628-f380-4f8e-a4c0-21d2ae40f610)
+
 
 
 
