@@ -39,7 +39,7 @@ If you haven't done so already, create a directory structure within your local r
 > 
 > **TIP:** ~/ is equal to /home/hannelore
 
-### Push your files to github! 
+### Add, commit and push.
 
 > TROUBLESHOOTING: password authentication no longer supported so I had to make a personal access token to push my directories to github. 
 > 
@@ -85,6 +85,19 @@ git push
 **The README was in the Docker Project directory, and I wanted it to be up a directory, so I made one within the SYS265 directory, and then push it again.**
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/42db6c36-36b2-45f6-8be4-133be256d1cc)
+
+
+### Git clone
+
+Once pushed, you can always recover files deleted locally by doing a git checkout.  Delete the README.md file from the local repo on docker01.
+
+```` 
+cat README.md 
+rm README.md 
+git checkout .
+cat README.md
+````
+
 
 
 
