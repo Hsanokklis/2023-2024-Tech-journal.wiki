@@ -99,7 +99,7 @@ cat README.md
 ````
 > The period in the `git checkout .` command indicates **all files in this project** 
 
-Deliverable 2.  Provide a screenshot 
+# Deliverable 2.  Provide a screenshot 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e0c53094-f501-4305-b61f-465497a4b271)
 
