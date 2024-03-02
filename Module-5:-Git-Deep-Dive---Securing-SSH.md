@@ -262,6 +262,23 @@ sudo chown -R sys265:sys265 /home/sys265/.ssh
 * `ssh sys265@docker01-hannelore` 
 
 
+> TROUBLESHOOTING: When I tried to ssh into `sys265@docker01-hannelore` from `web01-hannelore` I kept getting a message saying that the system could not resolve the hostname.
+> 
+> I did `nslookup` of `docker01-hannelore` and the system could not resolve the IP address of the docker01. 
+> 
+> I tried to ping `docker01-hannelore` from the webserver and it did not work.
+> 
+> I was able to log via `ssh sys265@10.0.5.12` which tells me that the system cannot resolve the hostname but it can use the docker01 IP address. 
+> 
+> * `sudo nano /etc/hosts`
+> * added ` 10.0.5.12 docker01-hannelore` to the hosts 
+> 
+> To solve this, I went into the `/etc/hosts` file and added `10.0.5.12 docker01-hannelore` manually to the file. This solved the issue and I was able to login via the hostname. 
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/dc37f9c9-e758-4f4e-9741-5e0d2852ca69)
+
+
+
 
  
 
