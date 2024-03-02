@@ -211,6 +211,39 @@ chmod +x ubuntu/secure-ssh.sh
 echo "ALL YOUR CODE GOES HERE"
 ````
 
+**Successful commit** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c5561d95-0877-46a4-9f00-bf793c0141fb)
+
+### RSA keypair
+
+Create an RSA Keypair on web01, with no passphrase required.  Copy the PUBLIC key to the local repo, see the last two lines.
+
+````
+# go into the /SYS265/linux/public-keys directory 
+ssh-keygen -t rsa -C "sys265" 
+cp ~/.ssh/id_rsa.pub .
+````
+
+**Now add, commit and push your web01 modifications**  
+
+````
+git add . 
+git status 
+git commit -m "commit of keys" 
+git push
+````
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5137effe-a8ee-45b6-8de2-444a53ad41db)
+
+> TIP: you have to commit before you push to github
+
+ 
+
+
+
+
+
 
 
 
@@ -265,6 +298,18 @@ echo "ALL YOUR CODE GOES HERE"
 ## Deliverable 5.  Provide a screenshot that shows README.md being pulled.
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/bb8a41eb-6a8e-4b4d-9a1f-c5cf71609030)
+
+## Deliverable 6.  Provide a screenshot that shows your submitted secure-ssh.sh file
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2aabb99b-27d1-45f0-ba8a-bf82b81b1215)
+
+_don't mind my spelling_
+
+## Deliverable 7. Provide a screenshot similar to the one below that shows your public key on github.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d2b290ef-7902-447d-9f7a-1f1c8431dd9d)
+
+
 
 
 
