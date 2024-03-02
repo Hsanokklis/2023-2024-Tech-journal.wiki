@@ -8,6 +8,8 @@
 * WAN MAC address: `00:50:56:a1:14:2f`
 * LAN MAC address: `00:50:56:a1:08:52`
 
+Personal Access Token: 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
+
 ## Virtual Machines
 
 `ad01-hannelore` 
