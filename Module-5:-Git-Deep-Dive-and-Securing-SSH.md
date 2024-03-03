@@ -1,1 +1,1 @@
-[[Lab 05: Git and Linux SSH Script]]
+[[Lab: Git and Linux SSH Script]]
