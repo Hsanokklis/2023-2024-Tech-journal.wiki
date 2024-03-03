@@ -369,6 +369,11 @@ _don't mind my spelling_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d2b290ef-7902-447d-9f7a-1f1c8431dd9d)
 
+## Deliverable 8.  Provide a screenshot, showing the passwordless login from the manual commands. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d0a9052a-48d9-4884-a0a6-d2bb806c705f)
+
+
 ## Deliverable 9.  Cat the script syntax, show a test running of your script on docker01, and the passwordless ssh login from web01 (similar to the one above).
 
 **`cat secure-ssh.sh`** 
@@ -382,6 +387,15 @@ _don't mind my spelling_
 **passwordless ssh login from web01** 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a99fd3e3-21f0-464f-b07b-b601b187fbfb)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a1169bb8-99e7-47c1-96d2-90da90743b63)
+
+## Deliverable 10.  Provide a direct link to the updated secure-ssh.sh file on github.
+
+### [Link to secure-ssh.sh file!](https://github.com/Hsanokklis/2023-2024-Tech-journal/blob/main/SYS265/linux/ubuntu/secure-ssh.shhttps://github.com/Hsanokklis/2023-2024-Tech-journal/blob/main/SYS265/linux/ubuntu/secure-ssh.sh)
+
+## Deliverable 11. Tech Journal Link 
+
 
 
 
