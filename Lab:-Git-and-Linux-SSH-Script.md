@@ -398,7 +398,7 @@ _don't mind my spelling_
 
 ## Deliverable 10.  Provide a direct link to the updated secure-ssh.sh file on github.
 
-### [Link to secure-ssh.sh file!](https://github.com/Hsanokklis/2023-2024-Tech-journal/blob/main/SYS265/linux/ubuntu/secure-ssh.shhttps://github.com/Hsanokklis/2023-2024-Tech-journal/blob/main/SYS265/linux/ubuntu/secure-ssh.sh)
+### [Link to secure-ssh.sh file!](SYS265/linux/ubuntu/secure-ssh.sh)
 
 ## Deliverable 11. Tech Journal Link 
 
