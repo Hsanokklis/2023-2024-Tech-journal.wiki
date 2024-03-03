@@ -281,11 +281,23 @@ sudo chown -R sys265:sys265 /home/sys265/.ssh
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/dc37f9c9-e758-4f4e-9741-5e0d2852ca69)
 
-### Making the manual commands above into a script 
+### Making the manual commands above into a script
+
+Using a passed parameter for username such as ./secure-ssh.sh testuser12, create a passwordless user such that the user with the associated private key on web01 can login without password
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ac97c1fe-b0ac-4c9b-a619-1ecf7313385f)
 
 
+> TROUBLESHOOTING: When I created a script I kept getting this error. A user was being made, but when I tried to log in as a passwordless user, it did not work. 
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/22e16ca4-f98d-4227-83e7-49241b98cbb2)
+> 
+> The problem was that I was not putting the full path to the keys and I was not making the `authorized_keys` file to copy the public key for the new user.
+> 
+> I changed the line in the script to `sudo cp /home/hannelore/2023-2024-Tech-journal/SYS265/linux/public-keys/id_rsa.pub /home/"$username"/.ssh/authorized_keys` and it worked!
+> 
+> I was also doing this from `web01-hannelore` and not `docker01-hannelore`, but that was an easy fix as I just pushed the stuff from `web01-hannelore` to github and then pulled it to `docker01-hannelore` 
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/22e16ca4-f98d-4227-83e7-49241b98cbb2)
 
 
 
