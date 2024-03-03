@@ -26,7 +26,7 @@ This course is an extension of the [[SYS 255 01 (Sysadmin & Net Services I)]] Co
 
 [[Module 4: Demos Due, Linux Containers]]
 
-[[Module 5: Git Deep Dive + Securing SSH]] 
+[[Module 5: Git Deep Dive and Securing SSH]] 
 
 [[Module 6: Automation]] 
 
