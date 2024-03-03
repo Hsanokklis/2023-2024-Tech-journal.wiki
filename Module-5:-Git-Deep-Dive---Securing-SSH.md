@@ -327,40 +327,6 @@ echo "Passwordless user '$username' has been created with associated private key
 > 
 > I was also doing this from `web01-hannelore` and not `docker01-hannelore`, but that was an easy fix as I just pushed the stuff from `web01-hannelore` to github and then pulled it to `docker01-hannelore` 
 
-
-
-
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 *** 
 
 # Deliverables
@@ -402,6 +368,23 @@ _don't mind my spelling_
 ## Deliverable 7. Provide a screenshot similar to the one below that shows your public key on github.
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d2b290ef-7902-447d-9f7a-1f1c8431dd9d)
+
+## Deliverable 9.  Cat the script syntax, show a test running of your script on docker01, and the passwordless ssh login from web01 (similar to the one above).
+
+**`cat secure-ssh.sh`** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/46aefbdf-c92f-4446-a496-1e113acf8d52)
+
+**Script working** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/301b74e2-615c-44e5-a80c-23e6cb85ccd5)
+
+**passwordless ssh login from web01** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a99fd3e3-21f0-464f-b07b-b601b187fbfb)
+
+
+
 
 
 
