@@ -260,6 +260,12 @@ sudo chown -R sys265:sys265 /home/sys265/.ssh
 ````
 
 > `useradd -m -d /home/sys265 -s /bin/bash sys265` creates a new user account named "sys265" with a home directory at /home/sys265 and sets the default shell for the user to Bash.
+> 
+> `700`
+> * this permission says you can do anything with the file or directory and other users have no access to it at all. 
+> 
+> `600`
+> * This file permission means you can read and write the file or directory and other users have no access to it. 
 
 **Now test your manual configuration on web01 signing into docker01** 
 
