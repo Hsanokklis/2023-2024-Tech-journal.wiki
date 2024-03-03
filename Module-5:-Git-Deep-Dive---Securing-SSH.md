@@ -248,6 +248,8 @@ On `docker01`, pull to synchronize your repo.
 
 The following screenshot shows the manual creation of a user that can only login via RSA Private Key. You are going to need to figure out how to create such a user using a script. In this case, SYS265 is the created user.
 
+**These are the commands I did manually for user sys265**
+
 ````
 sudo useradd -m -d /home/sys265 -s /bin/bash sys265 
 sudo mkdir /home/sys265/.ssh 
@@ -256,6 +258,8 @@ sudo chmod 700 /home/sys265/.ssh
 sudo chmod 600 /home/sys265/.ssh/authorized_keys 
 sudo chown -R sys265:sys265 /home/sys265/.ssh
 ````
+
+> `useradd -m -d /home/sys265 -s /bin/bash sys265` creates a new user account named "sys265" with a home directory at /home/sys265 and sets the default shell for the user to Bash.
 
 **Now test your manual configuration on web01 signing into docker01** 
 
@@ -276,6 +280,13 @@ sudo chown -R sys265:sys265 /home/sys265/.ssh
 > To solve this, I went into the `/etc/hosts` file and added `10.0.5.12 docker01-hannelore` manually to the file. This solved the issue and I was able to login via the hostname. 
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/dc37f9c9-e758-4f4e-9741-5e0d2852ca69)
+
+### Making the manual commands above into a script 
+
+
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/22e16ca4-f98d-4227-83e7-49241b98cbb2)
+
 
 
 
