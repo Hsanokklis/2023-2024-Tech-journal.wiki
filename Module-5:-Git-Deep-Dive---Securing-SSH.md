@@ -285,6 +285,35 @@ sudo chown -R sys265:sys265 /home/sys265/.ssh
 
 Using a passed parameter for username such as ./secure-ssh.sh testuser12, create a passwordless user such that the user with the associated private key on web01 can login without password
 
+```` 
+#secure-ssh.sh 
+#author hsanokklis 
+#creates a new ssh user using $1 
+#adds a public key from the local repo or curled from the remote repo 
+#removes roots ability to ssh in 
+echo "ALL YOUR CODE GOES HERE" 
+
+#!/bin/bash
+
+#Check if username is provided as a parameter 
+if [ $# -ne 1 ]; then
+    echo "Usage: $0 <username>" 
+    exit 1
+fi 
+
+username="$1" 
+
+# Create user with passwordless authentication 
+sudo useradd -m -s /bin/bash "$username" 
+sudo mkdir -p /home/"$username"/.ssh
+sudo cp /home/hannelore/2023-2024-Tech-journal/SYS265/linux/public-keys/id_rsa.pub /home/"$username"/.ssh/authorized_keys
+sudo chmod 700 /home/"$username"/.ssh 
+sudo chmod 600 /home/"$username"/.ssh/authorized_keys
+sudo chown -R "$username:$username" /home/"$username"/.ssh
+
+echo "Passwordless user '$username' has been created with associated private key." 
+````
+
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ac97c1fe-b0ac-4c9b-a619-1ecf7313385f)
 
 
