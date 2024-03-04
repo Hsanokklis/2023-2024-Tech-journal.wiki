@@ -37,4 +37,6 @@ Internet applications run on the application layer of the OSI model. In order to
 
 [[Week 7.1 Hardening]]
 
+[[Midterm Preparation]]
+
 
