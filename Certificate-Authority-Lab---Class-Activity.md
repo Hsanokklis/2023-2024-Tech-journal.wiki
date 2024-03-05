@@ -28,6 +28,7 @@ So using 2 VMs total: one a Web Server (make sure it's on default port 80), and 
 * `nano /usr/lib/ssl/openssl.cnf` (_The default configuration file for openssl in kali_)
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d3b72657-0989-418a-8d3b-0c4db090cbc0)
+> GET RID OF THE PERIOD IN FRONT 
 
 ## Create your CA's private key
 
