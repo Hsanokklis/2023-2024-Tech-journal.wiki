@@ -39,6 +39,18 @@ Configure your server to only accept HTTPS connections
 
 ### Deliverable 4: Submit a short description of what you did and screenshot proof
 
+* go to `/etc/httpd/httpd.conf` 
+* comment out `Listen 80` (port 80 is for http connections) 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/740d4284-40c8-4960-8722-97e64c66674a)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e40a2d13-3fbc-4d93-bd4f-c9b92ff82729)
+
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5856e6d9-6df9-4c40-8f07-e9ba5512162d)
+
+https://docs.bmc.com/docs/TSInfrastructure11304/configuring-the-apache-web-server-to-accept-https-connection-only-937359378.html
+
 
  
 
