@@ -39,4 +39,5 @@ Internet applications run on the application layer of the OSI model. In order to
 
 [[Midterm Preparation]]
 
+[[Midterm Assessment]]
 
