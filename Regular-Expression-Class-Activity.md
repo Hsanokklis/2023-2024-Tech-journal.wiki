@@ -27,6 +27,18 @@ https://regexcrossword.com/
   * One or more A 
 * `A{2,}` 
   * Two or more A - there is no number after the 2, which means the range is infinite
+* `\D` 
+  * <html>
+<body>
+<!--StartFragment-->
+Match any non digit.
+--
+
+
+<br class="Apple-interchange-newline"><!--EndFragment-->
+</body>
+</html>
+
 
 **Special Characters**
 
