@@ -21,7 +21,7 @@ Notes:
    * zero or infinite B [0, ] - B is optional
 * `[AB]`
    * Range - one of the given letters 
-* `[^AB] 
+* `[^AB]`
    * not these letters
 
 **Special Characters**
