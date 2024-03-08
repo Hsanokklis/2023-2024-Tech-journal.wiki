@@ -41,3 +41,5 @@ Internet applications run on the application layer of the OSI model. In order to
 
 [[Midterm Assessment]]
 
+[[Week 8.2 Mod Security]]
+
