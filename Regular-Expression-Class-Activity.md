@@ -9,7 +9,7 @@ Go through the tutorial and at least 5 of the challenges.
 https://regexcrossword.com/
 
 
-Notes: 
+**Notes:** 
 
 * `A+` 
    * Must be one or more A 
@@ -23,6 +23,10 @@ Notes:
    * Range - one of the given letters 
 * `[^AB]`
    * not these letters
+* `(A)\1` 
+  * One or more A 
+* `A{2,}` 
+  * Two or more A - there is no number after the 2, which means the range is infinite
 
 **Special Characters**
 
