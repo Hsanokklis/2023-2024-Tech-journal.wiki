@@ -44,6 +44,30 @@ usermod -aG wheel hannelore
 ## Regular Setup 
 * not domain joined
 
+* Change host name of controller to `controller-hannelore
+     * `vi /etc/hostname`
+     * Preserve hostname in `vi /etc/cloud/cloud.cfg`
+     * `reboot`
+
+* Configure IP address via `netplan` 
+   * `sudo vi /etc/netplan/00-installer-config.yaml`
+   * `sudo netplan apply` 
+
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/36007cb6-a3f4-4f38-9c1c-aa43624e55f4)
+
+
+
+* Change hostname of ansible1 to `ansible1-hannelore` 
+   * `nmtui`
+   * set hostname
+
+* Configure IP address via nmtui 
+   * `10.0.5.91` 
+
+
+
+
 
 
 
