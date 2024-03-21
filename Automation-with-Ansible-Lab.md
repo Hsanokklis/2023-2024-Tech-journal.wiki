@@ -136,6 +136,18 @@ usermod -aG wheel deployer
 
 _Link used: https://github.com/Hsanokklis/2023-2024-Tech-journal/wiki/Automation-Lab_
 
+## Demonstrate passwordless login for ansible boxes
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7e475efa-e85e-4380-a6b4-ec00950e17c7)
+
+* `eval $(ssh-agent)`
+* `ssh-add-t 14400` 
+
+**Passwordless SSH to `ansible1` and `ansible2` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3dd31c27-df5d-43b5-aeeb-080cc4f73c0c)
+
+
 
 
 
