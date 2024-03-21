@@ -23,6 +23,8 @@ Create the following accounts:
 sudo -i
 adduser hannelore
 usermod -aG sudo hannelore 
+adduser deployer
+usermod -aG sudo deployer
 ```
 
 * On `ansible1` and `ansible2` create a named sudo user named **deployer** 
@@ -31,14 +33,14 @@ usermod -aG sudo hannelore
 
 ```
 #ansible1 
-sudo adduser hannelore 
-sudo passwd 
-sudo usermod -aG wheel hannelore 
+sudo adduser deployer
+sudo passwd deployer
+sudo usermod -aG wheel deployer
 
 #ansible2 
-sudo adduser hannelore
+sudo adduser deployer
 sudo passwd 
-usermod -aG wheel hannelore
+usermod -aG wheel deployer
 ```
 
 ## Regular Setup 
@@ -92,6 +94,16 @@ usermod -aG wheel hannelore
 
 
 
+## Test deployer account on `controller-hannelore` 
+
+* `sudo su - deployer`
+* `sudo - i`
+
+**SEE DELIVERABLE 2**
+
+
+
+
 
 
 
@@ -104,6 +116,11 @@ usermod -aG wheel hannelore
 ## Deliverable 1: A screenshot showing an SSH session from mgmt01 to controller and within that session a DNS lookup for controller against ad01, pinging ansible1, ansible2 and champlain.edu
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ada31fe3-a0dd-4ee3-8192-7114dff7c8ee)
+
+Deliverable 2.  Within your ssh login as a named sudo user, use sudo su - deployer to switch to the deployer user.  Provide a screenshot similar to the one below.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6536cb34-248d-44ec-a81f-f2e6d7324b29)
+
 
 
 
