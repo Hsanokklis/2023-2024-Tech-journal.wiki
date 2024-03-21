@@ -29,5 +29,21 @@ usermod -aG sudo hannelore
 
 > All deployer passwords should be the same
 
+```
+#ansible1 
+sudo adduser hannelore 
+sudo passwd 
+sudo usermod -aG wheel hannelore 
+
+#ansible2 
+sudo adduser hannelore
+sudo passwd 
+usermod -aG wheel hannelore
+```
+
+## Regular Setup 
+* not domain joined
+
+
 
 
