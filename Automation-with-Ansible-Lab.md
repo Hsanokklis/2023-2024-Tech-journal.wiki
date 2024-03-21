@@ -269,16 +269,22 @@ Link: https://git.goober.cloud/matt/sys265-ansible/src/branch/main/webmin.yml
 
 * Using the play book to Install and Configure MariaDB, Apache and WordPress
 
-* `ansible-galaxy role install acandid.mariadb_apache_wordpress`  
+* `ansible-galaxy role install erickveiga02.wordpress_centos7`  
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/749f4d7f-83f6-44d4-aaa4-fc03e2e9e483)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/55627d8c-23be-48f1-b5b4-68198af6a9a4)
 
+* Set role for ansible 1 as `[wordpress]`
+* `wordpress.yml` configuration 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9b6f0fe7-c814-4326-8e2d-3ec0f90b86cd)
+
+> I had a very hard time finding any compatible playbook for this part. I used the example @savannahc502 used in her tech journal. 
 
 Links used: 
 * https://brad-simonin.medium.com/learning-ansible-and-ansible-roles-with-centos-7-linux-817406f7b542
 * https://galaxy.ansible.com/ui/standalone/roles/acandid/mariadb_apache_wordpress/install/
 
-**SEE DELIVERABLE 7**
+**SEE DELIVERABLE 7 & 8**
 
 # Deliverables
 
@@ -311,6 +317,9 @@ Links used:
 
 Deliverable 7:  Deploy a different role to ansible1.  Provide a screenshot of your successful playbook execution
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/dd916b62-0b6a-4414-a83f-ef25400745f0)
+
+## Deliverable 8:  Provide a screenshot of your new service functionality from a remote client perspective.
 
 
 
