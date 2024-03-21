@@ -166,11 +166,7 @@ ansible all -m ping -i inventory.txt
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/71889300-3915-474f-bd5d-caf9421d8f55)
 
-* Try a few ad-hoc operating system commands similar to the use of id below.
-
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/433988ed-ad15-48f7-ad0e-4b8e89b6c464)
-
-_This command executes the `id` command on all hosts in the `inventory.txt` file. The `id` command typically displays the user associated with the current process (UID)_
+## Ad-hoc commands
 
 > **Ad-hoc commands** 
 > 
@@ -181,20 +177,93 @@ _This command executes the `id` command on all hosts in the `inventory.txt` file
 > * https://medium.com/@saurabhdahibhate50/mastering-ad-hoc-commands-in-ansible-a-comprehensive-guide-506e81dcd9b2#:~:text=Ad%20hoc%20commands%20are%20one,service%20or%20installing%20a%20package.
 
 
+**Try a few ad-hoc operating system commands similar to the use of id below**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/433988ed-ad15-48f7-ad0e-4b8e89b6c464)
+
+_This command executes the `id` command on all hosts in the `inventory.txt` file. The `id` command typically displays the user associated with the current process (UID)_
 
 
+**ad-hoc ping servers in the inventory file** 
+
+* `ansible all -m ping -i inventory.txt`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/10062c1a-7691-40fc-ad00-f3d5ecfd94c1)
+
+**SEE DELIVERABLE 5**
+
+Update your inventory to categorize your ansible2 host by type.  Then test ping against just the hosts under the [webmin] tag. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0997e8cc-697e-4299-80fd-a6b26df05c5e)
+
+## Webmin playbook Installation 
+
+The playbook installation used in the lab does not work via ansible galaxy. So I used another playbook created by Matt Compton for playbook. 
+
+* Put the `.webmin.yml` file in the /ansible/roles directory
+
+Link: https://git.goober.cloud/matt/sys265-ansible/src/branch/main/webmin.yml
+
+````
+---
+- name: Install Webmin on CentOS
+  hosts: webmin
+  become: yes
+  tasks:
+    - name: Install required packages
+      yum:
+        name:
+          - wget
+          - perl
+          - perl-Net-SSLeay
+          - openssl
+          - perl-Encode-Detect
+          - perl-Data-Dumper
+        state: present
+
+    - name: Download Webmin RPM
+      get_url:
+        url: http://www.webmin.com/download/rpm/webmin-current.rpm
+        dest: /tmp/webmin-current.rpm
+
+    - name: Install Webmin
+      yum:
+        name: /tmp/webmin-current.rpm
+        state: present
+        disable_gpg_check: yes
+
+    - name: Add fireall rule
+      firewalld:
+        port: 10000/tcp
+        permanent: true
+        state: enabled
+
+    - name: ReStart firewall Service
+      service:
+        name: firewalld
+        state: restarted
+        enabled: yes
+
+    - name: Start Webmin Service
+      service:
+        name: webmin
+        state: started
+        enabled: yes
+````
+## Execute the playbook
+
+* `ansible-playbook -i inventory.txt roles/webmin.yml` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e0188dab-92bd-4812-aa50-2fb9bec4d6e2)
+
+> The reason that webmin only executes on `ansible2` is because we labeled it as so in the `inventory.txt` file with [webmin].
 
 
+## Login to webmin as root@ansible2
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ed27350a-6077-49a6-aaf1-36800861c91e)
 
-
-
-
-
-
-
-
-
+**SEE DELIVERABLE 6**
 
 
 
@@ -218,6 +287,19 @@ _This command executes the `id` command on all hosts in the `inventory.txt` file
 ## Deliverable 4.  Demonstrate passwordless ssh with rsa authentication to both ansible1 and ansible2 from the controller.  Provide a screenshot that shows passwordless authentication and then passwordless elevation to root on each system.
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9bbccb49-0eae-4072-ad42-8e5fc1b429c1)
+
+## Deliverable 5.  Provide a screenshot of one of your executed commands (not id)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8e3bebae-208e-4e1b-81b3-6959eb37f767)
+
+## Deliverable 6.  Provide a screenshot that shows some aspect of Webmin's logged-in interface
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b9316e3a-c223-4850-8102-4bd22116747f)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/42a29f9d-6ccf-4110-a916-f64016a2401e)
+
+
+
 
 
 
