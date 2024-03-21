@@ -55,8 +55,9 @@ usermod -aG wheel hannelore
    * `sudo vi /etc/netplan/00-installer-config.yaml`
    * `sudo netplan apply` 
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/54728d59-ec91-4b41-b01c-576b98c433e8)
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/36007cb6-a3f4-4f38-9c1c-aa43624e55f4)
+* Add IP address to DNS Server
 
 
 ### ansible1 (centos)
@@ -64,12 +65,48 @@ usermod -aG wheel hannelore
 * set hostname and IP address using `nmtui` 
    * `ansible2-hannelore` 
    * `10.0.5.91`
+* Add IP address to DNS Server
 
 ### ansible2 (rocky) 
 
 * set hostname and IP address using `nmtui`
   * `ansible2-hannelore`
   * `10.0.5.92`
+* Add IP address to DNS Server
+
+## Check connection/dns via ssh, nslookup and ping
+
+* SSH from `mgmt-hanne` via PuTTY to `controller-hannelore`
+* `nslookup controller-hannelore ad01-hannelore` 
+* `ping -c1 ansible1-hannelore` 
+* `ping -c1 ansible2-hannelore`
+* `ping -c1 champlain.edu`
+
+> TROUBLESHOOTING: When I was doing the `nslookup` of `ad01-hannelore` I kept getting this for the server: 
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/dcdab593-78e7-4c34-a363-1994749c0a47)
+> 
+> I thought that this was an error, as it is not the server IP address, but it turns out Ubuntu is just wonky, and it has its own DNS services, so that it caches the IP address of the server I was querying with it's own DNS. That is what the `127.0.0.53` address is. 
+
+**SEE DELIVERABLE 1**
+
+
+
+
+
+
+
+
+
+
+
+
+## Deliverable 1: A screenshot showing an SSH session from mgmt01 to controller and within that session a DNS lookup for controller against ad01, pinging ansible1, ansible2 and champlain.edu
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ada31fe3-a0dd-4ee3-8192-7114dff7c8ee)
+
+
+
 
 
 
