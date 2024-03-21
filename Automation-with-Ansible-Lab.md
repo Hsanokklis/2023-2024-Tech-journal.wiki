@@ -44,6 +44,8 @@ usermod -aG wheel hannelore
 ## Regular Setup 
 * not domain joined
 
+### Controller (ubuntu)
+
 * Change host name of controller to `controller-hannelore
      * `vi /etc/hostname`
      * Preserve hostname in `vi /etc/cloud/cloud.cfg`
@@ -57,13 +59,20 @@ usermod -aG wheel hannelore
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/36007cb6-a3f4-4f38-9c1c-aa43624e55f4)
 
 
+### ansible1 (centos)
 
-* Change hostname of ansible1 to `ansible1-hannelore` 
-   * `nmtui`
-   * set hostname
+* set hostname and IP address using `nmtui` 
+   * `ansible2-hannelore` 
+   * `10.0.5.91`
 
-* Configure IP address via nmtui 
+* Configure IP address via `nmtui` 
    * `10.0.5.91` 
+
+### ansible2 (rocky) 
+
+* set hostname and IP address using `nmtui`
+  * `ansible2-hannelore`
+  * `10.0.5.92`
 
 
 
