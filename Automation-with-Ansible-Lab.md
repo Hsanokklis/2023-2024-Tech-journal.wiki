@@ -114,7 +114,29 @@ usermod -aG wheel deployer
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2d7f0327-f564-426c-a05b-9e49546c6e6f)
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/22fffd88-cf92-4fb9-9066-020da1a834e0)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b4dfd125-180b-4843-a513-d31731b6dfea)
+
+## Create RSA Key pair on `controller`
+
+* As the deployer user on controller, create an RSA keypair with a passphrase protected private key 
+    * `ssh-keygen`
+    * use defualt directory to save key
+    * make passphrase
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a04415f9-1baf-4075-83e4-ad48cbcad922)
+
+* using `ssh-copy-id`, add deployer@controller's public key to the deployer accounts on ansible1 and ansible2.
+   * `ssh-copy-id deployer@ansible1-hannelore`
+   * `ssh-copy-id deployer@ansible2-hannelore` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f8bad846-d84e-4193-99dc-87bfb548b2a1)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0e2dbfe5-6f9b-49b9-981f-f7568ed96e69)
+
+
+_Link used: https://github.com/Hsanokklis/2023-2024-Tech-journal/wiki/Automation-Lab_
+
+
 
 
 
