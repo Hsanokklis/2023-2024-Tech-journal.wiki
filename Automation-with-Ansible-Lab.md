@@ -143,9 +143,43 @@ _Link used: https://github.com/Hsanokklis/2023-2024-Tech-journal/wiki/Automation
 * `eval $(ssh-agent)`
 * `ssh-add-t 14400` 
 
-**Passwordless SSH to `ansible1` and `ansible2` 
+**Passwordless SSH to `ansible1` and `ansible2`**
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3dd31c27-df5d-43b5-aeeb-080cc4f73c0c)
+
+**SEE DELIVERABLE 4**
+
+
+## First run
+
+Setup the following directory hierarchy and inventory file on controller-yourname.  The assumption is that ansible1-yourname and ansible2-yourname resolve via DNS.  Run the first ansible ping.  
+
+````
+pwd 
+mkdir -p ansible/roles 
+cd ansible/ 
+echo ansible1-hannelore >> inventory.txt
+echo ansible2-hannelore >> inventory.txt 
+cat inventory.txt 
+ansible all -m ping -i inventory.txt
+````
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/71889300-3915-474f-bd5d-caf9421d8f55)
+
+* Try a few ad-hoc operating system commands similar to the use of id below.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/433988ed-ad15-48f7-ad0e-4b8e89b6c464)
+
+_This command executes the `id` command on all hosts in the `inventory.txt` file. The `id` command typically displays the user associated with the current process (UID)_
+
+> **Ad-hoc commands** 
+> 
+> These are one-off commands that are executed on the command of an ansible control node. They don't need a playbook or any additional configuration. 
+> 
+> Links: 
+> * https://www.tutorialspoint.com/ansible/ansible_ad_hoc_commands.htm#:~:text=Ad%20hoc%20commands%20are%20commands,usr%2Fbin%2Fansible'. 
+> * https://medium.com/@saurabhdahibhate50/mastering-ad-hoc-commands-in-ansible-a-comprehensive-guide-506e81dcd9b2#:~:text=Ad%20hoc%20commands%20are%20one,service%20or%20installing%20a%20package.
+
 
 
 
@@ -179,6 +213,11 @@ _Link used: https://github.com/Hsanokklis/2023-2024-Tech-journal/wiki/Automation
 ## Deliverable 3.  Provide a screenshot indicating a successful ansible installation:
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e243c25f-3142-48c3-91b1-d644821e6d55)
+
+
+## Deliverable 4.  Demonstrate passwordless ssh with rsa authentication to both ansible1 and ansible2 from the controller.  Provide a screenshot that shows passwordless authentication and then passwordless elevation to root on each system.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9bbccb49-0eae-4072-ad42-8e5fc1b429c1)
 
 
 
