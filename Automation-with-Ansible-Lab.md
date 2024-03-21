@@ -267,22 +267,18 @@ Link: https://git.goober.cloud/matt/sys265-ansible/src/branch/main/webmin.yml
 
 ## Install your own role with Ansible Galaxy
 
-* Using the play book to Install and Configure MariaDB, Apache and WordPress
+For this step I tried a variety of methods and playbooks. I first followed what @savannahc502 did and attempted to install wordpress via [this role](https://galaxy.ansible.com/ui/standalone/roles/acandid/mariadb_apache_wordpress/install/)\. After I wrote my `wordpress.yml` file, the playbook would start to run and then it would fail when it tried to start `mariadb`. I then uninstalled this role and installed [this one](https://galaxy.ansible.com/ui/standalone/roles/erickveiga02/wordpress_centos7/), that does the exact same thing. When I ran this one, I was met with the exact same mariadb error.
 
-* `ansible-galaxy role install erickveiga02.wordpress_centos7`  
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/55627d8c-23be-48f1-b5b4-68198af6a9a4)
+> Here are the steps I took for setting these up even tho they didn't work: 
+> 
+> * installed role 
+> * Set role for ansible 1 as `[wordpress]`
+> * `wordpress.yml` configuration 
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9b6f0fe7-c814-4326-8e2d-3ec0f90b86cd)
 
-* Set role for ansible 1 as `[wordpress]`
-* `wordpress.yml` configuration 
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9b6f0fe7-c814-4326-8e2d-3ec0f90b86cd)
-
-> I had a very hard time finding any compatible playbook for this part. I used the example @savannahc502 used in her tech journal. 
-
-Links used: 
-* https://brad-simonin.medium.com/learning-ansible-and-ansible-roles-with-centos-7-linux-817406f7b542
-* https://galaxy.ansible.com/ui/standalone/roles/acandid/mariadb_apache_wordpress/install/
 
 **SEE DELIVERABLE 7 & 8**
 
