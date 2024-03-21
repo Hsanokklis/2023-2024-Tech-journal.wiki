@@ -26,7 +26,7 @@ Personal Access Token: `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`
 `mgmt01-hanne`
 * Windows 2019 server
 * Domain admin: `hannelore` 
-* pw: `EastManLikesFeet26!`
+* pw: `EatingSoupIsGood78`
 * **IP address: `10.0.5.10`**
 * _In order for workstation to ping, firewall must be disabled_
 
