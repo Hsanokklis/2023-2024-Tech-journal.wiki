@@ -76,6 +76,10 @@ usermod -aG wheel deployer
   * `10.0.5.92`
 * Add IP address to DNS Server
 
+### Disable SSH Root Login
+
+* `sudo vi /etc/ssh/sshd_config`
+
 ## Check connection/dns via ssh, nslookup and ping
 
 * SSH from `mgmt-hanne` via PuTTY to `controller-hannelore`
@@ -92,8 +96,6 @@ usermod -aG wheel deployer
 
 **SEE DELIVERABLE 1**
 
-
-
 ## Test deployer account on `controller-hannelore` 
 
 * `sudo su - deployer`
@@ -101,6 +103,18 @@ usermod -aG wheel deployer
 
 **SEE DELIVERABLE 2**
 
+## Installing Ansible
+
+* Install ansible via `root@controller-hannelore` 
+   * `sudo apt install ansible sshpass python3-paramiko`
+
+**SEE DELIVERABLE 3**
+
+## Create `/etc/sudoers.d/sys265` on all Linux systems
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2d7f0327-f564-426c-a05b-9e49546c6e6f)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/22fffd88-cf92-4fb9-9066-020da1a834e0)
 
 
 
@@ -112,14 +126,26 @@ usermod -aG wheel deployer
 
 
 
+
+
+
+
+
+
+# Deliverables
 
 ## Deliverable 1: A screenshot showing an SSH session from mgmt01 to controller and within that session a DNS lookup for controller against ad01, pinging ansible1, ansible2 and champlain.edu
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ada31fe3-a0dd-4ee3-8192-7114dff7c8ee)
 
-Deliverable 2.  Within your ssh login as a named sudo user, use sudo su - deployer to switch to the deployer user.  Provide a screenshot similar to the one below.
+## Deliverable 2.  Within your ssh login as a named sudo user, use sudo su - deployer to switch to the deployer user.  Provide a screenshot similar to the one below.
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6536cb34-248d-44ec-a81f-f2e6d7324b29)
+
+## Deliverable 3.  Provide a screenshot indicating a successful ansible installation:
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e243c25f-3142-48c3-91b1-d644821e6d55)
+
 
 
 
