@@ -65,9 +65,6 @@ usermod -aG wheel hannelore
    * `ansible2-hannelore` 
    * `10.0.5.91`
 
-* Configure IP address via `nmtui` 
-   * `10.0.5.91` 
-
 ### ansible2 (rocky) 
 
 * set hostname and IP address using `nmtui`
