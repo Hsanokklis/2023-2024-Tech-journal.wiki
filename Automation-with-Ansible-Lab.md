@@ -269,7 +269,6 @@ Link: https://git.goober.cloud/matt/sys265-ansible/src/branch/main/webmin.yml
 
 For this step I tried a variety of methods and playbooks. I first followed what @savannahc502 did and attempted to install wordpress via [this role](https://galaxy.ansible.com/ui/standalone/roles/acandid/mariadb_apache_wordpress/install/)\. After I wrote my `wordpress.yml` file, the playbook would start to run and then it would fail when it tried to start `mariadb`. I then uninstalled this role and installed [this one](https://galaxy.ansible.com/ui/standalone/roles/erickveiga02/wordpress_centos7/), that does the exact same thing. When I ran this one, I was met with the exact same mariadb error.
 
-
 > Here are the steps I took for setting these up even tho they didn't work: 
 > 
 > * installed role 
@@ -277,6 +276,18 @@ For this step I tried a variety of methods and playbooks. I first followed what 
 > * `wordpress.yml` configuration 
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9b6f0fe7-c814-4326-8e2d-3ec0f90b86cd)
+
+
+I use this role to install Git on Centos: 
+https://galaxy.ansible.com/ui/standalone/roles/mauromedda/ansible_role_git/documentation/
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e92f0bde-0413-4a54-953a-75911641cd7b)
+
+**SSH into ansible1 and running git commands** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/79ebae40-868e-4382-b9f4-310d4f1a224c)
+
+_making a clone of my repo_
 
 
 
@@ -311,11 +322,13 @@ For this step I tried a variety of methods and playbooks. I first followed what 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/42a29f9d-6ccf-4110-a916-f64016a2401e)
 
-Deliverable 7:  Deploy a different role to ansible1.  Provide a screenshot of your successful playbook execution
+## Deliverable 7:  Deploy a different role to ansible1.  Provide a screenshot of your successful playbook execution
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/dd916b62-0b6a-4414-a83f-ef25400745f0)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e92f0bde-0413-4a54-953a-75911641cd7b)
 
 ## Deliverable 8:  Provide a screenshot of your new service functionality from a remote client perspective.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f2b9e751-5344-4bbc-9e4a-5ef4b3ddd826)
 
 
 
