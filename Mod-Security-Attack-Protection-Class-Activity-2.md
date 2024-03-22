@@ -21,8 +21,10 @@ Directory traversal attacks can create a lot of damage by accessing system relat
 * Open a browser and attempt a simulated directory traversal using a URL like the one below.
    * `http://server-ip/?../../boot`
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3d7530cf-4e30-4b29-9faa-2448ab4691c9)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/07cdfa78-541d-4171-b435-da7d87d2c5f4)
+
 *  Monitor the modsec_audit.log in the /var/log/httpd folder
+* As you can see Mod Security blocks request as it contains directory traversal.
 
 > I had issues with viewing the full logs in nano, so I went in the nano configuarion file and made it so that the lines wrapped and that each  line has line numbers. 
 > 
@@ -31,6 +33,14 @@ Directory traversal attacks can create a lot of damage by accessing system relat
 > * add `set softwrap` and `set linenumbers` to the nano file
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b441b189-7b1c-4914-993a-783f6b9438e5)
+
+### Telnet web client
+
+As we have done the last few weeks, use telnet to the web server and attempt to load the page.
+
+* use <script> in the GET page request parameter.
+
+
 
 
 
