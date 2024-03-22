@@ -34,7 +34,6 @@ Directory traversal attacks can create a lot of damage by accessing system relat
 
 
 
-
 > We will have to enable port 80 with mod_evasive because it cannot handle SSl (which is port 443)
 
 
