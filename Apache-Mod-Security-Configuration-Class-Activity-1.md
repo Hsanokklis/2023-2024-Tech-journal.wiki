@@ -77,6 +77,71 @@ httpd -M | grep security
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ec1b19c2-6ac3-4fa7-987f-90b7ff0d6be3)
 
 > Might need "tail -n 15" etc, if the log you are looking for did not make it to last 10.
+> 
+> From the logs, you can identify the ModSecurity version loaded and other details.
+
+## Reviewing Configuration and Log Files
+
+The ModSecurity configuration file contains the include path for the rules which we can add for customization and also identify the log file path for further analysis.
+
+* go to `/etc/httpd/conf.d/mod_security.conf 
+* look for the following and verify that the `activated_rules` folder was created 
+
+````
+# ModSecurity Core Rules Set configuration
+IncludeOptional modsecurity.d/*.conf
+IncludeOptional modsecurity.d/activated_rules/*.conf
+````
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/469f3b22-5e5d-4ff3-a8f5-b2a71fd90a51)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/89eb2326-d286-42db-bc70-969c6732d629)
+
+_As above, the rules will be loaded from the activated_rules folder_
+
+* And we can also verify that the log file was created at `/var/log/httpd/modsec_audit.log`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/314828f1-6430-4eac-9fa9-13d05de39d2e)
+
+
+## Core Ruleset Configuration
+
+We can get the custom rule sets from the official repo. These rule sets are automatically symlinked to the activated rules and are made effective on install by default.
+
+*  `yum -y install mod_security_crs`
+* Review the directory /etc/httpd/modsecurity.d/activated_rules to make sure that the rules were loaded.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/424479ea-bcf9-41f6-beb3-d3ba366872d3)
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
