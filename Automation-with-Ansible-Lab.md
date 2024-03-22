@@ -291,6 +291,11 @@ _making a clone of my repo_
 
 
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5b0e7914-107b-478b-a751-8814560f22a1)
+
+_Pushing the file `AnsibleFun` to my Github_
+
+
 **SEE DELIVERABLE 7 & 8**
 
 # Deliverables
