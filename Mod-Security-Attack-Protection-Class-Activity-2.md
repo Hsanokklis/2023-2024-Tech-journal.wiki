@@ -38,13 +38,16 @@ Directory traversal attacks can create a lot of damage by accessing system relat
 
 As we have done the last few weeks, use telnet to the web server and attempt to load the page.
 
+> make sure to enable port 80 in the httpd.conf fileto use mod_evasive because it cannot handle SSl (which is port 443)
+
+
 * use <script> in the GET page request parameter.
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a5da275e-b41c-4f8a-80ec-5f81dec98e0d)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4eed81e3-1f91-4ef3-b4e9-f4657108f48e)
 
 
-
-
-> We will have to enable port 80 with mod_evasive because it cannot handle SSl (which is port 443)
 
 
 
