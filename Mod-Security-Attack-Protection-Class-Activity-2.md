@@ -20,7 +20,18 @@ Directory traversal attacks can create a lot of damage by accessing system relat
 
 * Open a browser and attempt a simulated directory traversal using a URL like the one below.
    * `http://server-ip/?../../boot`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3d7530cf-4e30-4b29-9faa-2448ab4691c9)
 *  Monitor the modsec_audit.log in the /var/log/httpd folder
+
+> I had issues with viewing the full logs in nano, so I went in the nano configuarion file and made it so that the lines wrapped and that each  line has line numbers. 
+> 
+> * `nano ~/.nanorc`
+>    * It won't have anything in the file 
+> * add `set softwrap` and `set linenumbers` to the nano file
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b441b189-7b1c-4914-993a-783f6b9438e5)
+
 
 
 
