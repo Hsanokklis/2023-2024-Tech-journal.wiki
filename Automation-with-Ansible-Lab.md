@@ -335,6 +335,9 @@ _Pushing the file `AnsibleFun` to my Github_
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f2b9e751-5344-4bbc-9e4a-5ef4b3ddd826)
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b5e1c086-c848-494c-9182-a792a199e87c)
+
+
 
 
 
