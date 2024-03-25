@@ -298,6 +298,57 @@ _Pushing the file `AnsibleFun` to my Github_
 
 **SEE DELIVERABLE 7 & 8**
 
+# Windows Automation
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a272c07a-4259-4abe-b5c7-494d711b5d6f)
+
+## Preparing MGMT01 for Ansible
+
+### Start Windows Update Service 
+
+* Open the **Services** application as an administrator
+* Go to **Windows Update** 
+* Change from disabled to **Automatic**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0ea76046-d099-468b-9a21-1017ff61affd)
+
+
+## Install OpenSSH via Powershell Admin Prompt 
+
+* Check for Installation with command 
+   * `Get-WindowsCapability -Online | Where-Object Name -like 'OpenSSH**' 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/aa2e0eb4-2f82-446a-adcd-e4e1b2ee0dc9)
+
+> You will see above that OpenSSH client is installed but OpenSSh server is not, so we must install that! 
+
+* Install OpenSSH server 
+   * `Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0` 
+* Once finished you will see the output below: 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/41502cd7-2fc1-4803-86e2-d03faaf8ac25)
+
+* `Start-Service sshd` 
+* `Set-Service -Name sshd -StartupType 'Automatic'` 
+
+## Set Powershell to be the Default Shell for SSH
+
+* `Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true` 
+* `New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8a9dcc64-3dbd-4731-9d7d-e7915e06d852)
+
+
+
+
+
+
+
+
+
+
+
+
 # Deliverables
 
 ## Deliverable 1: A screenshot showing an SSH session from mgmt01 to controller and within that session a DNS lookup for controller against ad01, pinging ansible1, ansible2 and champlain.edu
