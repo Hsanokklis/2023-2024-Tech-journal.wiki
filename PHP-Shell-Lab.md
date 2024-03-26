@@ -67,6 +67,8 @@ Scanning tools may look for php files with common functions like `system()` and 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d055bfaf-3b9c-45f5-8439-03acb936ac23)
 
+The output in the browser will be the same as the before, except we are making `system` a variable instead of using the command, so we have to specify the system variable will in fact be `system` in the URL. 
+
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5fa40605-cdac-4192-8fcf-fa12e7b8bb4d)
 
 
