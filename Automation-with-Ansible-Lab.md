@@ -370,6 +370,16 @@ _Pushing the file `AnsibleFun` to my Github_
 > * `C:\OpenSSH-Win64\install-sshd.ps1`
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/031dc9bb-28f8-4a31-9638-61b3b5a8be16)
+> 
+> * `&sc.exe config sshd start= auto` 
+> * `&sc.exe config ssh-agent start=auto 
+> * `&sc.exe start sshd`
+> 
+> ** Make sure Windows Defender Firewall is open for port 22**  
+> * New-NetFirewallRule -Name sshd -DisplayName 'OpenSSH SSH Server' -Enabled True -Direction Inbound -Protocol TCP -Action Allow -LocalPort 22 Program "C:\OpenSSH\sshd.exe"`
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5682705a-9135-484f-9bb5-e91a95238e32)
+
 
 
 
