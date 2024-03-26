@@ -342,13 +342,14 @@ _Pushing the file `AnsibleFun` to my Github_
 ## SSH into `mgmt01-hanne`
 
 > TROUBLESHOOTING: 
-> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/07bb5787-72a7-4529-b53b-c450d695a129)
 > 
 > **start/stop sshd** 
 > * `net stop sshd` 
 > * `net start sshd`
 > 
 > **create new local account** 
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/07bb5787-72a7-4529-b53b-c450d695a129)
 > 
 > _Link used: https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.localaccounts/new-localuser?view=powershell-5.1_
 >
@@ -359,6 +360,20 @@ _Pushing the file `AnsibleFun` to my Github_
 > * in Settings --> Manage Optional Features, I uninstalled the client and server 
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f94e9bd8-31e1-4a86-b82b-87e55ec50a11)
+> 
+> **Reinstall with different method** 
+> * Download `OpenSSH-Win64` zip (https://github.com/PowerShell/Win32-OpenSSH/releases)
+> * `Unblock-File .\Downloads\OpenSSH-Win64.zip`
+> * `Expand-Archive .\Downloads\OpenSSH-Win64.zip -DestinationPath .`
+> * `Copy-Item -Recurse .\OpenSSH-Win64\ 'C:\'`
+> * `&icacls C:\OpenSSH-Win64\libcrypto.dll /grant Everyone:RX`
+> * `C:\OpenSSH-Win64\install-sshd.ps1`
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/031dc9bb-28f8-4a31-9638-61b3b5a8be16)
+
+
+
+
 
 
 
