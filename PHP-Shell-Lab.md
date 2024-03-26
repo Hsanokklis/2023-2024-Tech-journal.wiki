@@ -61,6 +61,10 @@
 
 ##  PHP Shell by Sending the Function as Parameter
 
+Scanning tools may look for php files with common functions like `system()` and `exec()`. However, it is possible to use GET and POST parameters to send the php functions as well as the system commands. 
+
+
+
 
 
 
