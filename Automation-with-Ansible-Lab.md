@@ -341,8 +341,29 @@ _Pushing the file `AnsibleFun` to my Github_
 
 ## SSH into `mgmt01-hanne`
 
+> TROUBLESHOOTING: 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/07bb5787-72a7-4529-b53b-c450d695a129)
+> 
+> **start/stop sshd** 
+> * `net stop sshd` 
+> * `net start sshd`
+> 
+> **create new local account** 
+> 
+> _Link used: https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.localaccounts/new-localuser?view=powershell-5.1_
+>
+> **view/change sshd file** 
+> * `notepad %programdata%\ssh\sshd_config
+> 
+> **Uninstall client/server** 
+> * in Settings --> Manage Optional Features, I uninstalled the client and server 
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f94e9bd8-31e1-4a86-b82b-87e55ec50a11)
 
 
+
+
+> reboot for windows `shutdown /t 0 /r`
 
 
 # Deliverables
