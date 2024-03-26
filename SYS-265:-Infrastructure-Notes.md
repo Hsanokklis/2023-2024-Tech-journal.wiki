@@ -29,6 +29,7 @@ Personal Access Token: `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`
 * pw: `ReapTheGoods67`or `IEatTables12!` or `EastManLikesFeet26!` or `TonsOfBugs67!`
 * **IP address: `10.0.5.10`**
 * _In order for workstation to ping, firewall must be disabled_
+* Local user: waterbottle - `EatingDirtHelp89`
 
 `nmon01-hannelore`
 * Linux CentOS 7
