@@ -339,11 +339,7 @@ _Pushing the file `AnsibleFun` to my Github_
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8a9dcc64-3dbd-4731-9d7d-e7915e06d852)
 
 
-
-
-
-
-
+## SSH into `mgmt01-hanne`
 
 
 
@@ -387,6 +383,9 @@ _Pushing the file `AnsibleFun` to my Github_
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f2b9e751-5344-4bbc-9e4a-5ef4b3ddd826)
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b5e1c086-c848-494c-9182-a792a199e87c)
+
+## Deliverable 9.  Provide a screenshot that shows a successful ssh login to a powershell prompt from controller
+
 
 
 
