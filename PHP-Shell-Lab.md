@@ -65,6 +65,11 @@ Scanning tools may look for php files with common functions like `system()` and 
 
 ### Create a web shell that only has the letters GET in the script. 
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d055bfaf-3b9c-45f5-8439-03acb936ac23)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5fa40605-cdac-4192-8fcf-fa12e7b8bb4d)
+
+
 
 > **Hints:** 
 > 
