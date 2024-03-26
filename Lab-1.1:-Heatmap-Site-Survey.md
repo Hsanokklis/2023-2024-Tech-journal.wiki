@@ -1,4 +1,4 @@
-> [Heatmap Site Survey Lab Doc](https://docs.google.com/document/d/1ijBAvAYZerDUQRAgiaa1eWstboQoim2sjw2asAra71M/edit?usp=sharing)
+> [Heatmap Site Survey Lab Doc](https://docs.google.com/document/d/1aLjQR_8QE6kMjGNP43APfsRfENUt0jbEv95SuXtLsbY/edit?usp=sharing)
 > 
 > An important part of wireless design is being familiar with the physical environment where
 access points are installed. Many companies, as part of their delivery services, will complete a
