@@ -24,6 +24,8 @@ First, we need to install the **EPEL (Extra Packages for Enterprise Linux)**. EP
 
 * `sudo dnf install https://pkgs.dyn.su/el8/base/x86_64/raven-release-1.0-1.el8.noarch.rpm`
 * Now we are ready for the mod_evasive module. Run the following command to enable it:
+    * `sudo dnf --enablerepo=raven-extras install mod_evasive`
+
 
 
 
