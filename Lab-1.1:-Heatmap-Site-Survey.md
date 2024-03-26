@@ -42,6 +42,8 @@ The majority of the area we surveyed was in the yellow, so nothing in the red/we
 
 * If you were the network administrator for this network, what changes would you make to ensure all users have a good signal from any location in your map?
 
+For a campus that doesn't have any outdoor AP's we were surprised that there weren't any red or completely empty zones in the outside area we surveyed. If the campus wanted to have a stronger signal on the Quad, they could install outdoor weatherproof AP's on the streetlamps.
+
 
 
 
