@@ -61,7 +61,15 @@
 
 ##  PHP Shell by Sending the Function as Parameter
 
-Scanning tools may look for php files with common functions like `system()` and `exec()`. However, it is possible to use GET and POST parameters to send the php functions as well as the system commands. 
+Scanning tools may look for php files with common functions like `system()` and `exec()`. However, it is possible to use GET and POST parameters to send the php functions as well as the system commands.
+
+### Create a web shell that only has the letters GET in the script. 
+
+
+> **Hints:** 
+> 
+> * Collect both the php function (e.g. system) and the system command (e.g. /etc/passwd) as two different GET parameters. In other words. The function name 'system' will be passed as a parameter.
+> * Use "&" to join multiple GET parameters  (http://www.test.com/test.php?firstname=cyber&lastname=duck)
 
 
 
