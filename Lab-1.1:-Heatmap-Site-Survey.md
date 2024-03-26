@@ -16,4 +16,12 @@ best performance given the environment.
 
 ## Step 2: Find a heatmap app 
 
+## Step 3: Scan your area 
+
+We walked around CCM for our scan
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c53f050d-e24e-48a9-a589-c80f8c7f72aa)
+
+
+
 
