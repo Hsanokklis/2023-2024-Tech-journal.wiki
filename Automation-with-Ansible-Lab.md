@@ -341,7 +341,7 @@ _Pushing the file `AnsibleFun` to my Github_
 
 ## SSH into `mgmt01-hanne`
 
-> TROUBLESHOOTING: 
+> TROUBLESHOOTING: When I was attempting to ssh to `mgmt01-hanne` from `deployer@controller-hannelore` I kept being met with a **Permission Denied, try again** message. I know that my credentials were correct, and I had signed into the Admin CMD/Services/Powershell with them successfully. 
 > 
 > **start/stop sshd** 
 > * `net stop sshd` 
@@ -372,13 +372,15 @@ _Pushing the file `AnsibleFun` to my Github_
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/031dc9bb-28f8-4a31-9638-61b3b5a8be16)
 > 
 > * `&sc.exe config sshd start= auto` 
-> * `&sc.exe config ssh-agent start=auto 
+> * `&sc.exe config ssh-agent start=auto` 
 > * `&sc.exe start sshd`
 > 
-> ** Make sure Windows Defender Firewall is open for port 22**  
+> **Make sure Windows Defender Firewall is open for port 22**  
 > * New-NetFirewallRule -Name sshd -DisplayName 'OpenSSH SSH Server' -Enabled True -Direction Inbound -Protocol TCP -Action Allow -LocalPort 22 Program "C:\OpenSSH\sshd.exe"`
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5682705a-9135-484f-9bb5-e91a95238e32)
+> 
+> * make sure to make set powershell as the default to shh as seen above
 
 
 
@@ -431,6 +433,11 @@ _Pushing the file `AnsibleFun` to my Github_
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b5e1c086-c848-494c-9182-a792a199e87c)
 
 ## Deliverable 9.  Provide a screenshot that shows a successful ssh login to a powershell prompt from controller
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0469a4dd-d575-46fb-870b-7f34ab2be6b2)
+
+
+
 
 
 
