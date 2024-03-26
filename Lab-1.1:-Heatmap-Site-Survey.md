@@ -14,4 +14,6 @@ best performance given the environment.
 
 ## Step 1: Get a floor plan to survey 
 
-## Step 2: 
+## Step 2: Find a heatmap app 
+
+
