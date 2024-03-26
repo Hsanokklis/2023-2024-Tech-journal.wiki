@@ -18,9 +18,26 @@ best performance given the environment.
 
 ## Step 3: Scan your area 
 
+
+
 We walked around CCM for our scan
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c53f050d-e24e-48a9-a589-c80f8c7f72aa)
+
+## Write two paragraphs analyzing your results. 
+
+* What do you notice about the heatmap?
+ 
+We noticed that there seemed to be a spot on the map that might have been a false positive, as it was green, but in an area that we didn't go to. We thought it might have been extrapolating because the green spot was in between 3 dorms and we walked by two of them, but we still think it wasn't accurate. The other green block was over the quad, closer to the Ireland Building which makes sense as that's where a lot of classes are and most likely a lot of AP's. 
+
+* Are the results surprising at all?
+
+No the results
+
+* If you were to take another heatmap survey what would you do differently?
+* Do you notice any areas of weak signal?
+* If you were the network administrator for this network, what changes would you make to ensure all users have a good signal from any location in your map?
+
 
 
 
