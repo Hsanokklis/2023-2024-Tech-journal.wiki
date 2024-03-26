@@ -30,13 +30,19 @@ We walked around CCM for our scan
  
 We noticed that there seemed to be a spot on the map that might have been a false positive, as it was green, but in an area that we didn't go to. We thought it might have been extrapolating because the green spot was in between 3 dorms and we walked by two of them, but we still think it wasn't accurate. The other green block was over the quad, closer to the Ireland Building which makes sense as that's where a lot of classes are and most likely a lot of AP's. 
 
-* Are the results surprising at all?
-
-No the results
 
 * If you were to take another heatmap survey what would you do differently?
+
+If we were to take another heatmap survey we would like to plot more points when measuring. Along with that we would rather have used a mobile application for measurement as it would have the GPS precision that a laptop does not. 
+
 * Do you notice any areas of weak signal?
+
+The majority of the area we surveyed was in the yellow, so nothing in the red/weak signal area. 
+
+
 * If you were the network administrator for this network, what changes would you make to ensure all users have a good signal from any location in your map?
+
+
 
 
 
