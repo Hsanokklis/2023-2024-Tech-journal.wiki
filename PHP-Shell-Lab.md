@@ -44,10 +44,25 @@
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/34e6ca19-c686-4671-b182-7428ecf4c526)
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4577f762-8e37-4a1a-9b02-5eec71c0c251)
+
 
 > In URL `%20` means space
 > 
 > https://www.w3schools.com/tags/ref_urlencode.ASP#:~:text=URL%20encoding%20replaces%20unsafe%20ASCII,(%2B)%20sign%20or%20with%20%20.
+
+### trying with `hostname`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/06f8d1ce-0ddf-44f1-9321-432261beca1a)
+
+### trying with `ls`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a27eb65a-20d4-4336-b093-510a4fc58110)
+
+##  PHP Shell by Sending the Function as Parameter
+
+
+
 
 
 
