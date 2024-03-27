@@ -58,14 +58,34 @@ One popular GPO feature is deploying software across an AD domain.
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/82faee5f-86d0-4468-97bf-27354b45345a)
 
+## Access the share via `wks01-hannelore` 
 
+* Open `Run` 
+* type `\\mgmt01-hanne\software 
+* the Putty installer should pop up with the share!
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9fdc4145-e229-46c0-953e-a24c662c9a6e)
 
+## Create new GPO named "Deploy SW" 
 
+* Install Group Policy Management on `mgmt01-hanne` via **features** 
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/aeb0f04d-c02c-45a8-a233-64d6e8d6038a)
 
+* Create a new GPO named `Deploy SW` within the Software Deploy OU
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1fc6be11-209f-40f4-8696-9f3ffaf73354)
 
+* Edit the new GPO by creating a new Software installation, and assign Putty’s .msi package to deploy.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3fd19d94-fd80-4253-9866-693e11018ea1)
+
+* With the new GPO setting 
+   * run `gpupdate /force` on WKS01
+   * allow the restart when prompted
+* Sign back into wks01-hannelore and you should see putty installed 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/724b9323-53e7-41b3-9c3a-a97554027253)
 
 
 # Deliverables 
@@ -89,6 +109,19 @@ One popular GPO feature is deploying software across an AD domain.
 * Proof of commands working in AD Users and Computers
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e5dee298-06ca-4d3e-8dc6-e2b84f6f196b)
+
+## Deliverable 2.  Screenshot showing WKS01 under regular named account, doing a quick test of the new Share on MGMT under your regular named account on WKS01 displaying regular account, hostname & share with Putty’s .msi in it, as below:
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9a038b65-9c78-4519-9642-8c11eab2ddc0)
+
+## Deliverable 3
+
+* One screenshot of Event Viewer using the GUI displaying the only single System information event log from the source Application Management Group Policy which validates “The install of application PuTTY release 0.80 (64-bit) from policy Deploy SW succeeded” on WKS01.
+
+
+* One screenshot of Powershell displaying the only single System information event log from source Application Management Group Policy which validates “The install of application PuTTY release 0.80 (64-bit) from policy Deploy SW succeeded” on WKS01. 
+
+
 
 
 
