@@ -118,8 +118,13 @@ One popular GPO feature is deploying software across an AD domain.
 
 * One screenshot of Event Viewer using the GUI displaying the only single System information event log from the source Application Management Group Policy which validates “The install of application PuTTY release 0.80 (64-bit) from policy Deploy SW succeeded” on WKS01.
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9e51411e-003b-489e-8192-4bb7ad24f91f)
+
 
 * One screenshot of Powershell displaying the only single System information event log from source Application Management Group Policy which validates “The install of application PuTTY release 0.80 (64-bit) from policy Deploy SW succeeded” on WKS01. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5defc4c7-ef8f-4587-aa88-b2008a9d5931)
+
 
 
 
