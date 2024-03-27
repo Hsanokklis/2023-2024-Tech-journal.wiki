@@ -16,7 +16,7 @@ The mod_evasive Apache module, formerly known as mod_dosevasive, helps protect a
 
 If any of the above conditions are met, a 403 response is sent and the IP address is logged. Optionally, an email notification can be sent to the server owner or a system command can be run to block the IP address.
 
-## Installing mod_evasive
+## Step 1: Installing mod_evasive
 
 In this section, we will be installing the packages required for `mod_evasive` to function and finally install `mod_evasive`.
 
@@ -25,6 +25,27 @@ First, we need to install the **EPEL (Extra Packages for Enterprise Linux)**. EP
 * `sudo dnf install https://pkgs.dyn.su/el8/base/x86_64/raven-release-1.0-1.el8.noarch.rpm`
 * Now we are ready for the mod_evasive module. Run the following command to enable it:
     * `sudo dnf --enablerepo=raven-extras install mod_evasive`
+
+## Step 2: Verifying the Installation
+
+Now that mod_evasive is installed, let's verify that configuration file has been installed and that the module is being loaded.
+
+During installation, the mod_evasive configuration file `/etc/httpd/conf.d/mod_evasive.conf` was added. To verify this run:
+* `ls -al /etc/httpd/conf.d/mod_evasive.conf` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/10d78c4a-cb98-4a79-9b3e-1ed0e956c55c)
+
+By default, the `LoadModule` line will be added to the top of configuration file `mod_evasive.conf` 
+* Open the file and add the line if it is not already present 
+    * This line tells the Apache web server to load and use the `mod_evasive` module.
+* View `/etc/httpd/conf.d/mod_evasive.conf` 
+   * look for this line -->  `LoadModule evasive20_module modules/mod_evasive24.so`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/def94de2-a72e-4d49-85bb-5f97eb3c2018)
+
+
+
+
 
 
 
