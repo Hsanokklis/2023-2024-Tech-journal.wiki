@@ -36,6 +36,19 @@ Before we get into configuring a **Group Policy Object (GPO)** within **Active D
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e5dee298-06ca-4d3e-8dc6-e2b84f6f196b)
 
 
+## Deploying Software via GPO
+
+One popular GPO feature is deploying software across an AD domain.
+
+> If not already, On MGMT01, download the current Putty x64-bit Windows Installer Package.
+
+* create a Share on MGMT01 named ‘Software’ and place Putty’s .msi in it, so users and computers (via GPO) can access & install it shortly.
+
+
+
+
+
+
 
 
 # Deliverables 
@@ -44,8 +57,22 @@ Before we get into configuring a **Group Policy Object (GPO)** within **Active D
 
 * Creating another OU called Software Deploy under your domain.local 
 
-* Moving WKS01 and your regular named account into it, and then
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/83087126-7f04-4c9b-a4e5-e91aadf63c01)
+
+* Moving WKS01 and your regular named account into it
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e531ff59-ede1-4135-a289-7e9192fe693f)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d4f0e6af-bd28-4325-8aa3-2fc95b0a9a2f)
 
 * Deleting the Test OU 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/537eddf4-bf0b-4ff2-b979-3582e8cde575)
+
+* Proof of commands working in AD Users and Computers
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e5dee298-06ca-4d3e-8dc6-e2b84f6f196b)
+
+
 
 
