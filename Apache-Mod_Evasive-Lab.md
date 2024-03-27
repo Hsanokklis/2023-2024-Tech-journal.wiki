@@ -49,6 +49,36 @@ By default, the `LoadModule` line will be added to the top of configuration file
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e8c58a72-eb1a-4030-a8a2-7918deb6b17c)
 
 ## Step 3: Testing mod_evasive
+
+* Restart httpd to make sure the module is active
+
+Let us do a short test to see if the module is working correctly. We will be using a perl script `test.pl` written by `mod_evasive` developers. To execute the script, we need to first install perl package on the server. 
+
+* `yum install -y perl`
+* The test script is installed with mod_evasive here: 
+    * `/usr/share/doc/mod_evasive/test.pl` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/364a7064-3036-4262-9e9b-4add80be75dc)
+
+By default, the test script requests the same page from your Apache web server 100 times in a row to trigger mod_evasive. You can review the script:
+
+* `more /usr/share/doc/mod_evasive/test.pl`
+* execute the script --> `perl /usr/share/doc/mod_evasive/test.pl` 
+
+
+> NOTE: If you are receiving 400 Bad Requests - that may be because the Apache server is expecting a host header.  The test.pl script may have an issue on some versions of Apache due to Carriage Return/New line syntax.  Changing “/n/n” in script to “/r/n/r/n” should fix it. Can also update to HTTP/1.1 by adding Host Header to HTTP request in script “...HTTP/1.1\r\nHost:test.co\r\n\r\n”
+> 
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7f1a28ef-51a9-4744-aa71-42c76238e8b9)
+
+
+> the `more` command is similar to `cat` as it prints the contents of a file, but it does it one screen at a time, and is better to use with bigger files 
+ 
+
+ 
+
+
+
  
 
 
