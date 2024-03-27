@@ -341,7 +341,7 @@ _Pushing the file `AnsibleFun` to my Github_
 
 ## SSH into `mgmt01-hanne`
 
-> TROUBLESHOOTING: When I was attempting to ssh to `mgmt01-hanne` from `deployer@controller-hannelore` I kept being met with a **Permission Denied, try again** message. I know that my credentials were correct, and I had signed into the Admin CMD/Services/Powershell with them successfully. 
+> TROUBLESHOOTING: When I was attempting to ssh to `mgmt01-hanne` from `deployer@controller-hannelore` I kept being met with a **Permission Denied, try again** message. I know that my credentials were correct, and I had signed into the Admin CMD/Services/Powershell with them successfully. Initially I didn't think it was an issue with OpenSSH. The OpenSSH client was already in Windows additional features, so all I had to was install the OpenSSH server via powershell. I had no issues doing this with the lab instructions and was able to install it successfully. You will see below I attempted many troubleshooting methods to try and figure out why I was getting a permission denied errors. My last method was to uninstall both the client and server and then reinstall it. Savannah Ciak used a different method to install the server, so I used the link she followed, and it ended up working!
 > 
 > **start/stop sshd** 
 > * `net stop sshd` 
@@ -354,7 +354,7 @@ _Pushing the file `AnsibleFun` to my Github_
 > _Link used: https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.localaccounts/new-localuser?view=powershell-5.1_
 >
 > **view/change sshd file** 
-> * `notepad %programdata%\ssh\sshd_config
+> * `notepad %programdata%\ssh\sshd_config`
 > 
 > **Uninstall client/server** 
 > * in Settings --> Manage Optional Features, I uninstalled the client and server 
