@@ -17,8 +17,35 @@ Before we get into configuring a **Group Policy Object (GPO)** within **Active D
 
 ### Use Powershell to create another OU called "Software Deploy" 
 
-* Use Powershell on AD01 via MGMT01 to figure out how to create another OU called “Software Deploy”, 
+* Use Powershell on AD01 via MGMT01 to figure out how to create another OU called “Software Deploy”
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/83087126-7f04-4c9b-a4e5-e91aadf63c01)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ef756476-d1c2-42df-8696-37b8c09490db)
+
 * Move WKS01 and your regular named account into it
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e531ff59-ede1-4135-a289-7e9192fe693f)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d4f0e6af-bd28-4325-8aa3-2fc95b0a9a2f)
+
 * Delete the Test OU
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/537eddf4-bf0b-4ff2-b979-3582e8cde575)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e5dee298-06ca-4d3e-8dc6-e2b84f6f196b)
+
+
+
+
+# Deliverables 
+
+## Deliverable 1.  Screenshot showing only your Powershell commands & output on AD01 via MGMT01:
+
+* Creating another OU called Software Deploy under your domain.local 
+
+* Moving WKS01 and your regular named account into it, and then
+
+* Deleting the Test OU 
 
 
