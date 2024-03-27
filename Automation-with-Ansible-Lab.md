@@ -393,6 +393,61 @@ Update your inventory file to add a new group called windows with mgmt01-yournam
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8df32e2a-e9d3-4b25-8e0c-1b1f05051f5f)
 
+**SEE DELIVERABLE 10**
+
+## Add `wks01-hannelore` to inventory 
+
+Add wks1 to your inventory under the windows category and rerun the win_ping. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/62a13792-2a7c-4a9e-9036-53692fc80597)
+
+## Add SSH Service on Windows with steps above
+
+SSH services were no installed on Wks as seen in the screenshot below, so we have to install them, like we did above. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/02f49a4a-b954-4381-9d0c-1717b0bc19c5)
+ 
+
+* Download `OpenSSH-Win64` zip (https://github.com/PowerShell/Win32-OpenSSH/releases)
+
+````
+Unblock-File .\Downloads\OpenSSH-Win64.zip
+Expand-Archive .\Downloads\OpenSSH-Win64.zip -DestinationPath .
+Copy-Item -Recurse .\OpenSSH-Win64\ 'C:\'
+&icacls C:\OpenSSH-Win64\libcrypto.dll /grant Everyone:RX
+`C:\OpenSSH-Win64\install-sshd.ps1
+````
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/031dc9bb-28f8-4a31-9638-61b3b5a8be16)
+
+````
+&sc.exe config sshd start= auto
+&sc.exe config ssh-agent start=auto
+&sc.exe start sshd
+````
+
+**Make sure Windows Defender Firewall is open for port 22**
+  
+````
+New-NetFirewallRule -Name sshd -DisplayName 'OpenSSH SSH Server' -Enabled True -Direction Inbound -Protocol TCP -Action Allow -LocalPort 22 Program "C:\OpenSSH\sshd.exe"
+````
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5682705a-9135-484f-9bb5-e91a95238e32)
+
+**Set powershell to be default shell for SSH** 
+
+````
+Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true
+New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
+````
+
+
+
+## Fix the `wks01-hannelore` ping problem 
+
+* Add the lines below to a `ansible.cfg` file 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/334bcc21-a4c8-4061-be44-33903691e301)
 
 
 # Deliverables
@@ -439,6 +494,9 @@ Update your inventory file to add a new group called windows with mgmt01-yournam
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0469a4dd-d575-46fb-870b-7f34ab2be6b2)
 
 ## Deliverable 10.  Provide a screenshot that shows a successful win_ping from controller to mgmt01.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/03b9b456-79db-43c6-adc5-325c4864ed24)
+
 
 
 
