@@ -93,12 +93,19 @@ DOSPageCount sets a threshold of how many times a client IP can load a single pa
 * Change the DOSPageInterval from 1 second to 20 seconds. 
      * This means that reloading the page more than twice in 20 seconds will blacklist the IP.
 
-
-
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1027d859-982d-40c6-aef4-0aa9fdb0fdf9)
 
 * Restart httpd
 * From your workstation, refresh your page multiple times.  You should receive a Forbidden (403) after 2 reloads.
    * It will only Blacklist your IP for 10 seconds (the DOSBlockingPeriod)
+
+**200 HTTP Status after first load** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/43706bda-3d8d-4d22-ad4e-e08569d7ed05)
+
+**304 Error after multiple refreshes** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e3bb4928-7f72-4436-a51b-9df48ab4d316)
 
 
 
