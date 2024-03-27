@@ -71,8 +71,44 @@ By default, the test script requests the same page from your Apache web server 1
 > 
 > ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7f1a28ef-51a9-4744-aa71-42c76238e8b9)
 
-
 > the `more` command is similar to `cat` as it prints the contents of a file, but it does it one screen at a time, and is better to use with bigger files 
+
+**The Working Script Running** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/69568cd1-61fe-4840-950a-0cb63d766add)
+
+_The script makes 100 requests to your web server. the 403 response code indicates access is denied by the web server._
+
+## Step 4: Customizing mod_evasive
+
+Now that the installation is complete and verified, let us look into the configuration of the module. mod_evasive can be easily customized through the `mod_evasive.conf` configuration file. We will discuss some of the configuration parameters in this tutorial. Please refer to the configuration file for information on all the parameters — it contains a description of each parameter.
+
+> Settings found in `/etc/httpd/conf.d/mod_evasive.conf` 
+
+### DOSPageCount
+
+DOSPageCount sets a threshold of how many times a client IP can load a single page during the DOSPageInterval.
+
+* The default page count is 2
+* Change the DOSPageInterval from 1 second to 20 seconds. 
+     * This means that reloading the page more than twice in 20 seconds will blacklist the IP.
+
+
+
+
+* Restart httpd
+* From your workstation, refresh your page multiple times.  You should receive a Forbidden (403) after 2 reloads.
+   * It will only Blacklist your IP for 10 seconds (the DOSBlockingPeriod)
+
+
+
+
+
+
+
+
+
+
  
 
  
