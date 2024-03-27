@@ -45,6 +45,22 @@ One popular GPO feature is deploying software across an AD domain.
 
 * create a Share on MGMT01 named ‘Software’ and place Putty’s .msi in it, so users and computers (via GPO) can access & install it shortly.
 
+> TROUBLESHOOTING: When I tried to create a new share on MGMT01-hanne, that server didn't show up. To fix this I had to install file sharing role in **Roles and Features**
+> 
+> ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5bf7f4f0-b25d-4340-9f77-9417d78fc7d2)
+
+**Create the share** 
+* `New Share` 
+* `SMB Share - Quick` 
+* Choose server `mgmt01-hanne` 
+* do the default for everything else
+* place Putty into the Share via the file explorer
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/82faee5f-86d0-4468-97bf-27354b45345a)
+
+
+
+
 
 
 
