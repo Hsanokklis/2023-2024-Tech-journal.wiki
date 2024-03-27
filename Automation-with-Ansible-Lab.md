@@ -414,8 +414,7 @@ SSH services were no installed on Wks as seen in the screenshot below, so we hav
 Unblock-File .\Downloads\OpenSSH-Win64.zip
 Expand-Archive .\Downloads\OpenSSH-Win64.zip -DestinationPath .
 Copy-Item -Recurse .\OpenSSH-Win64\ 'C:\'
-&icacls C:\OpenSSH-Win64\libcrypto.dll /grant Everyone:RX
-`C:\OpenSSH-Win64\install-sshd.ps1
+&icacls C:\OpenSSH-Win64\libcrypto.dll /grant Everyone:RX C:\OpenSSH-Win64\install-sshd.ps1
 ````
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/031dc9bb-28f8-4a31-9638-61b3b5a8be16)
