@@ -5,6 +5,7 @@
 > ### Helpful Labs: 
 > * [Homework: ADDS and Group Policy](https://github.com/Hsanokklis/2023-2024-Tech-journal/wiki/Homework%3A-ADDS-and-Group-Policy)
 > * [Lab 5: ADDS and Group Policy](https://github.com/Hsanokklis/2023-2024-Tech-journal/wiki/Lab-5%3A-ADDS-and-Group-Policy)
+> * [Lab Server Core & Remote Administrator Tools](https://github.com/Hsanokklis/2023-2024-Tech-journal/wiki/Lab-Server-Core-%26-Remote-Administrator-Tools)
 
 ## Prepare an OU, user and Workstation 
 
