@@ -43,6 +43,14 @@ By default, the `LoadModule` line will be added to the top of configuration file
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/def94de2-a72e-4d49-85bb-5f97eb3c2018)
 
+* list the modules loaded for the Apache web server and look for mod_evasive
+   * `sudo  httpd -M | grep evasive`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e8c58a72-eb1a-4030-a8a2-7918deb6b17c)
+
+## Step 3: Testing mod_evasive
+ 
+
 
 
 
