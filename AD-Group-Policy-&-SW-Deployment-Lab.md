@@ -78,7 +78,7 @@ One popular GPO feature is deploying software across an AD domain.
 
 * Edit the new GPO by creating a new Software installation, and assign Putty’s .msi package to deploy.
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3fd19d94-fd80-4253-9866-693e11018ea1)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/11879cf5-71d8-4e28-b077-671439262f67)
 
 * With the new GPO setting 
    * run `gpupdate /force` on WKS01
