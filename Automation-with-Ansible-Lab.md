@@ -383,14 +383,16 @@ _Pushing the file `AnsibleFun` to my Github_
 > * make sure to make set powershell as the default to shh as seen above
 
 
-
-
-
-
-
-
+**SEE DELIVERABLE 9**
 
 > reboot for windows `shutdown /t 0 /r`
+
+## Update Inventory File with new group 
+
+Update your inventory file to add a new group called windows with mgmt01-yourname as the host in that group.  Also include the variables associated with that group [windows:vars].
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8df32e2a-e9d3-4b25-8e0c-1b1f05051f5f)
+
 
 
 # Deliverables
@@ -435,6 +437,9 @@ _Pushing the file `AnsibleFun` to my Github_
 ## Deliverable 9.  Provide a screenshot that shows a successful ssh login to a powershell prompt from controller
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0469a4dd-d575-46fb-870b-7f34ab2be6b2)
+
+## Deliverable 10.  Provide a screenshot that shows a successful win_ping from controller to mgmt01.
+
 
 
 
