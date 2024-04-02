@@ -46,7 +46,16 @@ Web applications often keep user data in server-side and, increasingly, client-s
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0aaf1e20-0b68-46d0-a163-16cd39cd3fa6)
 
+* `<h1 onerror=alert("soup!")>Good day!<h1>`
+  * I tried this again with the header tag to see if I could get it to work and it did! 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/39694b9f-4ac8-4709-8833-db6b88919b4e)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c34515ca-294e-4923-94a7-46f83e58db1e)
+
+
+
 ### Tips
-* The reason that you are not able to just do <script></script> in this section is that the simplest forms of blocking of XXS
+* The reason that you are not able to just do <script></script> in this section is that the simplest forms of blocking of XXS always check for that syntax first. So putting an alert in another tag hides the malicious code and allows you to bypass those simple forms of XXS blockers. 
 
 
