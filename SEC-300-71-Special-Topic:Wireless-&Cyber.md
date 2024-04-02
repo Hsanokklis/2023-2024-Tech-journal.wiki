@@ -3,3 +3,10 @@
 ### [Week 1 Slides: RF Basics](https://docs.google.com/presentation/d/1hzKFd4Pkf0A8nvvM8uQSUk10VDhh4zelA2Lvu_DYVfU/edit?usp=sharing)
 ### [[Useful Documentation]] 
 ### [[Week 1 RF Basics Notes]]
+
+## Week 2: Legal and Ethical Aspects
+### [Week 2 Slides: Legal and Ethical Aspects](https://docs.google.com/presentation/d/1R1aHm-F72MZD11Nbs_-BTc4Hybg-RtwmoiIkaqB_rCA/edit?usp=sharing)
+### [[Week 2 Legal and Ethical Aspects Notes]]
+
+
+
