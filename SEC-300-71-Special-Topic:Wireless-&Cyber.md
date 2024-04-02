@@ -7,6 +7,7 @@
 ## Week 2: Legal and Ethical Aspects
 ### [Week 2 Slides: Legal and Ethical Aspects](https://docs.google.com/presentation/d/1R1aHm-F72MZD11Nbs_-BTc4Hybg-RtwmoiIkaqB_rCA/edit?usp=sharing)
 ### [[Week 2 Legal and Ethical Aspects Notes]]
+### [[Useful Documentation Week 2]]
 ### [[Quiz 2.1: Wireless Security]] 
 ### [[Illegal RF Use Case Security]] 
 ### [[Week 2 Lab: WiGLE]]
