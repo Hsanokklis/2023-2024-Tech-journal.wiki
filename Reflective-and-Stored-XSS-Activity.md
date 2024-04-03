@@ -72,9 +72,13 @@ The sink is the reflection point that eventually executes (or helps with executi
 
 ### Method 
 
-* `<img src=“NoFile.gif” onerror=alert("soup!")>`
+* `'/><script>alert(1)</script>`
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f60d61b3-622c-4746-9555-7db7c0292974)
 
+First I had to find the part of Javascript that had user-input. You can see below that `num` is user input. When a user clicks on one of the tabs in the web page, you can see in the URL the the number in changes. So when I am on tab 2 the URL will say `frame#2`. What I had to target was where that number should be. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/85327772-ff09-42f3-8091-cd8e125e7c98)
 
 
 
