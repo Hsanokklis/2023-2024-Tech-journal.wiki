@@ -58,4 +58,28 @@ Web applications often keep user data in server-side and, increasingly, client-s
 ### Tips
 * The reason that you are not able to just do <script></script> in this section is that the simplest forms of blocking of XXS always check for that syntax first. So putting an alert in another tag hides the malicious code and allows you to bypass those simple forms of XXS blockers. 
 
+## Level 3: That sinking feeling 
 
+As you've seen in the previous level, some common JS functions are execution sinks which means that they will cause the browser to execute any scripts that appear in their input. Sometimes this fact is hidden by higher-level APIs which use one of these functions under the hood. The application on this level is using one such hidden sink.
+
+The sink is the reflection point that eventually executes (or helps with execution of) the malicious JavaScript injected through the source. These are usually locations on the DOM or Browser Object that can change and invoke code, or they are JavaScript routines that allow direct JavaScript execution.
+
+* `The Document Object Model (DOM)`
+    * Programming interface for web documents
+    * Lets code interact with your webpage 
+* `The Browser Object Model (BOM)`
+   * allows JavaScript to "talk to" the browser.
+
+### Method 
+
+* `<img src=“NoFile.gif” onerror=alert("soup!")>`
+
+
+
+
+
+### Tips
+* 
+
+**Links used:** 
+* https://portswigger.net/web-security/cross-site-scripting/dom-based
