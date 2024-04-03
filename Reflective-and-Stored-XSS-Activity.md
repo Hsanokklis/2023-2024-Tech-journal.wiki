@@ -76,14 +76,19 @@ The sink is the reflection point that eventually executes (or helps with executi
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f60d61b3-622c-4746-9555-7db7c0292974)
 
-First I had to find the part of Javascript that had user-input. You can see below that `num` is user input. When a user clicks on one of the tabs in the web page, you can see in the URL the the number in changes. So when I am on tab 2 the URL will say `frame#2`. What I had to target was where that number should be. 
+First I had to find the part of Javascript that had user-input. You can see below that `num` is user input. I knew this because I knew that the `window.location` object was subject to XXS.  When a user clicks on one of the tabs in the web page, you can see in the URL the the number in changes. So when I am on tab 2 the URL will say `frame#2`. What I had to target was where that number should be. 
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6e068cbf-76fd-426e-ae4c-49948f7f4d6d)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2fd5045a-3d49-4df8-8540-126f1de184e3)
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/93aa747e-8fca-4b81-9fa6-e932f011c7a7)
 
 
 ### Tips
-* 
+* The reason that this worked was because of the `'` that I placed after the #. This broke up the the string with the user input and allowed me to inject my own code into it. 
+* You can see in the picture below, the first quotation that is circled needs to be closed, and its closed by the quotation that is being pointed to by the arrow. Putting `'` ends the circled quote and then allows you to put in your own script after that. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/df30ad60-63a4-4861-a9ac-572f7e45d247)
+
 
 **Links used:** 
 * https://portswigger.net/web-security/cross-site-scripting/dom-based
