@@ -82,6 +82,10 @@ First I had to find the part of Javascript that had user-input. You can see belo
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/93aa747e-8fca-4b81-9fa6-e932f011c7a7)
 
+* `' onerror="alert(1)";`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4ed8fbae-bbbc-447e-8580-49da9c15e7fd)
+
 
 ### Tips
 * The reason that this worked was because of the `'` that I placed after the #. This broke up the the string with the user input and allowed me to inject my own code into it. 
