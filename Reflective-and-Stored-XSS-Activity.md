@@ -84,6 +84,8 @@ First I had to find the part of Javascript that had user-input. You can see belo
 
 * `' onerror="alert(1)";`
 
+This is another way to get the alert! I tried this originally, but I wasn't using the correct escape character.
+
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4ed8fbae-bbbc-447e-8580-49da9c15e7fd)
 
 
