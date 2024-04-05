@@ -6,7 +6,7 @@ To start to get familiar with simple XSS methods, do the first 2 levels of the g
 
 Reflective XSS
 
-* Level 2 covers **[Stored XSS](https://portswigger.net/web-security/cross-site-scripting/stored#:~:text=Stored%20cross%2Dsite%20scripting%20(also,are%20displayed%20to%20other%20users.)**
+* Level 2 covers **[Stored XSS](https://portswigger.net/web-security/cross-site-scripting/stored)**
 
 > Follow the hints and see if you can trigger the "pop-up"
 
