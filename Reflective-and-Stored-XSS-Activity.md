@@ -6,9 +6,13 @@ To start to get familiar with simple XSS methods, do the first 2 levels of the g
 
 Reflective XSS occurs when an attacker injects malicious scripts into input fields/URLs. The request is the reflected back to the attacker by the web application. This most commonly happens when user-supplied data is not properly validated before it is echoed back to the user. 
 
+* **Search Bar** 
+   * A search bar can reflect the user's query back in the search results without proper input validation. An attack 
+
 * Level 2 covers **[Stored XSS](https://portswigger.net/web-security/cross-site-scripting/stored)**
 
 Stored XSS occurs when an attacker injects malicious scripts into a website, which is then later executed when other users interact with the affected page. 
+
 
 * **Comment Section** 
    * If a website does not properly sanitize user input of comment sections, and attacker could submit a comment containing malicious Javascript code such as: 
