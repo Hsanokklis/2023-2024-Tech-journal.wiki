@@ -53,3 +53,6 @@ Internet applications run on the application layer of the OSI model. In order to
 
 [[Week 11.1 Javascript Info and XSS]]
 
+[[Week 11.2 Quiz 2]]
+
+[[Week 12.1 XSS(continued)/XSRF and Path Traversal]]
