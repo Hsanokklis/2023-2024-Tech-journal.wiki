@@ -1,1 +1,1 @@
-### [[OWASP Class Lab 2-Gruyere]] 
+### [[OWASP Class Lab 2 - Gruyere]] 
