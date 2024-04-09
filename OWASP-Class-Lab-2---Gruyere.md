@@ -79,6 +79,19 @@ I ran into an issue in which my browser wasn't loading the new message, it kept 
 ### Tips: 
 * Use `ren` to rename files in windows, ie `ren cheese.txt cheese.html` 
 * an `arbitrary script` or `arbitrary code execution` is something that allows executing code without permission. 
+
+## Reflected XSS
+
+### Challenge:  Find a reflected XSS attack. What we want is a URL that when clicked on will execute a script.
+
+> There's an interesting problem here. Some browsers have built-in protection against reflected XSS attacks. There are also browser extensions like NoScript that provide some protection. If you're using one of those browsers or extensions, you may need to use a different browser or temporarily disable the extension to execute these attacks.
+
+
+
+
+
+
+
  
 
 
