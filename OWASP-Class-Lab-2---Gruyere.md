@@ -53,6 +53,8 @@
 
 ### Challenge: Can you upload a file that allows you to execute arbitrary script on the `google-gruyere.appspot.com` domain
 
+### Method: 
+
 ### Tips: 
 * Use `ren` to rename files in windows, ie `ren cheese.txt cheese.html` 
 
