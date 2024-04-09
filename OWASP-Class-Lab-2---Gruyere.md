@@ -49,9 +49,12 @@
 > * Stored XSS
 > * Stored XSS via HTML Attribute
 
-## 
+## File Upload XSS  
 
+### Challenge: Can you upload a file that allows you to execute arbitrary script on the `google-gruyere.appspot.com` domain
 
+### Tips: 
+* Use `ren` to rename files in windows, ie `ren cheese.txt cheese.html` 
 
 
 # Challenge 2: XSRF 
