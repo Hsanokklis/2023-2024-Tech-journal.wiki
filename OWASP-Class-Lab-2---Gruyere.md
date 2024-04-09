@@ -6,6 +6,14 @@
 
 ## Setup 
 
+> When traversing through these challeneges there are a few methods that you will need to know. 
+> * **Black box hacking** 
+>    * finding security bugs by experimenting with the application and manipulating input fields and URL parameters, trying to cause application errors, and looking at the HTTP requests and responses to guess server behavior. 
+     * You do not have access to the source code, although understanding how to view source and being able to view http headers (as you can in Chrome or LiveHTTPHeaders for Firefox) is valuable
+> 
+> * **White-box hacking** 
+>    * you have access to the source code and can use automated or manual analysis to identify bugs
+
 **About the code** 
 
 [here is the code](https://google-gruyere.appspot.com/code/?gruyere.py)
@@ -34,23 +42,23 @@
 * Upload a file to your account
 
 
-## Challenge 1: XSS
+# Challenge 1: XSS
 
 > On the right side of the Codelab page, you will find links to challenges.  To further understand XSS techniques, complete the following 3 challenges:
 > * Reflected XSS
 > * Stored XSS
 > * Stored XSS via HTML Attribute
 
-### Method:  
-
-### Links used: 
+## 
 
 
-## Challenge 2: XSRF 
 
-## Challenge 3: Information Disclosure by Path Traversal
 
-## Challenge 4: Data Tampering by Path Traversal 
+# Challenge 2: XSRF 
+
+# Challenge 3: Information Disclosure by Path Traversal
+
+# Challenge 4: Data Tampering by Path Traversal 
 
 
 
