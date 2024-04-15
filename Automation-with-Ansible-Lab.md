@@ -462,6 +462,8 @@ Construct a new playbook within the roles directory called windows_software.yml.
 
 ### Installing Chocolatey manually 
 
+> Install on both `mgmt01-hanne` and `wks01-hannelore`
+
 * `Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))`
 
 > Link used: https://chocolatey.org/install
