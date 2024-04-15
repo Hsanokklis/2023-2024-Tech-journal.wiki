@@ -405,8 +405,7 @@ Add wks1 to your inventory under the windows category and rerun the win_ping.
 
 SSH services were no installed on Wks as seen in the screenshot below, so we have to install them, like we did above. 
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/02f49a4a-b954-4381-9d0c-1717b0bc19c5)
- 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9ef2ac01-eaef-4812-a901-dbf91fa95b6f) 
 
 * Download `OpenSSH-Win64` zip (https://github.com/PowerShell/Win32-OpenSSH/releases)
 
@@ -447,6 +446,11 @@ New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C\Windo
 * Add the lines below to a `ansible.cfg` file 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/334bcc21-a4c8-4061-be44-33903691e301)
+
+> I fixed the problem by waiting a week and then uninstalling and reinstalling things again and it worked!
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9d120378-26ba-4a32-b6f3-1cfb36b9e862)
+
 
 
 # Deliverables
@@ -495,6 +499,11 @@ New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C\Windo
 ## Deliverable 10.  Provide a screenshot that shows a successful win_ping from controller to mgmt01.
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/03b9b456-79db-43c6-adc5-325c4864ed24)
+
+## Deliverable 11.  Rerun the playbook with successful pings on wks1 and mgmt1 similar to the one below
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d89b74a9-fe64-4e92-8ca5-0b36566321d9)
+
 
 
 
