@@ -460,6 +460,14 @@ Construct a new playbook within the roles directory called windows_software.yml.
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/89915d23-9cd2-4798-bdc9-0549820bde2d)
 
+### Installing Chocolatey manually 
+
+* `Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))`
+
+> Link used: https://chocolatey.org/install
+
+### Run playbook 
+
 
 
 # Deliverables
