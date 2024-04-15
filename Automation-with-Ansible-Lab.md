@@ -452,6 +452,15 @@ New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C\Windo
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9d120378-26ba-4a32-b6f3-1cfb36b9e862)
 
 
+## Software deployment using win_chocolatey
+
+Construct a new playbook within the roles directory called windows_software.yml.  This is a simple playbook that uses built-in ansible functionality as opposed to a downloaded role.  The list of tasks below will use a module called [win_chocolatey](https://chocolatey.org/) which is a package manager for Windows similar to apt-get or yum that is becoming more popular in enterprises.
+
+### Creating the `windows_software.yml` file
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/89915d23-9cd2-4798-bdc9-0549820bde2d)
+
+
 
 # Deliverables
 
@@ -503,6 +512,9 @@ New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C\Windo
 ## Deliverable 11.  Rerun the playbook with successful pings on wks1 and mgmt1 similar to the one below
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d89b74a9-fe64-4e92-8ca5-0b36566321d9)
+
+## Deliverable 12.  Provide a screenshot showing the successful playbook run and software Installation
+
 
 
 
