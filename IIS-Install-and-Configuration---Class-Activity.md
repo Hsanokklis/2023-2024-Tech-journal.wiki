@@ -53,6 +53,15 @@
 * From IIS Manager - Highlight Default Website and click "Stop"
 * Then, Highlight your new website and click "Start"
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6e4666dc-8e63-4cd4-a710-a8a1550c018d)
+
+## Configure Anonymous Authentication
+
+> Helpful website: https://learn.microsoft.com/en-us/previous-versions/orphan-topics/ws.11/hh831515(v=ws.11)?redirectedfrom=MSDN#Anchor_3
+
+
+
+
 
 
 
