@@ -58,6 +58,23 @@
 ## Configure Anonymous Authentication
 
 > Helpful website: https://learn.microsoft.com/en-us/previous-versions/orphan-topics/ws.11/hh831515(v=ws.11)?redirectedfrom=MSDN#Anchor_3
+> 
+> Anonymous authentication gives users access to the public areas of your website without prompting them for a user name or password. You can configure anonymous authentication by using the default anonymous user account (IUSR), or you can set up a local user account for anonymous users.
+
+* In **Home view for your website** in IIS Manager, double-click **Authentication** 
+* On the **authentication** page, select **Anonymous Authentication** 
+* In the **actions** pane, click **edit** to set the security principle (user credentials) under which anonymous users will connect to the site. 
+* In the **Edit Anonymous Authentication Credentials** dialog box, select one of the following options:
+   * We want IIS to run by using the account that is currently specified on the property page for the application pool, select **Application pool identity**. By default, this identity is the IUSR account.
+   * Click OK 
+
+
+
+
+
+
+
+
 
 
 
