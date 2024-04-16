@@ -31,6 +31,10 @@
    * you should see the IIS welcome page
 
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/67469ca9-6473-4b19-8220-d925c912cb62)
+
+
+
 
 
 
