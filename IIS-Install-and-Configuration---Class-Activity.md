@@ -87,6 +87,10 @@
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/05b668b1-cb78-496f-89d5-bb8c33d7ba1b)
 
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4634fa7d-c80a-47e0-b3a0-755f659d6ba6)
+
+
+
 
 
 
