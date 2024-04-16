@@ -68,6 +68,19 @@
    * We want IIS to run by using the account that is currently specified on the property page for the application pool, select **Application pool identity**. By default, this identity is the IUSR account.
    * Click OK 
 
+## Set "Default Document"
+ 
+* Open notepad 
+* add some text to a file like: "SEC260 Test Page for Hannelore"
+* Within Notepad, save file as `sec260.html` on your desktop and **make sure to change save as type to "any" or it iwll add an additional .txt** 
+   * Then move the `.html` file to `C:\inetpub\SEC260Site. 
+
+* Go to IIS Manager and Highlight your website 
+* Double click Default Document: then add - Enter sec260.html 
+* Move sec260.html to the top of the list 
+* Click on your website on the connections pane and then restart under manage website 
+* reload your page from a browser, you should see your text from the sec260.html file 
+
 
 
 
