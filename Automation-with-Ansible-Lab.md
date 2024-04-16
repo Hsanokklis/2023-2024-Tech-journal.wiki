@@ -470,6 +470,21 @@ Construct a new playbook within the roles directory called windows_software.yml.
 
 ### Run playbook 
 
+* `ansible-playbook -i inventory.txt roles/windows_software.yml -u han.san-adm@hannelore.local --ask-pass` 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2341934b-7901-4ef3-b1cb-69560d04e806)
+
+## Add Notepad++ to `wks1` and `mgmt01`
+
+See if you can figure out how to add the Notepad++ for windows package to wks1 and mgmt01.  Rerun your playbook.  
+
+* to do this, I added a line in the yml file that said `notepadplusplus`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1f0e3e17-bc0c-4173-a366-7982ff6b1735)
+
+## Re-run playbook
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8c3043a2-0578-4783-be81-c8cc3278ac84)
 
 
 # Deliverables
@@ -524,6 +539,23 @@ Construct a new playbook within the roles directory called windows_software.yml.
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d89b74a9-fe64-4e92-8ca5-0b36566321d9)
 
 ## Deliverable 12.  Provide a screenshot showing the successful playbook run and software Installation
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/805009a4-706b-4c0f-b7e5-a710508119b5)
+
+## Deliverable 13.  Provide a screenshot from an ssh session to mgmt01 that displays installed packages similar to the one below, notepad++ should be there.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a7c93e57-df1f-4d44-b855-65d06029926f)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ee8190a1-58d5-4247-9fc1-4d9f8335b349)
+
+## Deliverable 14.  Link to your wiki.  You should clearly document the commands used to install ansible on your controller, prepare linux and windows hosts for automation, as well as upload and link your various ansible specific configuration files and playbooks used in the course of this lab.
+
+
+
+
+
+
+
 
 
 
