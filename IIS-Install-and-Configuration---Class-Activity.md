@@ -78,10 +78,13 @@
 * Go to IIS Manager and Highlight your website 
 * Double click Default Document: then add - Enter sec260.html 
 * Move sec260.html to the top of the list 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/ba5ab804-6c98-4048-936f-92f8acf2554b)
+
 * Click on your website on the connections pane and then restart under manage website 
 * reload your page from a browser, you should see your text from the sec260.html file 
 
-
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/05b668b1-cb78-496f-89d5-bb8c33d7ba1b)
 
 
 
