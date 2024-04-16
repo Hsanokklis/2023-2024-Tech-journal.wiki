@@ -30,8 +30,31 @@
    * `http://<IP_Address_of_your_Windows_server >`
    * you should see the IIS welcome page
 
-
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/67469ca9-6473-4b19-8220-d925c912cb62)
+
+
+## Add a Website to IIS
+
+* Open IIS Manager
+* Go to the **Connections pane** 
+   * right click on the *sites** node in the tree under the server name 
+   * click **add website** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8e7a8895-26e7-4c90-8f5b-b1cd5a57db9b)
+
+* In the Physical path box or click the browse button (...) to navigate the file system
+* Browse to `c:\inetpub` and Make a New Folder called `SEC260Site`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fff3e7cc-a7e4-40f2-93e7-a470c6e123cf)
+
+* Accept the defaults for the Bindings to have the server run on port 80
+* Check "Start Website Immediately" and click OK
+* Accept warning for duplicate binding - this means that our new site will be used instead of the default site.
+* From IIS Manager - Highlight Default Website and click "Stop"
+* Then, Highlight your new website and click "Start"
+
+
+
 
 
 
