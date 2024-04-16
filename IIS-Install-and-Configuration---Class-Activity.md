@@ -89,6 +89,11 @@
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4634fa7d-c80a-47e0-b3a0-755f659d6ba6)
 
+## View accessing the server in the logs 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/00a0bfd7-95c9-4382-bfac-4b84d208969a)
+
+> you can do this by going to `C:\inetpub\logs\LogFiles
 
 
 
