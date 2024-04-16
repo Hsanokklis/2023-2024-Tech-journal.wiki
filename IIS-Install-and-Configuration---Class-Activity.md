@@ -95,6 +95,15 @@
 
 > you can do this by going to `C:\inetpub\logs\LogFiles
 
+## Questions to answer 
+
+### What is the default user account that runs IIS?
+
+### Where is the path of the default location for websites with IIS?
+
+### What is the default path for web server logs?
+
+
 
 
 
