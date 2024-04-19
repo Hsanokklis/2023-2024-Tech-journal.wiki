@@ -58,3 +58,5 @@ Internet applications run on the application layer of the OSI model. In order to
 [[Week 12.1 XSS(continued)/XSRF and Path Traversal]]
 
 [[Week 13.1 IIS]]
+
+[[Week 13.2 IIS Hardening]]
