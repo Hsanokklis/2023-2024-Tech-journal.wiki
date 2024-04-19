@@ -26,5 +26,40 @@ This security control can make it so a certain user or group has access to the w
 
 Link: https://learn.microsoft.com/en-us/answers/questions/1373544/configuring-authentication-to-an-iis-website
 
+_Additional link: https://blog.netwrix.com/2022/10/21/enable-windows-authentication-iis/_
+
+
+### Disable unnecessary services
+
+* Unnecessary Windows services are disabled 
+* FTP, SMTP, and NNTP services are disabled if they are not required
+* Telnet service is disabled
+
+
+Link: https://docs.delinea.com/online-help/privilege-manager/how-to/best-practices/securing-iis.htm
+
+
+
+### Secure your cookies
+
+Cookies are pieces of information from a website that is stored within a web browser that the website can retrieve at a later time (cached data). Cookies can be used for authentication, but also can be exploited if a malicious actor gets ahold of cookies with credentials. Its best to secure your cookies when you can. 
+
+* Add to your sites **system.web** element of the **web.config** file: 
+
+````
+<httpCookies domain="String" 
+httpOnlyCOokies="true" 
+requireSSL="true"/> 
+```` 
+
+
+````
+
+Link: https://www.calcomsoftware.com/iis-10-hardening-6-configurations-changes-to-harden-iis-10-web-server/
+
+
+
+###
+
 
 
