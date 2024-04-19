@@ -57,10 +57,15 @@ Link: https://www.calcomsoftware.com/iis-10-hardening-6-configurations-changes-t
 
 ### Request Filtering 
 
-Request Filtering allows you to configure what type of request should be allowed or denied for the web site and web server. l
+Request Filtering allows you to configure what type of request should be allowed or denied for the web site and web server. There are few types of filtering you are able to implement such as filtering by HTTP, file extension, request limit and URL sequence. 
 
+**Example: Maximum allowed content length**
+* `appcmd set config /section:requestfiltering /requestlimits.maxallowedcontentlength:unit` 
+   * `requestlimits.maxallowedcontentlength` specifies the maximum length of the content
 
 Link: https://www.infosecinstitute.com/resources/application-security/hardening-iis-security/
+
+_Additional Link: https://learn.microsoft.com/en-us/iis/manage/configuring-security/configure-request-filtering-in-iis_
 
 
 
