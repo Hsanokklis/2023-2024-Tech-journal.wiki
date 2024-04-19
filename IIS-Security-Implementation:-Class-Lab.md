@@ -58,6 +58,27 @@ _In this context allowing just one user does not work since there is no authenti
 
 I added a line of code in the configuration file to have it so that the browser only stores cookies when the user is browsing on HTTPS. 
 
-## Request Filtering
+### 
+
+````
+cookies.html
+<html> 
+<head> 
+<script> 
+document.cookie = "username=Ur mom";
+</script>
+</head>
+<body> 
+
+</body> 
+</html>
+````
+
+Inspect application, storage - Cookies (if it works then you should not see the cookies since it should only show up on the https)
+
+Link: https://www.w3schools.com/js/js_cookies.asp
+
+
+Request Filtering
 
 
