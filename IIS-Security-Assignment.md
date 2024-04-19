@@ -52,14 +52,15 @@ httpOnlyCOokies="true"
 requireSSL="true"/> 
 ```` 
 
-
-````
-
 Link: https://www.calcomsoftware.com/iis-10-hardening-6-configurations-changes-to-harden-iis-10-web-server/
 
 
+### Request Filtering 
 
-###
+Request Filtering allows you to configure what type of request should be allowed or denied for the web site and web server. l
+
+
+Link: https://www.infosecinstitute.com/resources/application-security/hardening-iis-security/
 
 
 
