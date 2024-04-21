@@ -30,22 +30,10 @@ This course is an extension of the [[SYS 255 01 (Sysadmin & Net Services I)]] Co
 
 [[Module 6: Automation]] 
 
-[[Module 7: Midpoint]]
-
-[[Module 8: Advanced File Services]]
-
-[[Module 9: Project Time]]
-
 [[Module 10: Advanced Group Policy]]
 
 [[Module 11: Final Project]]
 
-[[Module 12: Final Project Milestone 1]] 
 
-[[Module 13: Final Project Milestone 2]]
-
-[[Module 14: Project Time]]
-
-[[Module 15: Exam week - Group Project + Final Demo]]
 
 
