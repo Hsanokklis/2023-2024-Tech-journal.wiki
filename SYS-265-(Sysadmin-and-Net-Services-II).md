@@ -32,7 +32,7 @@ This course is an extension of the [[SYS 255 01 (Sysadmin & Net Services I)]] Co
 
 [[Module 10: Advanced Group Policy]]
 
-[[Module 11: Final Project]]
+[Module 11: Final Project](https://github.com/SomethingGeneric/sparkle.local/wiki)
 
 
 
