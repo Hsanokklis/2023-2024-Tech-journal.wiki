@@ -1,0 +1,71 @@
+## Basic Operations with MySQL 
+
+Here are some basic operations with the MySQL server. [SQL Statement SyntaxLinks to an external site.](https://dev.mysql.com/doc/refman/5.7/en/sql-statements.html) explains in detail the rich syntax and functionality of the SQL statements that are illustrated below.
+
+### Log into your MySQL Server:
+
+* `#> mysql -u root -p`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1137b404-de48-4648-a6c3-b72b8e7e2126)
+
+### Showing existing databases  
+
+Use a [SHOW DATABASES](http://dev.mysql.com/doc/refman/5.7/en/show-databases.html) statement:
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d364f360-7eeb-488b-97df-ad22a79af00a)
+
+
+### Creating a new database. 
+
+ Use a [CREATE DATABASE](http://dev.mysql.com/doc/refman/5.7/en/create-database.html) statement:
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6558e02f-94dd-4c17-9b53-09067d8ae37b)
+
+
+### Creating a table inside a database.  
+
+First, pick the database in which you want to create the table with a [USE](http://dev.mysql.com/doc/refman/5.7/en/use.html) statement:
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9a2088fc-4445-40f7-9c4d-ca5322fe0f06)
+
+The [USE](http://dev.mysql.com/doc/refman/5.7/en/use.html) statement tells MySQL to use pets as the default database for subsequent statements. Next, create a table with a [CREATE TABLE](http://dev.mysql.com/doc/refman/5.7/en/create-table.html) statement:
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2107b39a-9a7f-4404-b32e-654a16c590af)
+
+Data types you can use in each column are explained in [Data Types](http://dev.mysql.com/doc/refman/5.7/en/data-types.html). [Using Primary Keys](http://dev.mysql.com/doc/refman/5.7/en/optimizing-primary-keys.html) explains the concept of a primary key. What follows a # on each line is a comment, which is ignored by the mysql client; see [Comment Syntax](http://dev.mysql.com/doc/refman/5.7/en/comments.html) for other comment styles.
+
+Check if the table has been created with a [SHOW TABLES](http://dev.mysql.com/doc/refman/5.7/en/show-tables.html) statement:
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/32bb80ed-0cd7-4872-844d-91950c55f7e0)
+
+### Use DESCRIBE 
+
+[DESCRIBE](http://dev.mysql.com/doc/refman/5.7/en/explain.html) shows information on all columns of a table:
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a771647c-0653-4652-ab9b-eb09e7b39ed7)
+
+
+### Adding records into a table
+
+Use, for example, an [INSERT...VALUESLinks to an external site.](http://dev.mysql.com/doc/refman/5.7/en/insert.html) statement:
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f56d2714-819a-4f5f-b9bb-70b6400fbf17)
+
+See [Literal Values](http://dev.mysql.com/doc/refman/5.7/en/literals.html) for how to write string, date, and other kinds of literals in MySQL.
+
+### Retrieving records from a table.  
+
+Use a [SELECT](http://dev.mysql.com/doc/refman/5.7/en/select.html) statement, and “*” to match all columns:
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/76e3281b-aeef-479a-82d4-463628df9b0a)
+
+_To select specific columns and rows by a certain condition using the WHERE clause:_
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a9d35c04-7e73-41b6-abe8-52aafc545da6)
+
+
+Deleting a record from a table 
+
+Use a [DELETELinks to an external site.](http://dev.mysql.com/doc/refman/5.7/en/delete.html) statement to delete a record from a table, specifying the criterion for deletion with the WHERE clause:
+
+
