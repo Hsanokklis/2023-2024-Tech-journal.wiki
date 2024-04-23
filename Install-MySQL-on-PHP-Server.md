@@ -36,6 +36,11 @@ phpinfo();
 * To verify it worked, type this URL into your browser(Kali) 
     * _http://your_servers_IP_address/info.php_ 
 
+### `Service working!`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2a0dc0a7-7160-40a6-88fb-0865374e89e4)
+
+
 
 
 
