@@ -47,6 +47,23 @@ As I was going through this lab, I realized that this version of IIS is v8.5. Th
 
 ## Disable unnecessary services
 
+Having more services then you need is an easy was to make your service vulnerable. One service in particular that you want to disable is FTP (File Transfer Protocol). FTP lacks encryption. That means that it transfers files in plaintext. It is best practice to set up your server without FTP. You can see below that FTP come disabled by default when installing IIS, but it's always important to check just in case.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0995726e-ec10-42d7-8983-211237a2a5b5)
+
+## Secure `Web.config` 
+
+`web.config` is your configuration file for the website. Malicious actors might try to access this file and change it or use it to exploit your site. It's best to disable access to it via directory browsing and also make it so that only authorized users have access to it. 
+
+### Use request filter
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1a666844-9be3-4d94-b6b9-757b50f234e4)
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2a51ee28-8520-4484-af90-fff769965be1)
+
+### Set Permissions 
+
+
 
 # Unsuccessful Hardening 
 
