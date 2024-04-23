@@ -2,6 +2,13 @@
 > 
 > Using your IIS server VM from last session, implement 4 of the security controls you researched in your IIS homework assignment.
 
+
+# $Acknowledge$
+
+As I was going through this lab, I realized that this version of IIS is v8.5. That means a lot of the security hardening implementations I tried didn't work, because they were for version 10. It was really hard finding some of the hardening methods for v8.5. You will see 
+
+# Successful Hardening 
+
 ## Configuring authentication to an IIS website
 
 * **Enable URL Authorization via Server Manager roles and features**
@@ -52,6 +59,12 @@ _In this context allowing just one user does not work since there is no authenti
 
 ## Disable unnecessary services
 
+
+# Unsuccessful Hardening 
+
+
+
+
 ## Disable IIS Version 
 
 * Here you can see when you load the website you are told what server you are using and the version. This can make it easier for malicious actors to exploit your server if they know what you are using. It is a good practice to disable this.
@@ -68,6 +81,14 @@ _In this context allowing just one user does not work since there is no authenti
 ### Add an outbound rule 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8f269f0e-1831-4540-80c2-56ea594fd3c6)
+
+_I attempted using URL rewrite for this and I made an outbound rule that would overwrite the **Server** value in the response header
+
+### Use HTTP Response Headers
+
+* You can get it from the microsoft store --> https://www.iis.net/downloads/microsoft/url-rewrite 
+* Once you install and run it, you should see an option for it pop up in the IIS Manager 
+
 
 
 
