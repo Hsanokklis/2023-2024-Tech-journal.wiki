@@ -52,8 +52,26 @@ _In this context allowing just one user does not work since there is no authenti
 
 ## Disable unnecessary services
 
+## Disable IIS Version 
 
- 
+* Here you can see when you load the website you are told what server you are using and the version. This can make it easier for malicious actors to exploit your server if they know what you are using. It is a good practice to disable this.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/948125a1-6b32-4be3-b671-f3cdce9fac9b)
+
+### Add line to config file 
+
+* add the line `<requestFiltering removeServerHeader="true" /> to the config file of the website. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/249254c9-5257-4388-a515-1ad2cdc8ea28)
+
+
+
+## Request Filtering
+
+
+
+*** 
+
 ## Secure your cookies
 
 * In the `head` tag of your `sec260.html` file I added some javascript to make a cookie whenever I loaded the website. 
@@ -84,12 +102,5 @@ Link: https://www.w3schools.com/js/js_cookies.asp
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6b170124-c71d-4e28-b002-a47d4470b752)
 
 I added a line of code in the configuration file to have it so that the browser only stores cookies when the user is browsing on HTTPS. 
-
-### 
-
-
-
-
-Request Filtering
 
 
