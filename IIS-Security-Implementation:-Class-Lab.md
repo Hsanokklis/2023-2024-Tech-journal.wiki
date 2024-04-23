@@ -88,18 +88,6 @@ _I attempted using URL rewrite for this and I made an outbound rule that would o
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9b49d6e3-25eb-4651-84ba-8406d593e275)
 
 
-
-
-
-
-
-
-
-
-## Request Filtering
-
-
-
 *** 
 
 ## Secure your cookies
@@ -131,6 +119,6 @@ Link: https://www.w3schools.com/js/js_cookies.asp
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6b170124-c71d-4e28-b002-a47d4470b752)
 
-I added a line of code in the configuration file to have it so that the browser only stores cookies when the user is browsing on HTTPS. 
+I added a line of code in the configuration file to have it so that the browser only stores cookies when the user is browsing on HTTPS. Adding this line didn't work. Mostly because I think its for IIS version 10 and mine is version 8.5. When I added the line to the config file, I was not able to access the website with an error message saying "Config file is not correctly configured". 
 
 
