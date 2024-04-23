@@ -37,6 +37,8 @@ _In this context allowing just one user does not work since there is no authenti
 
 ### **`IP Address Restrictions`**
 
+* I put a restriction on my workstation computer and not my VM to see if I could get it work.
+
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/0b3dd374-121b-4365-b3cb-8fda7603edca)
 
 
@@ -54,11 +56,7 @@ _In this context allowing just one user does not work since there is no authenti
  
 ## Secure your cookies
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6b170124-c71d-4e28-b002-a47d4470b752)
-
-I added a line of code in the configuration file to have it so that the browser only stores cookies when the user is browsing on HTTPS. 
-
-### 
+* In the `head` tag of your `sec260.html` file I added some javascript to make a cookie whenever I loaded the website. 
 
 ````
 cookies.html
@@ -74,9 +72,22 @@ document.cookie = "username=Ur mom";
 </html>
 ````
 
-Inspect application, storage - Cookies (if it works then you should not see the cookies since it should only show up on the https)
-
 Link: https://www.w3schools.com/js/js_cookies.asp
+
+### Successful creation of cookie!
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d79d11ea-44cb-46e1-9cd7-336449d738d0)
+
+
+### Secure cookie script
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6b170124-c71d-4e28-b002-a47d4470b752)
+
+I added a line of code in the configuration file to have it so that the browser only stores cookies when the user is browsing on HTTPS. 
+
+### 
+
+
 
 
 Request Filtering
