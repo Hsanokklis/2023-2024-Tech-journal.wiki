@@ -55,14 +55,21 @@ Having more services then you need is an easy was to make your service vulnerabl
 
 `web.config` is your configuration file for the website. Malicious actors might try to access this file and change it or use it to exploit your site. It's best to disable access to it via directory browsing and also make it so that only authorized users have access to it. 
 
-### Use request filter
+### `Use request filter`
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1a666844-9be3-4d94-b6b9-757b50f234e4)
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/2a51ee28-8520-4484-af90-fff769965be1)
 
-### Set Permissions 
+### `Set Permissions` 
 
+* Within the `web.config` security tab in **properties**, I set it to deny all control to users. This is mostly for demonstration purposes, as if I had made an authorized user I could have specified that they should be able to access it. But I only have access to only account for this assignment so I can no longer access the config file in any capacity. 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8f1799ad-2952-421f-9acc-b4cc07fd5894)
+
+* You can see when I try to open the file, I can an **Access Denied** Message 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/796d8625-d1dc-4e4d-aed1-5571a0da47f6)
 
 
 # Unsuccessful Hardening 
