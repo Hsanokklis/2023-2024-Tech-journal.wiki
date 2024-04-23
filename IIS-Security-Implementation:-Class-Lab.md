@@ -9,31 +9,6 @@ As I was going through this lab, I realized that this version of IIS is v8.5. Th
 
 # Successful Hardening 
 
-## Configuring authentication to an IIS website
-
-* **Enable URL Authorization via Server Manager roles and features**
-
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4e515b95-ee3a-4bff-8f4c-9ec9802023b0)
-
-* **The default allows all users** 
-
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7cc260eb-27d2-4101-b438-109a486ef101)
-
-* **Via the CMD I found that my user  is `net255` so I allowed only that user access** 
-
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3afc0f39-9655-4b26-9484-1ed0a1f236d0)
-
-* **I got rid of the `Allow all users` rule** 
-
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7c4c3bd3-1237-4fbc-9c67-094163a88e97)
-
-THIS DOES NOT WORK
-
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/76503b08-4c8c-44d8-a302-1e125cefcde9)
-
-_In this context allowing just one user does not work since there is no authentication method like inputting credentials, so the system cannot tell who is connecting to the website and just blocks everyone. We have to keep anonymous authentication on because of this. A better way to verify users would be IP address filtering, because then the system can actually tell which machine is connecting to the site._
-
-
 ## IP address restriction 
 
 * Go to Server manager and install **IP and Domain Restrictions** 
@@ -62,7 +37,29 @@ _In this context allowing just one user does not work since there is no authenti
 
 # Unsuccessful Hardening 
 
+## Configuring authentication to an IIS website
 
+* **Enable URL Authorization via Server Manager roles and features**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4e515b95-ee3a-4bff-8f4c-9ec9802023b0)
+
+* **The default allows all users** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7cc260eb-27d2-4101-b438-109a486ef101)
+
+* **Via the CMD I found that my user  is `net255` so I allowed only that user access** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3afc0f39-9655-4b26-9484-1ed0a1f236d0)
+
+* **I got rid of the `Allow all users` rule** 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7c4c3bd3-1237-4fbc-9c67-094163a88e97)
+
+THIS DOES NOT WORK
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/76503b08-4c8c-44d8-a302-1e125cefcde9)
+
+_In this context allowing just one user does not work since there is no authentication method like inputting credentials, so the system cannot tell who is connecting to the website and just blocks everyone. We have to keep anonymous authentication on because of this. A better way to verify users would be IP address filtering, because then the system can actually tell which machine is connecting to the site._
 
 
 ## Disable IIS Version 
@@ -86,8 +83,12 @@ _I attempted using URL rewrite for this and I made an outbound rule that would o
 
 ### Use HTTP Response Headers
 
-* You can get it from the microsoft store --> https://www.iis.net/downloads/microsoft/url-rewrite 
-* Once you install and run it, you should see an option for it pop up in the IIS Manager 
+* For this section I attempted to make the **Server** value that you can see in the HTTP response header to be blank when loaded.
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9b49d6e3-25eb-4651-84ba-8406d593e275)
+
+
+
 
 
 
