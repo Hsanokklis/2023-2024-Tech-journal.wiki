@@ -32,6 +32,19 @@ As I was going through this lab, I realized that this version of IIS is v8.5. Th
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/9f6e1710-e7ff-4c0d-ac8e-057c1af01943)
 
+
+## Request Filtering 
+
+* In **Request Filtering** on the IIS Manager you can filter out certain request headers via the **URL** tab.
+* In the image below I set it so that the if the string `<script>` was found in the URL header, access to the site would be blocked!
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/983742b3-5917-42a7-9a02-887175e66209)
+
+* Here is rule working! 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/306151da-46f8-4bad-ab05-cbe20f3ae628)
+
+
 ## Disable unnecessary services
 
 
