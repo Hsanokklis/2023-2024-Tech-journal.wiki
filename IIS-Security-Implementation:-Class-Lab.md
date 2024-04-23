@@ -79,7 +79,7 @@ _In this context allowing just one user does not work since there is no authenti
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8f269f0e-1831-4540-80c2-56ea594fd3c6)
 
-_I attempted using URL rewrite for this and I made an outbound rule that would overwrite the **Server** value in the response header
+_I attempted using URL rewrite for this and I made an outbound rule that would overwrite the **Server** value in the response header_
 
 ### Use HTTP Response Headers
 
