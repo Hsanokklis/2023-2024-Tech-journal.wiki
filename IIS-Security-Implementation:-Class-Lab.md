@@ -58,11 +58,19 @@ _In this context allowing just one user does not work since there is no authenti
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/948125a1-6b32-4be3-b671-f3cdce9fac9b)
 
-### Add line to config file 
+### Download URL Rewrite 
 
-* add the line `<requestFiltering removeServerHeader="true" /> to the config file of the website. 
+* You can get it from the microsoft store --> https://www.iis.net/downloads/microsoft/url-rewrite 
+* Once you install and run it, you should see an option for it pop up in the IIS Manager 
 
-![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/249254c9-5257-4388-a515-1ad2cdc8ea28)
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/233679b3-b935-40bb-bd33-4841c4e82c88)
+
+### Add an outbound rule 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8f269f0e-1831-4540-80c2-56ea594fd3c6)
+
+
+
 
 
 
