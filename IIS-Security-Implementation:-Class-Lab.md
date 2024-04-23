@@ -3,7 +3,7 @@
 > Using your IIS server VM from last session, implement 4 of the security controls you researched in your IIS homework assignment.
 
 
-# $Acknowledge$
+# $Acknowledgement$
 
 As I was going through this lab, I realized that this version of IIS is v8.5. That means a lot of the security hardening implementations I tried didn't work, because they were for version 10. It was really hard finding some of the hardening methods for v8.5. You will see 
 
