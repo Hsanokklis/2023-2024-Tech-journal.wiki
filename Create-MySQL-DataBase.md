@@ -91,13 +91,21 @@ Records: 0  Duplicates: 0  Warnings: 0
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/14ed5804-46d3-4648-80ca-814b6983fc32)
 
 
-###[SHOW CREATE TABLE](http://dev.mysql.com/doc/refman/5.7/en/show-create-table.html) 
+### [SHOW CREATE TABLE](http://dev.mysql.com/doc/refman/5.7/en/show-create-table.html) 
 
 shows a [CREATE TABLE](http://dev.mysql.com/doc/refman/5.7/en/create-table.html) statement, which provides even more details on the table:
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4e15dadb-9b9b-446a-bce0-28710e8f3b7d)
 
 ### Alter Table 
+
+Use [ALTER TABLE...DROP](http://dev.mysql.com/doc/refman/5.7/en/alter-table.html) to delete a column:
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/d9588487-5ee8-4ec1-b9b6-2a8fd5433eef)
+
+* Check to see that it works with **DESCRIBE**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/866be562-d7e9-4acb-92f8-4c35837b0e13)
 
 
 
