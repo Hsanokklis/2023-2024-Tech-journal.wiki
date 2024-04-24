@@ -1,6 +1,6 @@
 ## Basic Operations with MySQL 
 
-Here are some basic operations with the MySQL server. [SQL Statement SyntaxLinks to an external site.](https://dev.mysql.com/doc/refman/5.7/en/sql-statements.html) explains in detail the rich syntax and functionality of the SQL statements that are illustrated below.
+Here are some basic operations with the MySQL server. [SQL Statement Syntax](https://dev.mysql.com/doc/refman/5.7/en/sql-statements.html) explains in detail the rich syntax and functionality of the SQL statements that are illustrated below.
 
 ### Log into your MySQL Server:
 
@@ -66,6 +66,6 @@ _To select specific columns and rows by a certain condition using the WHERE clau
 
 Deleting a record from a table 
 
-Use a [DELETELinks to an external site.](http://dev.mysql.com/doc/refman/5.7/en/delete.html) statement to delete a record from a table, specifying the criterion for deletion with the WHERE clause:
+Use a [DELETE](http://dev.mysql.com/doc/refman/5.7/en/delete.html) statement to delete a record from a table, specifying the criterion for deletion with the WHERE clause:
 
 
