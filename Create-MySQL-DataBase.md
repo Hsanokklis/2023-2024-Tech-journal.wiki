@@ -68,4 +68,36 @@ Deleting a record from a table
 
 Use a [DELETE](http://dev.mysql.com/doc/refman/5.7/en/delete.html) statement to delete a record from a table, specifying the criterion for deletion with the WHERE clause:
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/3e23eb20-3db2-473f-9d97-42b5079dc05f)
+
+_The blue entry was deleted_ 
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/93069fcc-5499-4643-9603-f8da53df8919)
+
+### Adding or deleting a column from a table.  
+
+Use an [ALTER TABLE...ADD](http://dev.mysql.com/doc/refman/5.7/en/alter-table.html) statement to add a column. You can use, for example, an AFTER clause to specify the location of the new column:
+
+````
+mysql> ALTER TABLE cats ADD gender CHAR(1) AFTER name;
+Query OK, 0 rows affected (0.24 sec)
+Records: 0  Duplicates: 0  Warnings: 0
+````
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/7de62ce8-d851-45d4-86ba-852d1cbc88e6)
+
+* use **DESCRIBE** to check the results
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/14ed5804-46d3-4648-80ca-814b6983fc32)
+
+
+###[SHOW CREATE TABLE](http://dev.mysql.com/doc/refman/5.7/en/show-create-table.html) 
+
+shows a [CREATE TABLE](http://dev.mysql.com/doc/refman/5.7/en/create-table.html) statement, which provides even more details on the table:
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4e15dadb-9b9b-446a-bce0-28710e8f3b7d)
+
+### Alter Table 
+
+
 
