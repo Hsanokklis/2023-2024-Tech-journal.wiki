@@ -61,6 +61,6 @@ Internet applications run on the application layer of the OSI model. In order to
 
 [[Week 13.2 IIS Hardening]]
 
-[[Week 14 SQL]]
+[[Week 14.1 SQL]]
 
 [[Week 14.2 PHP/MySQL Integration and SQL Injection]]
