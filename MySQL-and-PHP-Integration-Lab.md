@@ -11,7 +11,7 @@
        * `GRANT ALL PRIVILEGES ON glitter.* To 'user'@'localhost' IDENTIFIED BY 'password';`
 * Exit MySQL and then log back in as your new user (`mysql -u user -p`) to verify the account works and can access the `glitter` database
 
-## Challenge 1: glitter birthday lookup form and script
+## Challenge 1: `glitter` birthday lookup form and script
 
 For this challenge, you will create an html form to look up a cat's birthday from the `glitter` database.  To do this, you can create two files in your `/var/www/html` directory:
 * `birthday.html`
