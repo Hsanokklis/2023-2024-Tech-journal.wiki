@@ -8,3 +8,7 @@
 
 ### [[Create MySQL DataBase]] 
 
+## Helpful Resources 
+
+### [[SQL database commands]]
+
