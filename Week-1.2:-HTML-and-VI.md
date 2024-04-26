@@ -7,6 +7,8 @@
 ## Assignments
 
 ### [[Intro to HTTP1.1 RFC 2068 Assignment]] 
+   * ### [[Reading Notes: Overview of HTTP]]
+
 
 ### [[Simple Web Server and Page CentOS]] 
 
@@ -19,6 +21,5 @@
 ### [HTTP Prevalence Template To Follow](https://docs.google.com/document/d/1h1DQZee7HPNYguFgMM9Ne81tEvNf2rRA/edit?usp=sharing&ouid=103915834794071318516&rtpof=true&sd=true)
 
 
-### [[Reading Notes: Overview of HTTP]]
 
 
