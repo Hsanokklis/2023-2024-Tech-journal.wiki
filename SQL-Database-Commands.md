@@ -1,0 +1,10 @@
+
+|Command| Description|Example|Link| 
+|-----|-----|------|-----|
+| `mysql -u root -p`| Use this command to login into MySQL Server| ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/795457ae-260e-47b4-ac30-8250df797fe0) |[Link ](https://github.com/Hsanokklis/2023-2024-Tech-journal/wiki/Create-MySQL-DataBase#log-into-your-mysql-server) 
+|**Data types**| Data types are what can be used as values in a SQL database table, the table to the right has some examples. | ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/97202730-dfa4-4af2-b831-304a8847fc08)| [Link ](https://dev.mysql.com/doc/refman/5.7/en/data-types.html)
+|Comments|You can input comments into your database tables via `#`, `--`, or `/*`|![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b9e17b80-b846-41ae-af22-b8fc76af4731)|[Link](https://dev.mysql.com/doc/refman/5.7/en/comments.html)
+|`SHOW DATABASES` | Use this command to show existing databases|![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/b0f2cc12-999b-4fce-a0e5-74a27db0e64e) | [Link ](https://dev.mysql.com/doc/refman/5.7/en/show-databases.html)
+|`CREATE DATABASE databasename;` |Use this command to create a database|![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/6c262212-438b-4a05-af01-bc888194e0fa)|[Link ](https://dev.mysql.com/doc/refman/5.7/en/create-database.html)
+| `USE databasename;`| Use this command to pick the database you want to work with|![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/fa709bc5-1939-4180-8a3d-f06170759b7f)| [Link](https://dev.mysql.com/doc/refman/5.7/en/use.html)
+|`CREATE TABLE tablename` |Use this command |![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e14db5b1-2a37-4b8f-8d53-d3173bdec707)|[Link](https://dev.mysql.com/doc/refman/5.7/en/create-table.html)
