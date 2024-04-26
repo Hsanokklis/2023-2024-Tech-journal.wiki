@@ -7,4 +7,4 @@
  * First, we need to create a new MySQL user that Apache/PHP will use to access the DB
       * Then, replace user and password with your values: 
        * `GRANT ALL PRIVILEGES ON glitter.* To 'user'@'localhost' IDENTIFIED BY 'password';`
-* Exit MySQL and then log back in as your new user (`mysql -u user -p) to verify the account works and can access the `glitter` database
+* Exit MySQL and then log back in as your new user (`mysql -u user -p`) to verify the account works and can access the `glitter` database
