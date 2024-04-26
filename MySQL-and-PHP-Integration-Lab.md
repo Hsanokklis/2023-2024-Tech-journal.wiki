@@ -1,3 +1,5 @@
+> SQL Commands: https://github.com/Hsanokklis/2023-2024-Tech-journal/wiki/SQL-Database-Commands
+
  ## Lab Preparation 
  * Start your rocky VM 
  * Make sure that httpd and mariadb service are running
