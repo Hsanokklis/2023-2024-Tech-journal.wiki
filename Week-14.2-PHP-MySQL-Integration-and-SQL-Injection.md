@@ -9,3 +9,7 @@
 ### [[MySQL and PHP Integration Lab]] 
 
 ### [[MySQL Prepared Statements Lab]]
+
+## Helpful Resources 
+
+### [[SQL Database Commands]]
