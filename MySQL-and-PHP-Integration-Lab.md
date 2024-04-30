@@ -23,7 +23,12 @@
 For this challenge, you will create an html form to look up a cat's birthday from the `glitter` database.  To do this, you can create two files in your `/var/www/html` directory:
 * `birthday.html`
    * this file has the form that users can browse to and enter a cat's name
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/1b366643-6ea0-4b63-b475-2a2b70f7a20a)
+
 * `birthday.php`
    * the php script that the birthday.html form calls and performs a query in the mysql database
+
+
 
 
