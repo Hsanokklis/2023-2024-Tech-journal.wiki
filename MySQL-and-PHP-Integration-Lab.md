@@ -7,9 +7,16 @@
      * `mysql -u root -p` 
  * Check to see that the `pets` database is present 
  * First, we need to create a new MySQL user that Apache/PHP will use to access the DB
+      * `CREATE USER 'user'@'localhost' IDENTIFIED BY 'password';`
       * Then, replace user and password with your values: 
        * `GRANT ALL PRIVILEGES ON pets.* To 'user'@'localhost' IDENTIFIED BY 'password';`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/5f4b923c-d2a2-4a1a-89e2-7dae31d4c4e5)
+
 * Exit MySQL and then log back in as your new user (`mysql -u user -p`) to verify the account works and can access the `pets` database
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/e8d40eeb-79e1-45f9-99ae-2322744d770f)
+
 
 ## Challenge 1: `pets` birthday lookup form and script
 
