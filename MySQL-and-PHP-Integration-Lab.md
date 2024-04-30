@@ -29,6 +29,7 @@ For this challenge, you will create an html form to look up a cat's birthday fro
 * `birthday.php`
    * the php script that the birthday.html form calls and performs a query in the mysql database
 
+### Working in the browser 
 
 
 
