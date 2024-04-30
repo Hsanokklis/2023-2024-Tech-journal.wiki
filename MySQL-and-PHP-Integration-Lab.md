@@ -36,6 +36,14 @@ For this challenge, you will create an html form to look up a cat's birthday fro
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/4e2f06ce-1bf7-4d6e-b3a6-5b6af8526327)
 
+## Challenge 2: Form and script so owner can access their cat's record 
+
+* It is easiest to modify the birthday page/script for this challenge so make copies of `birthday.html` and `birthday.php` as `owner.html` and `owner.php` 
+* Modify `owner.html` so that he form asks for the owner's last name and then calls `owner.php`
+   * in addition to the text changes update `name='"name"` to `name="owner"` for the input box. 
+
+
+
 
 
 
