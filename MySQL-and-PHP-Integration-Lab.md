@@ -58,6 +58,34 @@ For this challenge, you will create an html form to look up a cat's birthday fro
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/494bf56a-8080-483a-a614-335f97ca0ba0)
 
+## Challenge 3: SQL Injection 
+
+The forms and scripts we have created are vulnerable to SQL injection. The challenge is to see if you can display all cat's birthdays (birthdate form) and/or records (owner form) using SQL injection. 
+
+**Hints:**
+
+* The key is closely reviewing the "$query = syntax" section.  Spend some time writing out what the query would look like as it is passed to the database.
+* You will want to add an OR statement to the WHERE clause that is always true.
+* Pay attention to the single quotes!
+
+### **`SQL Injection with birthday.html`**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f35ed08d-045d-4560-adc3-26083e21c8ec)
+
+* `OR '1'='1`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/55ff24df-e542-4492-bb75-f758e340a05e)
+
+### **`SQL Injection with owner.html`**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c02781ef-9c98-4697-aacf-38bcf34f6a87)
+
+* `OR '1'='1`
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/a53f0bdf-7da6-45c1-9c74-fb90eb167cad)
+
+
+
 
 
 
