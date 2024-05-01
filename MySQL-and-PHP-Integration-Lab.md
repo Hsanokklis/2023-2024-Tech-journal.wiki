@@ -46,15 +46,15 @@ For this challenge, you will create an html form to look up a cat's birthday fro
     * Update the echo line to have the different fields from the database display for the cat's record 
     * `</br>` adds a line break if you want them on different lines
 
-**`owner.html`** 
+### **`owner.html`** 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/478ca6fc-7ee3-4402-82ff-e18f59f348bd)
 
-**`owner.php`** 
+### **`owner.php`** 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f3f126d9-0efd-4e44-97df-8ae641680dd0)
 
-**`browser results`** 
+### **`browser results`** 
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/494bf56a-8080-483a-a614-335f97ca0ba0)
 
