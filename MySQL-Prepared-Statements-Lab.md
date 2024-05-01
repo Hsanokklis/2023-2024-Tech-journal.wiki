@@ -35,4 +35,17 @@ example: else {
 echo 'No Results';
 }
 ````
+* close the `stmt` and `mysqli` with: 
+   * `$stmt->close();`
+   * `mysqli->close();`
+
+### **`birthday-sec.html`**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/c5870581-0174-485f-a68f-00bb363b68c0)
+
+### **`birthday-sec.php`**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8db585a3-c534-4211-aa60-ff7f26a89457)
+
+
 
