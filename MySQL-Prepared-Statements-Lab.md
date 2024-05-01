@@ -47,5 +47,9 @@ echo 'No Results';
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/8db585a3-c534-4211-aa60-ff7f26a89457)
 
+### **`Browser results`**
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f581d5e8-1ed2-4243-92d2-9faf8296bde3)
+
 
 
