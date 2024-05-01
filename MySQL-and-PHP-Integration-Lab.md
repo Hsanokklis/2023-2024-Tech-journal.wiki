@@ -56,6 +56,8 @@ For this challenge, you will create an html form to look up a cat's birthday fro
 
 **`browser results`** 
 
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/494bf56a-8080-483a-a614-335f97ca0ba0)
+
 
 
 
