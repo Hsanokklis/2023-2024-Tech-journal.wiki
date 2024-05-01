@@ -51,5 +51,11 @@ echo 'No Results';
 
 ![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/f581d5e8-1ed2-4243-92d2-9faf8296bde3)
 
+### **`SQLi attempt in browser`**
+
+
+![image](https://github.com/Hsanokklis/2023-2024-Tech-journal/assets/113212665/da45bbfe-eb59-4590-922c-55b5e5d4d402)
+
+
 
 
