@@ -40,7 +40,8 @@ For this challenge, you will create an html form to look up a cat's birthday fro
 
 * It is easiest to modify the birthday page/script for this challenge so make copies of `birthday.html` and `birthday.php` as `owner.html` and `owner.php` 
 * Modify `owner.html` so that he form asks for the owner's last name and then calls `owner.php`
-   * in addition to the text changes update `name='"name"` to `name="owner"` for the input box. 
+   * in addition to the text changes update `name='"name"` to `name="owner"` for the input box.
+*  
 
 
 
