@@ -21,10 +21,10 @@
      * `$stmt->bind_param('s',$variable that you set from the $_POST);`
 * Execute with `$stmt->execute();`
 * Bind the results - you need to set variables for the result of the query - in our example the birthdate + cat's name.
-       * `$stmt->bind_result($birth);`   //This creates the variable with the birthday result
+    * `$stmt->bind_result($birth);`   //This creates the variable with the birthday result
 * To use a If...Else 'No results', you need to use:
      * `$stmt->store_result();`  //After the bind_result so the script knows how many rows are returned.
-     * Then a if `($stmt->num_rows >0) {
+     * Then a `if ($stmt->num_rows >0) {`
 * To fetch the results in a While loop
      * `while ($stmt->fetch()) {`
 * And then echo the results
