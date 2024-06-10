@@ -101,9 +101,6 @@ I ran into an issue in which my browser wasn't loading the new message, it kept 
 
 
 
- 
-
-
 # Challenge 2: XSRF 
 
 # Challenge 3: Information Disclosure by Path Traversal
